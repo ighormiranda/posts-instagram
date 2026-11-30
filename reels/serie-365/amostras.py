@@ -73,8 +73,8 @@ r3=[pessoal(FOT+'jaqueta-externa/bracos-cruzados.jpg',2.4,'5 coisas que\nquase n
     pessoal(FOT+'estudio-blazer-verde/retrato.jpg',3.8,'O motivo do convite:\n*ética.*','Eu sabia que, no fim do contrato,\nseria mandado embora.\nE trabalhei da melhor forma possível.',size=88),
     pessoal(FOT+'palco/palestrando.jpg',3.0,'Hoje eu junto\ntudo isso *na Liga.*',cta='Segue pra conhecer o resto',size=96)]
 
-quais=sys.argv[1:] or ['1','2','3']
+quais=(sys.argv[1:] or ['1','2','3']) if __name__=='__main__' else []
 if '1' in quais: render(r1,'amostra-1-dica-motion.mp4',7)
 if '2' in quais: render(r2,'amostra-2-mare-alta-ep1.mp4',2,cor_selo=LIL)
-if '3' in quais: render(r3,'amostra-3-pessoal.mp4',5)
+if '3' in quais: render(r3,'amostra-3-pessoal.mp4',int(__import__('os').environ.get('DIA','5')))
 print('ok')
