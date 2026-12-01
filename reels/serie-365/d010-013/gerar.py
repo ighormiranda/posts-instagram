@@ -41,14 +41,22 @@ if '12' in q:
        A.cena_txt(2.8,'3 posts por semana:\n*12 lembranças* no mês.\nUm por dia: *30.*',size=112,chapeu='A CONTA'),
        A.cena_txt(3.0,'Quem aparece\ntodo dia\n*é lembrado.*',size=150,cta='Segue pra dica de amanhã')]
     render(c,D+'d012-quem-aparece.mp4',12)
-if '13' in q:
+if 'retro' in q:
     F2='d010-013/fr/'
-    c=[A.cena_txt(2.2,'*13 dias*\nde série.\nOs melhores\nmomentos.',size=130,chapeu='RETROSPECTIVA'),
+    c=[A.cena_txt(2.2,'*Primeira semana*\nda série 1/365.\nOs melhores\nmomentos.',size=120,chapeu='RETROSPECTIVA'),
        frame(F2+'r01.jpg',1.8,'Dia 1 · Os grandes\npostam *3 vezes* por dia.'),
        frame(F2+'r02.jpg',1.8,'Dia 2 · Eu já fui\no *Nick* dos Backstreet Boys.'),
        frame(F2+'r03.jpg',1.8,'Dia 3 · O que eu não\nfaço mais *na mão.*'),
        frame(F2+'r04.jpg',1.8,'Dia 4 · A Flora já sabe\no que *pode e não pode.*'),
        frame(F2+'r05.jpg',1.8,'Dia 5 · Comissão\ne a decisão do *TST.*'),
        A.cena_txt(2.8,'Qual foi o\n*seu preferido?*',size=140,cta='Comenta o número do dia')]
-    render(c,D+'d013-retrospectiva.mp4',13)
+    render(c,D+'extra-retrospectiva.mp4',None)
+if '13' in q:
+    A.T0[0]=0
+    c=[A.cena_txt(2.4,'3 sinais de que\no seu perfil\n*parece fechado.*',size=120,chapeu='CONFERE O SEU'),
+       A.cena_txt(2.8,'*1.* O último post\ntem mais de\numa semana.',size=120),
+       A.cena_txt(2.8,'*2.* A bio não diz\no que você faz\ne pra quem.',size=120),
+       A.cena_txt(2.8,'*3.* Comentário\nsem resposta\nhá dias.',size=120),
+       A.cena_txt(3.2,'Quem chega no seu perfil\ndecide em segundos\n*se você ainda existe.*',size=96,cta='Salva e confere o seu agora')]
+    render(c,D+'d013-perfil-fechado.mp4',13)
 print('ok')

@@ -96,7 +96,8 @@ def render(cenas,out,dia,cor_selo=(154,224,76)):
             t=k/FPS
             img=c['bg'](t/c['dur']).convert('RGB')
             c['draw'](img,t)
-            selo(img,dia,cor_selo); handle(img)
+            if dia: selo(img,dia,cor_selo)
+            handle(img)
             # transição: fade da cena anterior nos 6 primeiros frames
             if prev is not None and k<6:
                 img=Image.blend(prev,img,(k+1)/6)
