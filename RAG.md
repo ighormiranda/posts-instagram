@@ -68,6 +68,6 @@ Resumo condensado do que já foi feito, para qualquer chat novo começar daqui.
 7. Mais Reels: Ighor manda vídeos curtos, Claude monta.
 
 ## Série "Novidades da IA" (toda sexta, desde 11/11)
-- Tarefa agendada toda quinta 9h47 (Brasília): pesquisa novidades da semana em fonte oficial, monta prévia com `ferramentas/novidades.py`, manda pro Ighor com links de vídeos oficiais. Só agenda (sexta 10h) depois do ok dele e com os vídeos que ele baixar. Vídeo só oficial da empresa, com crédito.
+- Tarefa agendada toda quinta 9h47 (Brasília): pesquisa novidades da semana em fonte oficial, gera os slides só com texto (sem vídeo), confere a folha de contato e AGENDA SOZINHA pra sexta 18h (21:00Z) no HighLevel. Desde 26/11 não pede ok nem vídeo ao Ighor; só avisa por push depois de agendar. Se já houver post de feed entre 17h30 e 18h30, não agenda e avisa.
 - Ferramentas agora no repositório: `ferramentas/` (capa.py, gen.py, novidades.py, fontes).
 - Também agendados: apresentação 10/11, prompts 16/11 12h, 30 dias 16/11 19h, lembrete WhatsApp 17/11 12h, retenção carrossel 18/11 12h e Reels 19/11 18h. 21 stories dos destaques saíram em 10/11 às 23h.
