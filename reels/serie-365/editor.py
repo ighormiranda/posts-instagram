@@ -38,7 +38,7 @@ def cap_png(txt,path):
     sg=segs(txt); tw=sum(d.textlength(p,font=f) for p,_ in sg)
     if tw>960: f=fnt('pjs800',int(72*960/tw)); tw=sum(d.textlength(p,font=f) for p,_ in sg)
     x=(W-tw)/2
-    for p,ds in sg: d.text((x,1370),p,font=f,fill=LM if ds else (255,255,255),stroke_width=7,stroke_fill=(0,0,0)); x+=d.textlength(p,font=f)
+    for p,ds in sg: d.text((x,1180),p,font=f,fill=LM if ds else (255,255,255),stroke_width=7,stroke_fill=(0,0,0)); x+=d.textlength(p,font=f)
     im.save(path)
 def title_png(lines,path,pos='center'):
     im=Image.new('RGBA',(W,H),(0,0,0,0)); d=ImageDraw.Draw(im); f=fnt('pjs800',50)
@@ -48,7 +48,7 @@ def title_png(lines,path,pos='center'):
     im.save(path)
 def rodape_png(txt,path):
     im=Image.new('RGBA',(W,H),(0,0,0,0)); d=ImageDraw.Draw(im); f=fnt('pjs500',28)
-    tw=d.textlength(txt,font=f); d.text(((W-tw)/2,1490),txt,font=f,fill=(235,235,235),stroke_width=3,stroke_fill=(0,0,0)); im.save(path)
+    tw=d.textlength(txt,font=f); d.text(((W-tw)/2,1300),txt,font=f,fill=(235,235,235),stroke_width=3,stroke_fill=(0,0,0)); im.save(path)
 def build(pecas,titulo,saida,cards=[],rodape=None,titulo_pos='center'):
     os.makedirs('tmp',exist_ok=True); parts=[];caps=[];spans=[];t0=0
     for i,(path,tx) in enumerate(pecas):

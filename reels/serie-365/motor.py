@@ -81,7 +81,7 @@ def selo(img,dia,cor=(154,224,76)):
 
 def handle(img):
     d=ImageDraw.Draw(img); f=fnt('mono500',30); t='@o.ighormiranda'
-    d.text(((W-d.textlength(t,font=f))/2,1560),t,font=f,fill=(230,230,230))
+    d.text(((W-d.textlength(t,font=f))/2,1320),t,font=f,fill=(230,230,230))
 
 def render(cenas,out,dia,cor_selo=(154,224,76)):
     """cenas: lista de dicts {dur, bg(callable t->Image), draw(callable img,t)}"""

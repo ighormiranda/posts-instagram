@@ -8,7 +8,7 @@ def cap_png(txt,path):
     sg=E.segs(txt); tw=sum(d.textlength(p,font=f) for p,_ in sg)
     if tw>960: f=E.fnt('pjs800',int(70*960/tw)); tw=sum(d.textlength(p,font=f) for p,_ in sg)
     x=(W-tw)/2
-    for p,ds in sg: d.text((x,1560),p,font=f,fill=ROSA if ds else (255,255,255),stroke_width=7,stroke_fill=(0,0,0)); x+=d.textlength(p,font=f)
+    for p,ds in sg: d.text((x,1180),p,font=f,fill=ROSA if ds else (255,255,255),stroke_width=7,stroke_fill=(0,0,0)); x+=d.textlength(p,font=f)
     im.save(path)
 def title_png(lines,path,pos='right'):
     im=Image.new('RGBA',(W,H),(0,0,0,0)); d=ImageDraw.Draw(im)
