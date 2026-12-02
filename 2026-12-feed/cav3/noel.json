@@ -1,0 +1,67 @@
+{
+ "id": "noel",
+ "telas": [
+  {
+   "cima": "Você acha que a Coca-Cola inventou o Papai Noel vermelho.",
+   "baixo": "A própria Coca-Cola diz que *não inventou.*"
+  },
+  {
+   "cima": "O Noel que você imagina é gordinho e risonho.",
+   "baixo": "Foi pintado pra um *anúncio, em 1931.*"
+  },
+  {
+   "cima": "Antes dele, já foi elfo, bispo e caçador nórdico.",
+   "baixo": "Depois dele, virou *um só no mundo inteiro.*"
+  },
+  {
+   "cima": "O ilustrador pintou o mesmo Noel *por 33 anos.*",
+   "baixo": "A repetição transformou anúncio *em tradição.*"
+  }
+ ],
+ "quebra": {
+  "blocos": [
+   "Haddon Sundblom, ilustrador americano, foi contratado pela Coca-Cola em 1931 pra pintar o Papai Noel dos anúncios de Natal.",
+   "Ele pintou o mesmo velhinho todo ano até 1964. Em 1862, o Noel do cartunista Thomas Nast era um elfo pequeno. *Quem repete a mesma imagem vira dono dela.*"
+  ],
+  "foto": "jantar/brinde-vinho.jpg",
+  "cy": 0.3
+ },
+ "dev": [
+  {
+   "chapeu": "Por que funcionou",
+   "blocos": [
+    "A cabeça gosta mais *do que já viu antes.*",
+    "Em 1968, o psicólogo Robert Zajonc mostrou que quanto mais a gente vê uma coisa, mais gosta dela. Trinta e três Natais seguidos fizeram o resto."
+   ]
+  },
+  {
+   "chapeu": "O caso mais forte",
+   "blocos": [
+    "A última pintura saiu em 1964. *A Coca-Cola usa até hoje.*",
+    "Segundo a própria empresa, as imagens de Sundblom seguiram nos anúncios por décadas depois da última tela. Um trabalho repetido virou patrimônio."
+   ]
+  },
+  {
+   "chapeu": "E no seu Instagram",
+   "blocos": [
+    "Seu cliente lembra *de quem estava lá* toda semana.",
+    "O post mais bonito do ano some em dois dias. Constância transforma um perfil qualquer em referência, do mesmo jeito que transformou um anúncio em Natal."
+   ]
+  }
+ ],
+ "cta": {
+  "oferta": "Presença 365",
+  "frase": "Quer o seu perfil aparecendo todo dia, *igual o Noel em dezembro?*",
+  "palavra": "PRESENÇA"
+ },
+ "leitura": {
+  "texto": "A Coca-Cola ganhou o Natal repetindo a mesma imagem, ano após ano, até ela virar a oficial.",
+  "frase": "Quem aparece uma vez vira anúncio. *Quem aparece todo ano vira tradição.*"
+ },
+ "opiniao": "Seu concorrente só precisa *aparecer mais que você* pra ser lembrado primeiro. E dezembro é justo o mês em que quase todo mundo some.",
+ "convite": {
+  "texto": "Se depois disso você olhou pro seu Instagram e percebeu que *some mais do que aparece,* me segue. Aqui a gente fala disso todo dia.",
+  "foto": "estudio-camisa-roxa/sorrindo.jpg",
+  "cy": 0.25
+ }
+}
