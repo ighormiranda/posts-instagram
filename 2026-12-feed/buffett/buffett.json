@@ -1,9 +1,70 @@
-[{"id":"buffett","slides":[
- {"t":"capa","chapeu":"Warren Buffett · 1930–2026","titulo":"O maior investidor do mundo ensinou *uma lição pro seu Instagram.*","sub":"E não é sobre ações.","tam":88},
- {"t":"texto","fundo":"claro","chapeu":"Começou cedo","titulo":"Comprou a primeira ação *aos 11 anos.*","sub":"E nunca mais parou. Foram 85 anos deixando o dinheiro trabalhar por ele."},
- {"t":"texto","fundo":"escuro","chapeu":"O dado que ninguém lembra","titulo":"Mais de *99% da fortuna* veio depois dos 50 anos.","sub":"Não foi um golpe de sorte. Foi tempo. O que ele plantou aos 20 só ficou gigante aos 60, 70, 80."},
- {"t":"texto","fundo":"claro","chapeu":"Juros compostos","titulo":"Quase *19% ao ano,* por mais de 60 anos.","sub":"Nenhum ano espetacular. Um ano bom depois do outro, sem parar. Pequeno, repetido, por muito tempo."},
- {"t":"texto","fundo":"escuro","chapeu":"Agora o seu Instagram","titulo":"Audiência funciona *do mesmo jeito.*","sub":"Cada post é um aporte. Quem te viu hoje lembra de você amanhã. Confiança rende juros."},
- {"t":"texto","fundo":"claro","chapeu":"O erro mais comum","titulo":"Postar 3 meses *e parar.*","sub":"É resgatar o investimento antes dos juros aparecerem. Quem some do feed começa do zero toda vez que volta."},
- {"t":"final","foto":"blazer-bege/anotando-mao-no-queixo.jpg","titulo":"O melhor dia pra começar foi há 10 anos. *O segundo melhor é hoje.*","cta":"salva","cta_sub":"Salva pra lembrar quando der vontade de parar."}
-]}]
+[
+{
+"id": "buffett",
+"slides": [
+{
+"t": "capa",
+"chapeu": "Warren Buffett · 1930–2026",
+"titulo": "Quem foi o maior investidor do mundo, e a lição dele *pro seu Instagram.*",
+"sub": "Mesmo que você nunca tenha investido em nada.",
+"tam": 80
+},
+{
+"t": "texto",
+"fundo": "claro",
+"chapeu": "Pra quem não conhecia",
+"titulo": "O *Oráculo de Omaha.*",
+"sub": "Comandou a Berkshire Hathaway por mais de 60 anos e virou um dos homens mais ricos do planeta, comprando empresas e ações e esperando."
+},
+{
+"t": "texto",
+"fundo": "escuro",
+"chapeu": "Rico, mas simples",
+"titulo": "Morava na mesma casa *desde 1958.*",
+"sub": "Comprou por US$ 31.500 e nunca trocou. E prometeu doar mais de 99% da fortuna."
+},
+{
+"t": "texto",
+"fundo": "claro",
+"chapeu": "Começou cedo",
+"titulo": "Comprou a primeira ação *aos 11 anos.*",
+"sub": "E nunca mais parou. Foram 85 anos deixando o dinheiro trabalhar por ele."
+},
+{
+"t": "texto",
+"fundo": "escuro",
+"chapeu": "O dado que ninguém lembra",
+"titulo": "Mais de *99% da fortuna* veio depois dos 50 anos.",
+"sub": "Não foi um golpe de sorte. Foi tempo. O que ele plantou aos 20 só ficou gigante aos 60, 70, 80."
+},
+{
+"t": "texto",
+"fundo": "claro",
+"chapeu": "Juros compostos",
+"titulo": "Quase *19% ao ano,* por mais de 60 anos.",
+"sub": "Nenhum ano espetacular. Um ano bom depois do outro, sem parar. Pequeno, repetido, por muito tempo."
+},
+{
+"t": "texto",
+"fundo": "escuro",
+"chapeu": "Agora o seu Instagram",
+"titulo": "Audiência funciona *do mesmo jeito.*",
+"sub": "Cada post é um aporte. Quem te viu hoje lembra de você amanhã. Confiança rende juros."
+},
+{
+"t": "texto",
+"fundo": "claro",
+"chapeu": "O erro mais comum",
+"titulo": "Postar 3 meses *e parar.*",
+"sub": "É resgatar o investimento antes dos juros aparecerem. Quem some do feed começa do zero toda vez que volta."
+},
+{
+"t": "final",
+"foto": "blazer-bege/anotando-mao-no-queixo.jpg",
+"titulo": "O melhor dia pra começar foi há 10 anos. *O segundo melhor é hoje.*",
+"cta": "salva",
+"cta_sub": "Salva pra lembrar quando der vontade de parar."
+}
+]
+}
+]
