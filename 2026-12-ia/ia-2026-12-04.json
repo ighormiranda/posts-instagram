@@ -1,0 +1,36 @@
+{
+ "id": "ia-2026-12-04",
+ "semana": "SEMANA DE 30/11 A 04/12",
+ "titulo": "O que saiu de IA essa semana\n*e o que muda pro seu negócio.*",
+ "foto": "palco/palestrando.jpg",
+ "itens": [
+  {
+   "empresa": "Meta",
+   "titulo": "Instagram corta alcance de foto feita com IA sem aviso",
+   "texto": "Desde quarta (02/12), post com imagem, vídeo ou áudio realista feito com IA e sem o selo de IA deixa de ser recomendado pra quem não te segue. Desenho e edição leve não precisam.",
+   "pratica": "Usou IA pra criar foto realista? Marque o selo antes de postar.",
+   "fonte": "Instagram (creators.instagram.com, 02/12) e TechCrunch"
+  },
+  {
+   "empresa": "OpenAI",
+   "titulo": "O assistente Dots do ChatGPT chegou no plano Plus",
+   "texto": "Desde quarta (02/12), quem assina o Plus no mundo todo já usa os Dots: um assistente que trabalha sozinho, acompanha e-mail e agenda e manda um resumo toda manhã.",
+   "pratica": "Peça ao Dots um resumo diário de e-mails e compromissos.",
+   "fonte": "OpenAI (openai.com, 02/12)"
+  },
+  {
+   "empresa": "Anthropic",
+   "titulo": "Projetos do Claude agora dividem o trabalho sozinhos",
+   "texto": "Saiu na segunda (30/11), em beta nos planos Team e Enterprise. Você descreve a tarefa numa conversa principal e o Claude divide em várias frentes que andam ao mesmo tempo.",
+   "pratica": "Peça \"lança a campanha\" e veja copy, roteiro e e-mail saírem juntos.",
+   "fonte": "Anthropic (claude.com/blog, 30/11)"
+  },
+  {
+   "empresa": "Amazon",
+   "titulo": "Amazon lançou rival do Word e do Excel com IA",
+   "texto": "Anunciado na segunda (30/11): Quick Docs, Sheets e Slides, com um agente de IA que edita e comenta o arquivo com você. O Docs entra em teste em dezembro; o resto, em janeiro.",
+   "pratica": "Ainda é teste. Por enquanto, siga no que sua equipe já usa.",
+   "fonte": "TechCrunch e SiliconANGLE (30/11)"
+  }
+ ]
+}
