@@ -1,472 +1,473 @@
 [
-{
-"id": "jobs",
-"slides": [
-{
-"t": "capa",
-"foto": "estudio-branco-camisa-preta/serio-frente.jpg",
-"chapeu": "Steve Jobs",
-"titulo": "Por que o homem mais *copiado do mundo* usava sempre a mesma roupa.",
-"sub": "Gola alta preta, calça jeans e tênis cinza."
-},
-{
-"t": "texto",
-"fundo": "claro",
-"chapeu": "O uniforme",
-"titulo": "Ele pediu ao estilista *Issey Miyake* várias golas iguais.",
-"sub": "Contou isso ao biógrafo Walter Isaacson: queria um uniforme pra não perder tempo decidindo o que vestir."
-},
-{
-"t": "texto",
-"fundo": "escuro",
-"chapeu": "O efeito",
-"titulo": "Você reconhece a *silhueta* antes de ver o rosto.",
-"sub": "Virou marca. Sem logo, sem legenda."
-},
-{
-"t": "texto",
-"fundo": "claro",
-"chapeu": "Agora o seu Instagram",
-"titulo": "Perfil que muda de cara toda semana *não vira lembrança.*",
-"sub": "Mesma cor, mesma letra, mesmo jeito de começar o post. Repetir não é preguiça: é o que faz alguém te reconhecer no meio do feed."
-},
-{
-"t": "texto",
-"fundo": "escuro",
-"chapeu": "O que muda",
-"titulo": "Criatividade vai *no assunto.* Não no formato.",
-"sub": "O Jobs inventava produto. A roupa ele deixava no automático."
-},
-{
-"t": "final",
-"foto": "estudio-branco-camisa-preta/sorrindo-bracos-cruzados.jpg",
-"titulo": "Qual é o seu *uniforme* no Instagram?",
-"cta": "comenta",
-"cta_sub": "E siga @o.ighormiranda pra ver o meu."
-}
-]
-},
-{
-"id": "silvio",
-"slides": [
-{
-"t": "capa",
-"foto": "palco/palestrando.jpg",
-"chapeu": "Silvio Santos",
-"titulo": "Começou vendendo na rua *aos 16 anos.* Virou o dono do domingo.",
-"sub": "E a lição dele não é sobre televisão."
-},
-{
-"t": "texto",
-"fundo": "claro",
-"chapeu": "Centro do Rio, anos 1940",
-"titulo": "Camelô *no centro do Rio.*",
-"sub": "Antes dos 18, ganhou um concurso de locutor na Rádio Guanabara. A voz que vendia na calçada foi parar no rádio."
-},
-{
-"t": "texto",
-"fundo": "escuro",
-"chapeu": "1963",
-"titulo": "Estreia o *Programa Silvio Santos.*",
-"sub": "Todo domingo, por décadas. Gerações cresceram com ele na sala de casa."
-},
-{
-"t": "texto",
-"fundo": "claro",
-"chapeu": "O segredo",
-"titulo": "Ele não era só bom. *Ele estava lá.*",
-"sub": "Toda semana, no mesmo horário. Quem aparece sempre vira parte da rotina de quem assiste. E ninguém troca de canal quando já é de casa."
-},
-{
-"t": "texto",
-"fundo": "escuro",
-"chapeu": "Agora o seu Instagram",
-"titulo": "O seu cliente tem *domingo* com você?",
-"sub": "Um dia fixo, um formato que ele espera. É assim que perfil vira hábito, e hábito vira cliente."
-},
-{
-"t": "final",
-"foto": "evento-makers/conversando-sorrindo.jpg",
-"titulo": "Qual perfil você *nunca deixa de ver?*",
-"cta": "comenta",
-"cta_sub": "E siga @o.ighormiranda: aqui tem post todo dia."
-}
-]
-},
-{
-"id": "zeigarnik",
-"slides": [
-{
-"t": "capa",
-"foto": "estudio-branco-camisa-preta/olhando-cima-celular.jpg",
-"chapeu": "Uma da manhã",
-"titulo": "Por que você não consegue *parar no meio* de uma série?",
-"sub": "Tem nome, e foi descoberto em 1927."
-},
-{
-"t": "texto",
-"fundo": "claro",
-"chapeu": "Efeito Zeigarnik",
-"titulo": "A cabeça guarda melhor *o que ficou pela metade.*",
-"sub": "A psicóloga Bluma Zeigarnik mostrou que a gente lembra mais de tarefas interrompidas do que das terminadas."
-},
-{
-"t": "texto",
-"fundo": "escuro",
-"chapeu": "É por isso que",
-"titulo": "Todo episódio termina *no meio da cena.*",
-"sub": "Novela, série, reality. O fim aberto deixa uma coceira que só passa no próximo."
-},
-{
-"t": "texto",
-"fundo": "claro",
-"chapeu": "Agora o seu Instagram",
-"titulo": "Post solto é esquecido. *Série é esperada.*",
-"sub": "Parte 1, parte 2. \"Amanhã eu conto o que deu.\" Quem deixa algo em aberto ganha motivo pra pessoa voltar."
-},
-{
-"t": "texto",
-"fundo": "escuro",
-"chapeu": "Cuidado",
-"titulo": "Prometeu continuação? *Entrega.*",
-"sub": "Gancho sem resposta vira desconfiança. A série só funciona se o próximo episódio sai."
-},
-{
-"t": "final",
-"foto": "estudio-branco-camisa-preta/segurando-celular.jpg",
-"titulo": "Qual série te fez *virar a noite?*",
-"cta": "comenta",
-"cta_sub": "E siga @o.ighormiranda: amanhã tem mais."
-}
-]
-},
-{
-"id": "geleia",
-"slides": [
-{
-"t": "capa",
-"foto": "evento-makers/maca-mordida.jpg",
-"chapeu": "O estudo da geleia",
-"titulo": "Com *24 sabores,* 3% compraram. Com *6 sabores,* 30%.",
-"sub": "Um supermercado da Califórnia, anos 1990."
-},
-{
-"t": "texto",
-"fundo": "claro",
-"chapeu": "O teste",
-"titulo": "Duas mesas de degustação. *24 geleias* e *6 geleias.*",
-"sub": "As pesquisadoras Sheena Iyengar e Mark Lepper trocavam as mesas e observavam quem parava e quem comprava."
-},
-{
-"t": "texto",
-"fundo": "escuro",
-"chapeu": "Quem parou",
-"titulo": "24 sabores: *60%* pararam. 6 sabores: *40%.*",
-"sub": "Muita opção chama atenção."
-},
-{
-"t": "texto",
-"fundo": "claro",
-"chapeu": "Quem comprou",
-"titulo": "24 sabores: *3%* compraram. 6 sabores: *30%.*",
-"sub": "Muita opção trava a decisão."
-},
-{
-"t": "texto",
-"fundo": "escuro",
-"chapeu": "Agora o seu Instagram",
-"titulo": "Post com 5 pedidos *não gera nenhum.*",
-"sub": "Comenta, salva, compartilha, me chama, clica no link. Escolha um. Quem lê precisa saber exatamente o que fazer."
-},
-{
-"t": "final",
-"foto": "evento-makers/conversa-em-pe.jpg",
-"titulo": "Você já travou *escolhendo demais?*",
-"cta": "comenta",
-"cta_sub": "E siga @o.ighormiranda: um pedido só."
-}
-]
-},
-{
-"id": "mera",
-"slides": [
-{
-"t": "capa",
-"foto": "estudio-camisa-roxa/dedo-na-tempora.jpg",
-"chapeu": "Música chiclete",
-"titulo": "Você não gostava daquela música. *Até ouvir 20 vezes.*",
-"sub": "A ciência explica desde 1968."
-},
-{
-"t": "texto",
-"fundo": "claro",
-"chapeu": "Efeito da mera exposição",
-"titulo": "A gente gosta mais *do que já viu antes.*",
-"sub": "O psicólogo Robert Zajonc mostrou palavras sem sentido e símbolos chineses a pessoas. Quanto mais vezes viam, mais gostavam."
-},
-{
-"t": "texto",
-"fundo": "escuro",
-"chapeu": "Não é sobre qualidade",
-"titulo": "Familiar parece *seguro.*",
-"sub": "O cérebro trata o conhecido como sinal de que não tem perigo. Por isso o jingle gruda e a marca que você vê todo dia parece confiável."
-},
-{
-"t": "texto",
-"fundo": "claro",
-"chapeu": "Agora o seu Instagram",
-"titulo": "Ninguém te contrata *no primeiro post.*",
-"sub": "A pessoa precisa te ver de novo, e de novo. Cada aparição deixa você um pouco mais familiar."
-},
-{
-"t": "texto",
-"fundo": "escuro",
-"chapeu": "O erro",
-"titulo": "Sumir 3 semanas *zera a familiaridade.*",
-"sub": "Constância não é vaidade. É o que faz você deixar de ser um estranho."
-},
-{
-"t": "final",
-"foto": "estudio-camisa-roxa/sorrindo.jpg",
-"titulo": "Qual música você odiava e *hoje canta junto?*",
-"cta": "comenta",
-"cta_sub": "E siga @o.ighormiranda pra me ver todo dia."
-}
-]
-},
-{
-"id": "ikea",
-"slides": [
-{
-"t": "capa",
-"foto": "jaqueta-externa/bracos-cruzados.jpg",
-"chapeu": "Efeito IKEA",
-"titulo": "Por que o móvel que *você montou* parece valer mais?",
-"sub": "Mesmo torto. Mesmo sobrando parafuso."
-},
-{
-"t": "texto",
-"fundo": "claro",
-"chapeu": "O estudo",
-"titulo": "Quem monta *paga mais* pelo que montou.",
-"sub": "Michael Norton, Daniel Mochon e Dan Ariely pediram a pessoas que montassem caixas da IKEA. Elas aceitaram pagar mais pela caixa montada por elas do que por uma igual, já pronta."
-},
-{
-"t": "texto",
-"fundo": "escuro",
-"chapeu": "O motivo",
-"titulo": "Esforço vira *carinho.*",
-"sub": "O que a gente ajuda a construir parece nosso."
-},
-{
-"t": "texto",
-"fundo": "claro",
-"chapeu": "Agora o seu Instagram",
-"titulo": "Deixa o seu seguidor *montar junto.*",
-"sub": "Pergunta, enquete, \"me ajuda a escolher\". Quem participou do post defende o post, volta pra ver o resultado e conta pros outros."
-},
-{
-"t": "texto",
-"fundo": "escuro",
-"chapeu": "Na prática",
-"titulo": "Termine *com uma pergunta* de verdade.",
-"sub": "Não \"o que acharam?\". Uma escolha concreta, que dê vontade de responder."
-},
-{
-"t": "final",
-"foto": "jaqueta-externa/olhando-lado.jpg",
-"titulo": "Qual foi o móvel que você *montou sozinho?* Sobrou parafuso?",
-"cta": "comenta",
-"cta_sub": "E siga @o.ighormiranda."
-}
-]
-},
-{
-"id": "noel",
-"slides": [
-{
-"t": "capa",
-"foto": "jantar/brinde-vinho.jpg",
-"chapeu": "Natal",
-"titulo": "O Papai Noel que você imagina *foi pintado pra um anúncio.*",
-"sub": "E repetido por mais de 30 anos."
-},
-{
-"t": "texto",
-"fundo": "claro",
-"chapeu": "Antes",
-"titulo": "Já foi elfo, *magrelo* e até assustador.",
-"sub": "No século 19 ele aparecia de vários jeitos. A roupa vermelha já existia em algumas versões."
-},
-{
-"t": "texto",
-"fundo": "escuro",
-"chapeu": "1931",
-"titulo": "A Coca-Cola contratou o ilustrador *Haddon Sundblom.*",
-"sub": "Ele pintou um Noel gordinho, de bochecha rosada e risada fácil. E pintou de novo, todo Natal, até 1964."
-},
-{
-"t": "texto",
-"fundo": "claro",
-"chapeu": "O detalhe",
-"titulo": "A Coca-Cola *não inventou* o Papai Noel vermelho.",
-"sub": "A própria empresa diz isso. O que ela fez foi repetir a mesma imagem, ano após ano, até ela virar a oficial."
-},
-{
-"t": "texto",
-"fundo": "escuro",
-"chapeu": "Agora o seu Instagram",
-"titulo": "Quem repete a mesma ideia *vira dono dela.*",
-"sub": "Não precisa ser o primeiro a falar. Precisa ser quem fala sempre, do mesmo jeito, até virar a referência."
-},
-{
-"t": "final",
-"foto": "estudio-camisa-roxa/apontando-cima.jpg",
-"titulo": "Que ideia você quer que *lembrem como sua?*",
-"cta": "comenta",
-"cta_sub": "E siga @o.ighormiranda."
-}
-]
-},
-{
-"id": "tabuleiro",
-"slides": [
-{
-"t": "capa",
-"foto": "estudio-moletom-verde/1744.jpg",
-"chapeu": "Estante de jogos",
-"titulo": "O que *jogo de tabuleiro* me ensinou sobre vender.",
-"sub": "Tem uma estante inteira atrás de mim nos vídeos. Não é decoração."
-},
-{
-"t": "item",
-"k": 1,
-"label": "Ninguém lê o manual",
-"titulo": "Quem explica *jogando* ganha a mesa.",
-"corpo": "Regra de 20 páginas ninguém lê. Uma rodada de teste todo mundo entende. Com cliente é igual: mostra funcionando."
-},
-{
-"t": "item",
-"k": 2,
-"label": "Turno curto",
-"titulo": "Jogo bom *não deixa ninguém esperando.*",
-"corpo": "Se a vez demora, a pessoa pega o celular. Post também: uma ideia por slide, sem enrolar."
-},
-{
-"t": "item",
-"k": 3,
-"label": "Quase ganhei",
-"titulo": "O *quase* faz jogar de novo.",
-"corpo": "Ninguém pede revanche de um jogo que não entendeu. Deixe o seguidor com vontade de ver o próximo."
-},
-{
-"t": "item",
-"k": 4,
-"label": "A mesa é o jogo",
-"titulo": "As pessoas voltam *pelas pessoas.*",
-"corpo": "O jogo é a desculpa. A conversa é o motivo. No Instagram, os comentários são a mesa."
-},
-{
-"t": "final",
-"foto": "estudio-moletom-verde/1745.jpg",
-"titulo": "Qual o jogo que *mais te fez brigar* com a família?",
-"cta": "comenta",
-"cta_sub": "E siga @o.ighormiranda."
-}
-]
-},
-{
-"id": "picofim",
-"slides": [
-{
-"t": "capa",
-"foto": "viagem/piscina.jpg",
-"chapeu": "Regra do pico e do fim",
-"titulo": "Você não lembra da viagem inteira. *Lembra de dois momentos.*",
-"sub": "Daniel Kahneman, Prêmio Nobel, explicou quais."
-},
-{
-"t": "texto",
-"fundo": "claro",
-"chapeu": "O experimento",
-"titulo": "Mão na *água gelada.*",
-"sub": "Em 1993, Kahneman e colegas pediram a pessoas que pusessem a mão em água muito fria por 60 segundos. Em outra rodada, 60 segundos e mais 30 numa água um pouco menos fria."
-},
-{
-"t": "texto",
-"fundo": "escuro",
-"chapeu": "O resultado",
-"titulo": "A maioria preferiu repetir *a rodada mais longa.*",
-"sub": "Mais tempo de dor, mas um final menos ruim. A memória guarda o pior momento e o último."
-},
-{
-"t": "texto",
-"fundo": "claro",
-"chapeu": "Agora o seu Instagram",
-"titulo": "O último slide *é o que fica.*",
-"sub": "Carrossel que termina morno é esquecido, mesmo que o meio seja bom. Guarde a melhor frase pro fim."
-},
-{
-"t": "texto",
-"fundo": "escuro",
-"chapeu": "E com o cliente",
-"titulo": "Atendimento é lembrado *pela despedida.*",
-"sub": "Um obrigado bem dado no fim vale mais que dez detalhes no meio."
-},
-{
-"t": "final",
-"foto": "viagem/praca.jpg",
-"titulo": "Qual foi o *melhor fim de viagem* da sua vida?",
-"cta": "comenta",
-"cta_sub": "E siga @o.ighormiranda."
-}
-]
-},
-{
-"id": "recomeco",
-"slides": [
-{
-"t": "capa",
-"foto": "escritorio/em-pe-escritorio-janela.jpg",
-"chapeu": "Segunda-feira, dia 1º, janeiro",
-"titulo": "Por que tudo *começa segunda* e quase nada começa *hoje?*",
-"sub": "Tem estudo sobre isso."
-},
-{
-"t": "texto",
-"fundo": "claro",
-"chapeu": "Efeito recomeço",
-"titulo": "Datas marcantes *dão coragem* pra começar.",
-"sub": "Hengchen Dai, Katherine Milkman e Jason Riis mostraram em 2014: as idas à academia aumentam no começo da semana, do mês e do ano."
-},
-{
-"t": "texto",
-"fundo": "escuro",
-"chapeu": "Por quê",
-"titulo": "A data separa *o eu de antes* do eu de agora.",
-"sub": "Os erros ficam pra trás, no \"ano passado\"."
-},
-{
-"t": "texto",
-"fundo": "claro",
-"chapeu": "O lado ruim",
-"titulo": "Esperar a data *também é adiar.*",
-"sub": "Dezembro inteiro vira \"em janeiro eu começo\". E janeiro chega cheio de coisa."
-},
-{
-"t": "texto",
-"fundo": "escuro",
-"chapeu": "Agora o seu Instagram",
-"titulo": "Seu cliente *de janeiro* te conhece em dezembro.",
-"sub": "Quem decide comprar no começo do ano já te viu antes. Quem some em dezembro começa janeiro do zero."
-},
-{
-"t": "final",
-"foto": "escritorio/mesa-laptop-cafe.jpg",
-"titulo": "O que você está *deixando pra segunda?*",
-"cta": "comenta",
-"cta_sub": "E siga @o.ighormiranda."
-}
-]
-}
+ {
+  "id": "jobs",
+  "slides": [
+   {
+    "t": "capa",
+    "foto": "estudio-branco-camisa-preta/serio-frente.jpg",
+    "chapeu": "Steve Jobs",
+    "titulo": "Por que o homem mais *copiado do mundo* usava sempre a mesma roupa.",
+    "sub": "Gola alta preta, calça jeans e tênis cinza."
+   },
+   {
+    "t": "texto",
+    "fundo": "claro",
+    "chapeu": "O uniforme",
+    "titulo": "Ele pediu ao estilista *Issey Miyake* várias golas iguais.",
+    "sub": "Contou isso ao biógrafo Walter Isaacson: queria um uniforme pra não perder tempo decidindo o que vestir."
+   },
+   {
+    "t": "texto",
+    "fundo": "escuro",
+    "chapeu": "O efeito",
+    "titulo": "Você reconhece a *silhueta* antes de ver o rosto.",
+    "sub": "Virou marca. Sem logo, sem legenda."
+   },
+   {
+    "t": "texto",
+    "fundo": "claro",
+    "chapeu": "Agora o seu Instagram",
+    "titulo": "Perfil que muda de cara toda semana *não vira lembrança.*",
+    "sub": "Mesma cor, mesma letra, mesmo jeito de começar o post. Repetir não é preguiça: é o que faz alguém te reconhecer no meio do feed."
+   },
+   {
+    "t": "texto",
+    "fundo": "escuro",
+    "chapeu": "O que muda",
+    "titulo": "Criatividade vai *no assunto.* Não no formato.",
+    "sub": "O Jobs inventava produto. A roupa ele deixava no automático."
+   },
+   {
+    "t": "final",
+    "foto": "estudio-branco-camisa-preta/sorrindo-bracos-cruzados.jpg",
+    "titulo": "Qual é o seu *uniforme* no Instagram?",
+    "cta": "comenta",
+    "cta_sub": "E siga @o.ighormiranda pra ver o meu."
+   }
+  ]
+ },
+ {
+  "id": "silvio",
+  "slides": [
+   {
+    "t": "capa",
+    "foto": "terceiros/silvio-santos-2019.jpg",
+    "chapeu": "Silvio Santos",
+    "titulo": "Começou vendendo na rua *aos 16 anos.* Virou o dono do domingo.",
+    "sub": "E a lição dele não é sobre televisão.",
+    "cy": 0.2
+   },
+   {
+    "t": "texto",
+    "fundo": "claro",
+    "chapeu": "Centro do Rio, anos 1940",
+    "titulo": "Camelô *no centro do Rio.*",
+    "sub": "Antes dos 18, ganhou um concurso de locutor na Rádio Guanabara. A voz que vendia na calçada foi parar no rádio."
+   },
+   {
+    "t": "texto",
+    "fundo": "escuro",
+    "chapeu": "1963",
+    "titulo": "Estreia o *Programa Silvio Santos.*",
+    "sub": "Todo domingo, por décadas. Gerações cresceram com ele na sala de casa."
+   },
+   {
+    "t": "texto",
+    "fundo": "claro",
+    "chapeu": "O segredo",
+    "titulo": "Ele não era só bom. *Ele estava lá.*",
+    "sub": "Toda semana, no mesmo horário. Quem aparece sempre vira parte da rotina de quem assiste. E ninguém troca de canal quando já é de casa."
+   },
+   {
+    "t": "texto",
+    "fundo": "escuro",
+    "chapeu": "Agora o seu Instagram",
+    "titulo": "O seu cliente tem *domingo* com você?",
+    "sub": "Um dia fixo, um formato que ele espera. É assim que perfil vira hábito, e hábito vira cliente."
+   },
+   {
+    "t": "final",
+    "foto": "evento-makers/conversando-sorrindo.jpg",
+    "titulo": "Qual perfil você *nunca deixa de ver?*",
+    "cta": "comenta",
+    "cta_sub": "E siga @o.ighormiranda: aqui tem post todo dia."
+   }
+  ]
+ },
+ {
+  "id": "zeigarnik",
+  "slides": [
+   {
+    "t": "capa",
+    "foto": "estudio-branco-camisa-preta/olhando-cima-celular.jpg",
+    "chapeu": "Uma da manhã",
+    "titulo": "Por que você não consegue *parar no meio* de uma série?",
+    "sub": "Tem nome, e foi descoberto em 1927."
+   },
+   {
+    "t": "texto",
+    "fundo": "claro",
+    "chapeu": "Efeito Zeigarnik",
+    "titulo": "A cabeça guarda melhor *o que ficou pela metade.*",
+    "sub": "A psicóloga Bluma Zeigarnik mostrou que a gente lembra mais de tarefas interrompidas do que das terminadas."
+   },
+   {
+    "t": "texto",
+    "fundo": "escuro",
+    "chapeu": "É por isso que",
+    "titulo": "Todo episódio termina *no meio da cena.*",
+    "sub": "Novela, série, reality. O fim aberto deixa uma coceira que só passa no próximo."
+   },
+   {
+    "t": "texto",
+    "fundo": "claro",
+    "chapeu": "Agora o seu Instagram",
+    "titulo": "Post solto é esquecido. *Série é esperada.*",
+    "sub": "Parte 1, parte 2. \"Amanhã eu conto o que deu.\" Quem deixa algo em aberto ganha motivo pra pessoa voltar."
+   },
+   {
+    "t": "texto",
+    "fundo": "escuro",
+    "chapeu": "Cuidado",
+    "titulo": "Prometeu continuação? *Entrega.*",
+    "sub": "Gancho sem resposta vira desconfiança. A série só funciona se o próximo episódio sai."
+   },
+   {
+    "t": "final",
+    "foto": "estudio-branco-camisa-preta/segurando-celular.jpg",
+    "titulo": "Qual série te fez *virar a noite?*",
+    "cta": "comenta",
+    "cta_sub": "E siga @o.ighormiranda: amanhã tem mais."
+   }
+  ]
+ },
+ {
+  "id": "geleia",
+  "slides": [
+   {
+    "t": "capa",
+    "foto": "evento-makers/maca-mordida.jpg",
+    "chapeu": "O estudo da geleia",
+    "titulo": "Com *24 sabores,* 3% compraram. Com *6 sabores,* 30%.",
+    "sub": "Um supermercado da Califórnia, anos 1990."
+   },
+   {
+    "t": "texto",
+    "fundo": "claro",
+    "chapeu": "O teste",
+    "titulo": "Duas mesas de degustação. *24 geleias* e *6 geleias.*",
+    "sub": "As pesquisadoras Sheena Iyengar e Mark Lepper trocavam as mesas e observavam quem parava e quem comprava."
+   },
+   {
+    "t": "texto",
+    "fundo": "escuro",
+    "chapeu": "Quem parou",
+    "titulo": "24 sabores: *60%* pararam. 6 sabores: *40%.*",
+    "sub": "Muita opção chama atenção."
+   },
+   {
+    "t": "texto",
+    "fundo": "claro",
+    "chapeu": "Quem comprou",
+    "titulo": "24 sabores: *3%* compraram. 6 sabores: *30%.*",
+    "sub": "Muita opção trava a decisão."
+   },
+   {
+    "t": "texto",
+    "fundo": "escuro",
+    "chapeu": "Agora o seu Instagram",
+    "titulo": "Post com 5 pedidos *não gera nenhum.*",
+    "sub": "Comenta, salva, compartilha, me chama, clica no link. Escolha um. Quem lê precisa saber exatamente o que fazer."
+   },
+   {
+    "t": "final",
+    "foto": "evento-makers/conversa-em-pe.jpg",
+    "titulo": "Você já travou *escolhendo demais?*",
+    "cta": "comenta",
+    "cta_sub": "E siga @o.ighormiranda: um pedido só."
+   }
+  ]
+ },
+ {
+  "id": "mera",
+  "slides": [
+   {
+    "t": "capa",
+    "foto": "estudio-camisa-roxa/dedo-na-tempora.jpg",
+    "chapeu": "Música chiclete",
+    "titulo": "Você não gostava daquela música. *Até ouvir 20 vezes.*",
+    "sub": "A ciência explica desde 1968."
+   },
+   {
+    "t": "texto",
+    "fundo": "claro",
+    "chapeu": "Efeito da mera exposição",
+    "titulo": "A gente gosta mais *do que já viu antes.*",
+    "sub": "O psicólogo Robert Zajonc mostrou palavras sem sentido e símbolos chineses a pessoas. Quanto mais vezes viam, mais gostavam."
+   },
+   {
+    "t": "texto",
+    "fundo": "escuro",
+    "chapeu": "Não é sobre qualidade",
+    "titulo": "Familiar parece *seguro.*",
+    "sub": "O cérebro trata o conhecido como sinal de que não tem perigo. Por isso o jingle gruda e a marca que você vê todo dia parece confiável."
+   },
+   {
+    "t": "texto",
+    "fundo": "claro",
+    "chapeu": "Agora o seu Instagram",
+    "titulo": "Ninguém te contrata *no primeiro post.*",
+    "sub": "A pessoa precisa te ver de novo, e de novo. Cada aparição deixa você um pouco mais familiar."
+   },
+   {
+    "t": "texto",
+    "fundo": "escuro",
+    "chapeu": "O erro",
+    "titulo": "Sumir 3 semanas *zera a familiaridade.*",
+    "sub": "Constância não é vaidade. É o que faz você deixar de ser um estranho."
+   },
+   {
+    "t": "final",
+    "foto": "estudio-camisa-roxa/sorrindo.jpg",
+    "titulo": "Qual música você odiava e *hoje canta junto?*",
+    "cta": "comenta",
+    "cta_sub": "E siga @o.ighormiranda pra me ver todo dia."
+   }
+  ]
+ },
+ {
+  "id": "ikea",
+  "slides": [
+   {
+    "t": "capa",
+    "foto": "jaqueta-externa/bracos-cruzados.jpg",
+    "chapeu": "Efeito IKEA",
+    "titulo": "Por que o móvel que *você montou* parece valer mais?",
+    "sub": "Mesmo torto. Mesmo sobrando parafuso."
+   },
+   {
+    "t": "texto",
+    "fundo": "claro",
+    "chapeu": "O estudo",
+    "titulo": "Quem monta *paga mais* pelo que montou.",
+    "sub": "Michael Norton, Daniel Mochon e Dan Ariely pediram a pessoas que montassem caixas da IKEA. Elas aceitaram pagar mais pela caixa montada por elas do que por uma igual, já pronta."
+   },
+   {
+    "t": "texto",
+    "fundo": "escuro",
+    "chapeu": "O motivo",
+    "titulo": "Esforço vira *carinho.*",
+    "sub": "O que a gente ajuda a construir parece nosso."
+   },
+   {
+    "t": "texto",
+    "fundo": "claro",
+    "chapeu": "Agora o seu Instagram",
+    "titulo": "Deixa o seu seguidor *montar junto.*",
+    "sub": "Pergunta, enquete, \"me ajuda a escolher\". Quem participou do post defende o post, volta pra ver o resultado e conta pros outros."
+   },
+   {
+    "t": "texto",
+    "fundo": "escuro",
+    "chapeu": "Na prática",
+    "titulo": "Termine *com uma pergunta* de verdade.",
+    "sub": "Não \"o que acharam?\". Uma escolha concreta, que dê vontade de responder."
+   },
+   {
+    "t": "final",
+    "foto": "jaqueta-externa/olhando-lado.jpg",
+    "titulo": "Qual foi o móvel que você *montou sozinho?* Sobrou parafuso?",
+    "cta": "comenta",
+    "cta_sub": "E siga @o.ighormiranda."
+   }
+  ]
+ },
+ {
+  "id": "noel",
+  "slides": [
+   {
+    "t": "capa",
+    "foto": "jantar/brinde-vinho.jpg",
+    "chapeu": "Natal",
+    "titulo": "O Papai Noel que você imagina *foi pintado pra um anúncio.*",
+    "sub": "E repetido por mais de 30 anos."
+   },
+   {
+    "t": "texto",
+    "fundo": "claro",
+    "chapeu": "Antes",
+    "titulo": "Já foi elfo, *magrelo* e até assustador.",
+    "sub": "No século 19 ele aparecia de vários jeitos. A roupa vermelha já existia em algumas versões."
+   },
+   {
+    "t": "texto",
+    "fundo": "escuro",
+    "chapeu": "1931",
+    "titulo": "A Coca-Cola contratou o ilustrador *Haddon Sundblom.*",
+    "sub": "Ele pintou um Noel gordinho, de bochecha rosada e risada fácil. E pintou de novo, todo Natal, até 1964."
+   },
+   {
+    "t": "texto",
+    "fundo": "claro",
+    "chapeu": "O detalhe",
+    "titulo": "A Coca-Cola *não inventou* o Papai Noel vermelho.",
+    "sub": "A própria empresa diz isso. O que ela fez foi repetir a mesma imagem, ano após ano, até ela virar a oficial."
+   },
+   {
+    "t": "texto",
+    "fundo": "escuro",
+    "chapeu": "Agora o seu Instagram",
+    "titulo": "Quem repete a mesma ideia *vira dono dela.*",
+    "sub": "Não precisa ser o primeiro a falar. Precisa ser quem fala sempre, do mesmo jeito, até virar a referência."
+   },
+   {
+    "t": "final",
+    "foto": "estudio-camisa-roxa/apontando-cima.jpg",
+    "titulo": "Que ideia você quer que *lembrem como sua?*",
+    "cta": "comenta",
+    "cta_sub": "E siga @o.ighormiranda."
+   }
+  ]
+ },
+ {
+  "id": "tabuleiro",
+  "slides": [
+   {
+    "t": "capa",
+    "foto": "estudio-moletom-verde/1744.jpg",
+    "chapeu": "Estante de jogos",
+    "titulo": "O que *jogo de tabuleiro* me ensinou sobre vender.",
+    "sub": "Tem uma estante inteira atrás de mim nos vídeos. Não é decoração."
+   },
+   {
+    "t": "item",
+    "k": 1,
+    "label": "Ninguém lê o manual",
+    "titulo": "Quem explica *jogando* ganha a mesa.",
+    "corpo": "Regra de 20 páginas ninguém lê. Uma rodada de teste todo mundo entende. Com cliente é igual: mostra funcionando."
+   },
+   {
+    "t": "item",
+    "k": 2,
+    "label": "Turno curto",
+    "titulo": "Jogo bom *não deixa ninguém esperando.*",
+    "corpo": "Se a vez demora, a pessoa pega o celular. Post também: uma ideia por slide, sem enrolar."
+   },
+   {
+    "t": "item",
+    "k": 3,
+    "label": "Quase ganhei",
+    "titulo": "O *quase* faz jogar de novo.",
+    "corpo": "Ninguém pede revanche de um jogo que não entendeu. Deixe o seguidor com vontade de ver o próximo."
+   },
+   {
+    "t": "item",
+    "k": 4,
+    "label": "A mesa é o jogo",
+    "titulo": "As pessoas voltam *pelas pessoas.*",
+    "corpo": "O jogo é a desculpa. A conversa é o motivo. No Instagram, os comentários são a mesa."
+   },
+   {
+    "t": "final",
+    "foto": "estudio-moletom-verde/1745.jpg",
+    "titulo": "Qual o jogo que *mais te fez brigar* com a família?",
+    "cta": "comenta",
+    "cta_sub": "E siga @o.ighormiranda."
+   }
+  ]
+ },
+ {
+  "id": "picofim",
+  "slides": [
+   {
+    "t": "capa",
+    "foto": "viagem/piscina.jpg",
+    "chapeu": "Regra do pico e do fim",
+    "titulo": "Você não lembra da viagem inteira. *Lembra de dois momentos.*",
+    "sub": "Daniel Kahneman, Prêmio Nobel, explicou quais."
+   },
+   {
+    "t": "texto",
+    "fundo": "claro",
+    "chapeu": "O experimento",
+    "titulo": "Mão na *água gelada.*",
+    "sub": "Em 1993, Kahneman e colegas pediram a pessoas que pusessem a mão em água muito fria por 60 segundos. Em outra rodada, 60 segundos e mais 30 numa água um pouco menos fria."
+   },
+   {
+    "t": "texto",
+    "fundo": "escuro",
+    "chapeu": "O resultado",
+    "titulo": "A maioria preferiu repetir *a rodada mais longa.*",
+    "sub": "Mais tempo de dor, mas um final menos ruim. A memória guarda o pior momento e o último."
+   },
+   {
+    "t": "texto",
+    "fundo": "claro",
+    "chapeu": "Agora o seu Instagram",
+    "titulo": "O último slide *é o que fica.*",
+    "sub": "Carrossel que termina morno é esquecido, mesmo que o meio seja bom. Guarde a melhor frase pro fim."
+   },
+   {
+    "t": "texto",
+    "fundo": "escuro",
+    "chapeu": "E com o cliente",
+    "titulo": "Atendimento é lembrado *pela despedida.*",
+    "sub": "Um obrigado bem dado no fim vale mais que dez detalhes no meio."
+   },
+   {
+    "t": "final",
+    "foto": "viagem/praca.jpg",
+    "titulo": "Qual foi o *melhor fim de viagem* da sua vida?",
+    "cta": "comenta",
+    "cta_sub": "E siga @o.ighormiranda."
+   }
+  ]
+ },
+ {
+  "id": "recomeco",
+  "slides": [
+   {
+    "t": "capa",
+    "foto": "escritorio/em-pe-escritorio-janela.jpg",
+    "chapeu": "Segunda-feira, dia 1º, janeiro",
+    "titulo": "Por que tudo *começa segunda* e quase nada começa *hoje?*",
+    "sub": "Tem estudo sobre isso."
+   },
+   {
+    "t": "texto",
+    "fundo": "claro",
+    "chapeu": "Efeito recomeço",
+    "titulo": "Datas marcantes *dão coragem* pra começar.",
+    "sub": "Hengchen Dai, Katherine Milkman e Jason Riis mostraram em 2014: as idas à academia aumentam no começo da semana, do mês e do ano."
+   },
+   {
+    "t": "texto",
+    "fundo": "escuro",
+    "chapeu": "Por quê",
+    "titulo": "A data separa *o eu de antes* do eu de agora.",
+    "sub": "Os erros ficam pra trás, no \"ano passado\"."
+   },
+   {
+    "t": "texto",
+    "fundo": "claro",
+    "chapeu": "O lado ruim",
+    "titulo": "Esperar a data *também é adiar.*",
+    "sub": "Dezembro inteiro vira \"em janeiro eu começo\". E janeiro chega cheio de coisa."
+   },
+   {
+    "t": "texto",
+    "fundo": "escuro",
+    "chapeu": "Agora o seu Instagram",
+    "titulo": "Seu cliente *de janeiro* te conhece em dezembro.",
+    "sub": "Quem decide comprar no começo do ano já te viu antes. Quem some em dezembro começa janeiro do zero."
+   },
+   {
+    "t": "final",
+    "foto": "escritorio/mesa-laptop-cafe.jpg",
+    "titulo": "O que você está *deixando pra segunda?*",
+    "cta": "comenta",
+    "cta_sub": "E siga @o.ighormiranda."
+   }
+  ]
+ }
 ]
