@@ -45,7 +45,7 @@ def foto_full(p,linhas,out,n,tot,cy=0.3):
 T=7; A='estudio-blazer-azul/retrato-bracos-cruzados.jpg'; B='club-med/ski-orelha.jpg'
 split(A,['Blazer e braços cruzados.','Pra muita gente, cara de quem cobra caro.'],
       B,['Esqui aquático e careta.','Pra muita gente, cara de quem não trabalha.'],'s01.jpg',1,T,0.25,0.3)
-texto(None,['As duas fotos são','da mesma pessoa.','*Eu.*'],'s02.jpg',2,T,sub=['Mesmo cérebro, mesmo trabalho.','Só mudou a roupa e o cenário.'])
+texto(None,['As duas fotos são','da mesma pessoa.','*Eu.*'],'s02.jpg',2,T,sub=['Mesmo cérebro, em épocas','e trabalhos diferentes.'])
 texto('Princeton, 2006',['Um décimo de segundo','olhando um rosto','*já basta pra julgar.*'],'s03.jpg',3,T,
       sub=['Pesquisadores mostraram que, em 100 milissegundos,','a gente já decide se a pessoa parece','confiável e competente. Mais tempo','quase não muda a opinião.'])
 texto('No Instagram',['Seu perfil é','esse décimo','*de segundo.*'],'s04.jpg',4,T,sub=['Quem chega pela primeira vez olha a foto,','três posts e decide se fica.','Ninguém lê seu currículo antes.'])

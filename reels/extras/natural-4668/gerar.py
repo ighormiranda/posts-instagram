@@ -61,7 +61,7 @@ with open('tmp/list.txt', 'w') as f:
     for p in parts: f.write(f"file '{os.path.abspath(p)}'\n")
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', 'tmp/list.txt', '-c', 'copy', 'tmp/base.mp4'], check=True)
 
-topo([('TESTE:', 60, LM), ('falar olhando', 72, (255, 255, 255)), ('pro lado', 72, (255, 255, 255))], 'tmp/pov.png')
+Image.new('RGBA', (W, H), (0, 0, 0, 0)).save('tmp/pov.png')  # placa de teste removida a pedido do Ighor (03/12)
 topo([('a versão', 64, (255, 255, 255)), ('que vai pro ar:', 76, LM)], 'tmp/ar.png')
 
 inp = ['-i', 'tmp/base.mp4', '-i', 'tmp/pov.png', '-i', 'tmp/ar.png']
@@ -79,5 +79,5 @@ am += '[0:a]anull[au]'
 chain += ';' + am
 subprocess.run(['ffmpeg', '-v', 'error', '-y', *inp, '-filter_complex', chain, '-map', f'[{last}]', '-map', '[au]',
                 '-c:v', 'libx264', '-preset', 'slow', '-crf', '23', '-maxrate', '6M', '-bufsize', '12M', '-pix_fmt', 'yuv420p',
-                '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', 'teste-olhando-pro-lado.mp4'], check=True)
+                '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', 'olhando-pro-lado-v2.mp4'], check=True)
 print('duracao', round(t0, 1), 'cortes', [round(c, 1) for c in cortes])
