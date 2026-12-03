@@ -1,0 +1,18 @@
+{"id": "spotify",
+ "telas": [
+  {"cima": "Ontem saiu a Retrospectiva do Spotify. E você postou a sua.", "baixo": "Cachê pago pelo Spotify: *zero.*"},
+  {"cima": "Em 2025, 200 milhões abriram a retrospectiva em 24 horas.", "baixo": "Cachê pago pelo Spotify: *zero.*"},
+  {"cima": "Na campanha inteira de 2025, foram 630 milhões de compartilhamentos.", "baixo": "Cachê pago pelo Spotify: *zero.*"},
+  {"cima": "Em 2025, o Spotify bateu recorde: 751 milhões de usuários.", "baixo": "A TechCrunch ligou o recorde *à retrospectiva.*"}
+ ],
+ "quebra": {"blocos": ["A retrospectiva é um relatório de uso do aplicativo.", "O Spotify anota cada música que você toca, o ano inteiro, e em dezembro devolve isso como uma história sobre você. Em 2025, segundo o próprio Spotify, mais de 300 milhões de pessoas abriram a sua. Propaganda a gente pula. *Espelho a gente compartilha.*"]},
+ "dev": [
+  {"chapeu": "Por que todo mundo posta", "blocos": ["Cada tela fala de você: seu artista, seu gênero, seus minutos. Neste ano ainda vem um rótulo, o Status Musical.", "É o mesmo tipo de dado do extrato do cartão. Só que ninguém posta o extrato do cartão *com orgulho.*"]},
+  {"chapeu": "O ano em que deu errado", "blocos": ["Em 2024, a retrospectiva apostou em IA e a TechCrunch chamou de fracasso. Levou 62 horas pra chegar a 200 milhões de pessoas.", "Em 2025, voltou a falar de quem ouve. Chegou aos mesmos 200 milhões em *24 horas,* com 41% mais compartilhamentos."]},
+  {"chapeu": "E o seu negócio", "blocos": ["Toda empresa guarda a própria retrospectiva e nunca abre: quantos clientes atendeu, qual serviço mais saiu, qual pergunta mais ouviu.", "Isso vira post. Mas só pra quem anotou o ano inteiro, em vez de tentar lembrar *em dezembro.*"]}
+ ],
+ "cta": null,
+ "leitura": {"texto": "O Spotify só te mostra o seu ano porque registrou cada dia dele. No Instagram vale a mesma regra: o cliente lembra de quem apareceu o ano todo e conta essa história por você.", "frase": "Quem registra todo dia tem o que contar em dezembro. Quem some posta *a retrospectiva dos outros.*"},
+ "opiniao": "Cliente nenhum vai postar a sua logo. Ele posta a si mesmo. Empresa que entende isso deixa de implorar marcação e começa a dar *motivo pra ele se mostrar.*",
+ "convite": {"texto": "Se você viu o feed cheio de Spotify e pensou por que nenhum cliente posta sobre o seu negócio, me segue. Aqui eu mostro como transformar o seu dia a dia *em post.*", "foto": "escritorio/mesa-laptop-cafe.jpg", "cy": 0.35}
+}
