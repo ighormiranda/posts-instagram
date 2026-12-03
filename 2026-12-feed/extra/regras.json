@@ -1,0 +1,17 @@
+{"id":"regras-saude",
+ "telas":[
+  {"cima":"O seu anúncio pode ser *reprovado pela Meta.*","baixo":"E o seu post pode virar *processo no conselho.*"},
+  {"cima":"Pra Meta, *\"Você tem acne?\"* é proibido.","baixo":"O anúncio não pode presumir a *condição de saúde* de quem vê."},
+  {"cima":"Pro CFM, *antes e depois* agora pode.","baixo":"Com regra: indicação, resultado ruim e *complicação junto.*"},
+  {"cima":"Selfie no consultório *também pode.*","baixo":"Paciente identificável e foto melhorada *seguem proibidos.*"}
+ ],
+ "quebra":{"blocos":["Duas regras, dois fiscais. A Meta olha o anúncio. *O conselho olha o médico.*","A Resolução CFM 2.336/2023, em vigor desde março de 2024, liberou mais coisas do que proibiu. Por isso tanta clínica posta o que pode *sem saber como pode.*"],"foto":"blazer-verde-evento/explicando-gesticulando.jpg"},
+ "dev":[
+  {"chapeu":"O que mudou em 2024","blocos":["Antes e depois, preço de consulta e depoimento de paciente *passaram a ser permitidos.*","Cada um com condição. O antes e depois vem com indicação, resultado insatisfatório e possíveis complicações. O depoimento vem *sem adjetivo de superioridade* e sem promessa de resultado."]},
+  {"chapeu":"Onde o post de clínica escorrega","blocos":["Copy de vendas comum quebra regra de saúde *sem perceber.*","\"O melhor resultado da cidade\", \"Você sofre com manchas?\", foto ajeitada no aplicativo. Funciona numa loja de roupa e *vira problema numa clínica.*"]}
+ ],
+ "cta":{"oferta":"Presença 365","frase":"Na Presença 365, cada post passa por uma *checagem das regras* do conselho e da Meta antes de ir ao ar.","palavra":"PRESENÇA"},
+ "leitura":{"texto":"Publicidade de saúde tem dois juízes: o algoritmo, que reprova o anúncio, e o conselho, que julga o profissional. Postar todo dia sem conhecer os dois só aumenta a chance de errar.","frase":"Constância sem conformidade é *errar com mais frequência.*"},
+ "opiniao":"Regra de conselho protege o paciente e protege o médico. *Quem trata isso como burocracia esqueceu que confiança é o produto.*",
+ "convite":{"texto":"Eu sigo trazendo *o que muda nas regras* de quem vende saúde na internet.","foto":"estudio-blazer-marinho/sorrindo-frente-aberto.jpg","cy":0.25}
+}
