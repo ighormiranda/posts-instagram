@@ -1,0 +1,434 @@
+[
+ {
+  "id": "geleia2",
+  "telas": [
+   {
+    "cima": "Mais sabor na prateleira parece vender mais.",
+    "baixo": "Num mercado da Califórnia, *vendeu menos.*"
+   },
+   {
+    "cima": "Mesa com 24 geleias: *60%* das pessoas pararam.",
+    "baixo": "Mesa com 6 geleias: *40%* pararam."
+   },
+   {
+    "cima": "O corredor daquele mercado tinha *348* geleias.",
+    "baixo": "A mesa que mais vendeu tinha *6.*"
+   },
+   {
+    "cima": "Com 24 sabores, *3%* de quem parou comprou.",
+    "baixo": "Com 6 sabores, *30%* comprou. Dez vezes mais."
+   }
+  ],
+  "quebra": {
+   "blocos": [
+    "Sheena Iyengar e Mark Lepper montaram duas mesas de degustação num supermercado da Califórnia, nos anos 1990.",
+    "Uma com 24 geleias, outra com 6. A mesa cheia chamou mais gente. A mesa enxuta vendeu muito mais. *Opção demais trava quem precisa decidir.*"
+   ],
+   "foto": "evento-makers/maca-mordida.jpg",
+   "cy": 0.35
+  },
+  "dev": [
+   {
+    "chapeu": "Por que acontece",
+    "blocos": [
+     "Cada opção a mais é *uma decisão a mais.*",
+     "Com 24 sabores, a pessoa compara, desconfia da escolha e adia. Com 6, ela escolhe e leva. O cansaço de decidir pesa mais do que a vontade de comprar."
+    ]
+   },
+   {
+    "chapeu": "No seu Instagram",
+    "blocos": [
+     "Post com cinco pedidos *ganha zero.*",
+     "Comenta, salva, compartilha, me chama, clica no link. Quem lê não sabe o que fazer primeiro e não faz nada. Um pedido só, bem claro, sai do papel."
+    ]
+   },
+   {
+    "chapeu": "Na sua oferta",
+    "blocos": [
+     "Cardápio grande *assusta cliente novo.*",
+     "Três planos com nomes parecidos e preços próximos fazem a pessoa sair pra pensar. Uma oferta principal, bem explicada, encurta a conversa."
+    ]
+   }
+  ],
+  "cta": null,
+  "leitura": {
+   "texto": "O estudo da geleia mostra que atenção e decisão são coisas diferentes. A mesa cheia ganhou o olhar. A mesa enxuta ganhou a venda.",
+   "frase": "Quem oferece tudo *vira vitrine.* Quem oferece uma coisa *vira escolha.*"
+  },
+  "opiniao": "A maioria dos perfis pede tudo em todo post. Por isso ninguém faz nada. *Escolha um pedido* e repita até ele virar hábito de quem te segue.",
+  "convite": {
+   "texto": "Se você olhou pro seu último post e contou *mais de um pedido nele,* me segue. Aqui a gente simplifica.",
+   "foto": "evento-makers/conversa-em-pe.jpg",
+   "cy": 0.3
+  }
+ },
+ {
+  "id": "uniforme",
+  "telas": [
+   {
+    "cima": "Steve Jobs: gola alta preta, jeans e tênis cinza.",
+    "baixo": "Pediu ao estilista Issey Miyake *várias golas iguais.*"
+   },
+   {
+    "cima": "Karl Lagerfeld, estilista da Chanel: óculos escuros e rabo de cavalo branco.",
+    "baixo": "Virou figura *reconhecida em qualquer lugar.*"
+   },
+   {
+    "cima": "Mark Zuckerberg: a mesma camiseta cinza todo dia.",
+    "baixo": "Disse que não quer gastar energia *com o que é bobo.*"
+   },
+   {
+    "cima": "Seu Instagram: cor, letra e jeito novos toda semana.",
+    "baixo": "E você ainda quer *ser reconhecido de longe.*"
+   }
+  ],
+  "quebra": {
+   "blocos": [
+    "Três nomes que resolveram a aparência uma vez e nunca mais mexeram nela.",
+    "Jobs contou ao biógrafo Walter Isaacson que pediu várias golas iguais. Zuckerberg explicou numa sessão de perguntas em 2014 que não quer gastar energia com o que é bobo. *Repetir libera a cabeça e vira marca.*"
+   ],
+   "foto": "estudio-branco-camisa-preta/serio-frente.jpg",
+   "cy": 0.25
+  },
+  "dev": [
+   {
+    "chapeu": "O efeito colateral",
+    "blocos": [
+     "A repetição *virou marca.*",
+     "Ninguém precisa ver o rosto pra saber que é o Jobs no palco. A silhueta basta. O que era pra economizar decisão acabou virando reconhecimento."
+    ]
+   },
+   {
+    "chapeu": "No feed",
+    "blocos": [
+     "Quem muda de cara toda semana *começa do zero toda semana.*",
+     "O seguidor reconhece um perfil pela cor, pela letra e pelo jeito de começar o post. Quando tudo muda, ele passa reto sem saber que era você."
+    ]
+   }
+  ],
+  "cta": {
+   "oferta": "Presença 365",
+   "frase": "Quer um perfil *com cara de marca* aparecendo todo dia sem você pensar nisso?",
+   "palavra": "PRESENÇA"
+  },
+  "leitura": {
+   "texto": "Criatividade vai no assunto. O formato pode e deve se repetir, do mesmo jeito que a roupa do Jobs se repetia enquanto os produtos mudavam.",
+   "frase": "Quem muda tudo todo dia *some no feed.* Quem repete o formato *vira assinatura.*"
+  },
+  "opiniao": "Perfil que troca de identidade visual a cada mês está pagando pra ser esquecido. *Escolha um uniforme* e use até enjoar. O seguidor ainda nem começou a reparar.",
+  "convite": {
+   "texto": "Se o seu feed parece *de três empresas diferentes,* me segue. A gente resolve isso por aqui.",
+   "foto": "estudio-branco-camisa-preta/sorrindo-bracos-cruzados.jpg",
+   "cy": 0.25
+  }
+ },
+ {
+  "id": "chatgpt",
+  "telas": [
+   {
+    "cima": "Antes, o cliente procurava você no Google.",
+    "baixo": "Hoje ele também *pergunta pro ChatGPT.*"
+   },
+   {
+    "cima": "Outubro de 2025: ChatGPT com *800 milhões* de usuários por semana.",
+    "baixo": "Fevereiro de 2026: *900 milhões.*"
+   },
+   {
+    "cima": "O Google segue gigante: *5 trilhões* de buscas por ano.",
+    "baixo": "Mas agora divide a primeira pergunta *com as IAs.*"
+   },
+   {
+    "cima": "No Google, você aparecia numa lista de dez.",
+    "baixo": "Na IA, ela costuma indicar *só alguns nomes.*"
+   }
+  ],
+  "quebra": {
+   "blocos": [
+    "Em fevereiro de 2026, a OpenAI anunciou que o ChatGPT chegou a 900 milhões de usuários por semana.",
+    "O Google, pelo número que a própria empresa divulgou em 2025, passa de 5 trilhões de buscas por ano. *O cliente agora pergunta em dois lugares.*"
+   ],
+   "foto": "estudio-camisa-roxa/apontando-cima.jpg",
+   "cy": 0.25
+  },
+  "dev": [
+   {
+    "chapeu": "O que muda",
+    "blocos": [
+     "A IA responde *com nomes.*",
+     "Quando alguém pergunta qual a melhor clínica ou o melhor contador da cidade, a resposta vem pronta. Quem não aparece ali nem entra na comparação."
+    ]
+   },
+   {
+    "chapeu": "Como a IA escolhe",
+    "blocos": [
+     "Ela lê o que existe *sobre você na internet.*",
+     "Site, perfil, avaliações, entrevistas, posts que explicam o que você faz. Quem publica com constância deixa mais rastro pra ser encontrado."
+    ]
+   },
+   {
+    "chapeu": "O teste",
+    "blocos": [
+     "Pergunta pro ChatGPT *quem resolve o seu problema* na sua cidade.",
+     "Se o seu nome não aparecer, você já sabe o que falta: conteúdo que explique o que você faz, com frequência, em mais de um lugar."
+    ]
+   }
+  ],
+  "cta": null,
+  "leitura": {
+   "texto": "A busca não acabou. Ela ganhou um segundo balcão, e nesse balcão a resposta vem com poucos nomes.",
+   "frase": "No Google você disputava *posição.* Na IA você disputa *ser lembrado.*"
+  },
+  "opiniao": "Daqui a pouco, *não aparecer na resposta da IA* vai pesar igual a não ter site em 2010. Quem começar agora vai parecer visionário. Quem esperar vai parecer atrasado.",
+  "convite": {
+   "texto": "Se você perguntou pro ChatGPT e *o seu nome não apareceu,* me segue. Aqui eu mostro como mudar isso.",
+   "foto": "estudio-camisa-roxa/apontando-lado.jpg",
+   "cy": 0.25
+  }
+ },
+ {
+  "id": "asch",
+  "telas": [
+   {
+    "cima": "Sozinhas, as pessoas acertaram qual linha era maior.",
+    "baixo": "Erro de *menos de 1%.*"
+   },
+   {
+    "cima": "Com um grupo combinado dando a resposta errada:",
+    "baixo": "*cerca de um terço* das respostas seguiu o grupo."
+   },
+   {
+    "cima": "Quantos seguiram o grupo pelo menos uma vez?",
+    "baixo": "*75%* dos participantes."
+   },
+   {
+    "cima": "Era só comparar o tamanho de três linhas.",
+    "baixo": "Imagina escolher *um médico ou uma empresa.*"
+   }
+  ],
+  "quebra": {
+   "blocos": [
+    "Em 1951, o psicólogo Solomon Asch pôs estudantes numa sala com atores que davam a resposta errada de propósito.",
+    "A tarefa era fácil: dizer qual linha tinha o mesmo tamanho de outra. Mesmo assim, três em cada quatro seguiram o grupo ao menos uma vez. *A gente confia no que os outros já escolheram.*"
+   ],
+   "foto": "evento-makers/cubo-verde-plateia.jpg",
+   "cy": 0.4
+  },
+  "dev": [
+   {
+    "chapeu": "Por que acontece",
+    "blocos": [
+     "Seguir o grupo *parece seguro.*",
+     "Quando a dúvida aparece, o cérebro usa o comportamento dos outros como atalho. Se todo mundo escolheu, deve ter motivo."
+    ]
+   },
+   {
+    "chapeu": "No seu negócio",
+    "blocos": [
+     "Depoimento, comentário e cliente marcado *são o grupo.*",
+     "Quem chega no seu perfil e vê gente real falando bem de você decide mais rápido. Quem vê um perfil vazio procura outro."
+    ]
+   },
+   {
+    "chapeu": "O cuidado",
+    "blocos": [
+     "Prova social *inventada* cai rápido.",
+     "Número falso e depoimento de mentira aparecem na primeira conversa. Mostre os poucos casos reais que você tem, com nome e autorização."
+    ]
+   }
+  ],
+  "cta": null,
+  "leitura": {
+   "texto": "O estudo de Asch mostra que a decisão quase nunca é só nossa. A gente olha pro lado antes de escolher.",
+   "frase": "Quem não mostra quem já escolheu você *deixa o cliente escolhendo sozinho.*"
+  },
+  "opiniao": "Tem empresa com dez anos de cliente satisfeito e *zero depoimento no perfil.* É como fazer festa boa e não deixar ninguém tirar foto.",
+  "convite": {
+   "texto": "Se o seu perfil tem *mais promessa do que prova,* me segue. Aqui a gente muda isso.",
+   "foto": "evento-makers/conversando-sorrindo.jpg",
+   "cy": 0.3
+  }
+ },
+ {
+  "id": "halo",
+  "telas": [
+   {
+    "cima": "Soldado bonito e bem postado.",
+    "baixo": "Os oficiais davam nota alta *até pra inteligência.*"
+   },
+   {
+    "cima": "Uma qualidade que aparece de longe.",
+    "baixo": "Contamina a nota *de todas as outras.*"
+   },
+   {
+    "cima": "O psicólogo Edward Thorndike mediu isso *em 1920.*",
+    "baixo": "Chamou de *efeito halo.*"
+   },
+   {
+    "cima": "Seu perfil mal cuidado no primeiro olhar.",
+    "baixo": "Pode estar *baixando a nota* do seu trabalho."
+   }
+  ],
+  "quebra": {
+   "blocos": [
+    "Em 1920, Edward Thorndike analisou as notas que oficiais do Exército davam aos próprios soldados.",
+    "Quem ia bem num quesito ia bem em quase todos, como se uma impressão boa contaminasse o resto. *A primeira qualidade que a gente vê vira lente pras outras.*"
+   ],
+   "foto": "estudio-blazer-azul/retrato-bracos-cruzados.jpg",
+   "cy": 0.25
+  },
+  "dev": [
+   {
+    "chapeu": "Funciona pros dois lados",
+    "blocos": [
+     "Uma impressão ruim *também contamina.*",
+     "Foto escura, bio confusa, último post de seis meses atrás. Antes de ler o que você sabe, a pessoa já te deu uma nota baixa."
+    ]
+   },
+   {
+    "chapeu": "Onde mora o halo",
+    "blocos": [
+     "Foto, bio e os *três primeiros posts.*",
+     "É isso que aparece quando alguém abre o seu perfil. Se esses três passam competência, o resto ganha o benefício da dúvida."
+    ]
+   }
+  ],
+  "cta": {
+   "oferta": "Presença 365",
+   "frase": "Quer o seu perfil causando *boa primeira impressão* todo dia?",
+   "palavra": "PRESENÇA"
+  },
+  "leitura": {
+   "texto": "O efeito halo explica por que gente competente perde cliente pra gente mediana: a primeira impressão chega antes do trabalho.",
+   "frase": "Ninguém vê sua competência *antes de ver seu perfil.*"
+  },
+  "opiniao": "Tem profissional excelente escondido atrás de *um perfil que parece abandonado.* E tem profissional mediano lotado porque cuidou da vitrine. Não é justo. Mas é assim.",
+  "convite": {
+   "texto": "Se você abriu o seu perfil agora e *daria nota baixa pra ele,* me segue.",
+   "foto": "estudio-blazer-marinho/olhar-lado-abotoando.jpg",
+   "cy": 0.25
+  }
+ },
+ {
+  "id": "parkinson",
+  "telas": [
+   {
+    "cima": "Uma tarefa de 30 minutos com prazo de uma semana.",
+    "baixo": "*Leva a semana inteira.*"
+   },
+   {
+    "cima": "Uma senhora com o dia livre pra mandar um cartão-postal.",
+    "baixo": "*Gasta o dia inteiro* nisso."
+   },
+   {
+    "cima": "Escrito por C. Northcote Parkinson, na *The Economist, em 1955.*",
+    "baixo": "O trabalho ocupa *todo o tempo disponível.*"
+   },
+   {
+    "cima": "Seu post sem dia marcado pra sair.",
+    "baixo": "*Nunca fica pronto.*"
+   }
+  ],
+  "quebra": {
+   "blocos": [
+    "Em 1955, o historiador C. Northcote Parkinson publicou um ensaio na revista The Economist que virou lei.",
+    "O exemplo mais famoso é de uma senhora que passa o dia inteiro escolhendo, escrevendo e postando um único cartão-postal. *O trabalho se expande até ocupar o tempo que você dá pra ele.*"
+   ],
+   "foto": "blazer-bege/anotando-mao-no-queixo.jpg",
+   "cy": 0.3
+  },
+  "dev": [
+   {
+    "chapeu": "Por que acontece",
+    "blocos": [
+     "Sem prazo curto, *tudo vira ajuste.*",
+     "Mais uma revisão, mais uma troca de cor, mais uma ideia. O tempo sobrando vira perfeccionismo, e o perfeccionismo vira atraso."
+    ]
+   },
+   {
+    "chapeu": "No Instagram",
+    "blocos": [
+     "Post sem data *fica eternamente quase pronto.*",
+     "Quem trabalha com calendário fixo publica. Quem espera inspiração passa o mês editando o mesmo carrossel."
+    ]
+   },
+   {
+    "chapeu": "Na prática",
+    "blocos": [
+     "Dê *menos tempo* pra cada tarefa.",
+     "Uma hora pra gravar os vídeos da semana. Vinte minutos pra aprovar os posts. O prazo curto corta o detalhe que ninguém ia notar."
+    ]
+   }
+  ],
+  "cta": null,
+  "leitura": {
+   "texto": "A lei de Parkinson mostra que tempo de sobra raramente vira qualidade. Quase sempre vira demora.",
+   "frase": "Feito na hora marcada *ganha do perfeito* que nunca sai."
+  },
+  "opiniao": "Metade dos posts perfeitos que você imaginou este ano *ainda está no rascunho.* O seu concorrente postou o mediano dele trinta vezes.",
+  "convite": {
+   "texto": "Se você tem *um post pronto há semanas* esperando a hora certa, me segue. Aqui a gente publica.",
+   "foto": "evento-makers/andando-com-cafe.jpg",
+   "cy": 0.3
+  }
+ },
+ {
+  "id": "esquecimento",
+  "telas": [
+   {
+    "cima": "Você aprende uma coisa hoje.",
+    "baixo": "Boa parte dela *some em poucos dias.*"
+   },
+   {
+    "cima": "Hermann Ebbinghaus mediu isso *em 1885.*",
+    "baixo": "Testando a própria memória, *sílaba por sílaba.*"
+   },
+   {
+    "cima": "O que ele descobriu: o esquecimento é *mais rápido no começo.*",
+    "baixo": "E desacelera *a cada vez que você revisa.*"
+   },
+   {
+    "cima": "Seu cliente te viu uma vez, em março.",
+    "baixo": "Em dezembro, *ele nem lembra do seu nome.*"
+   }
+  ],
+  "quebra": {
+   "blocos": [
+    "Em 1885, o psicólogo alemão Hermann Ebbinghaus decorou listas de sílabas sem sentido e mediu quanto ele mesmo esquecia com o passar do tempo.",
+    "Nasceu ali a curva do esquecimento: a memória cai rápido nos primeiros dias e só se firma com repetição. *Lembrança é coisa que se renova.*"
+   ],
+   "foto": "estudio-camisa-roxa/dedo-na-testa.jpg",
+   "cy": 0.25
+  },
+  "dev": [
+   {
+    "chapeu": "O que segura a memória",
+    "blocos": [
+     "Revisão *em intervalos.*",
+     "Cada vez que a pessoa reencontra a informação, a queda fica mais lenta. Por isso a gente lembra do que vê toda semana e esquece o que viu uma vez."
+    ]
+   },
+   {
+    "chapeu": "No seu negócio",
+    "blocos": [
+     "Cada post é *uma revisão de você.*",
+     "Quem te segue precisa te reencontrar pra continuar lembrando que você existe. O cliente que sumiu do seu radar quase sempre só esqueceu."
+    ]
+   }
+  ],
+  "cta": {
+   "oferta": "Presença 365",
+   "frase": "Quer que o seu cliente *lembre de você toda semana* sem você precisar postar?",
+   "palavra": "PRESENÇA"
+  },
+  "leitura": {
+   "texto": "A curva de Ebbinghaus vale pra matéria de prova e vale pra marca. O que não é repetido é esquecido, por melhor que tenha sido.",
+   "frase": "O que tira você da cabeça do cliente *é a falta de lembrete.*"
+  },
+  "opiniao": "Indicação boca a boca é linda, mas tem prazo de validade. *Se você some do Instagram,* o cliente satisfeito indica o concorrente que ele viu ontem.",
+  "convite": {
+   "texto": "Se tem cliente antigo que *talvez nem lembre mais de você,* me segue. Aqui a gente resolve isso.",
+   "foto": "estudio-camisa-roxa/serio.jpg",
+   "cy": 0.25
+  }
+ }
+]
