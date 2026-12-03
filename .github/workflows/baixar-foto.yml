@@ -15,4 +15,4 @@ jobs:
             curl -sL -A "LigaBot/1.0 (contato via github)" -o "fotos/terceiros/$nome" "$url"
           done < fotos/terceiros/baixar.txt
           git config user.name "github-actions"; git config user.email "actions@github.com"
-          git add fotos/terceiros; git commit -m "Baixa fotos de terceiros" || true; git push
+          git add fotos/terceiros; git commit -m "Baixa fotos de terceiros" || true; git pull --rebase; git push
