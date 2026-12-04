@@ -2,3 +2,6 @@ muse-social.jpg https://about.fb.com/wp-content/uploads/2026/09/Introducing-Muse
 muse-sizzle.mp4 https://about.fb.com/wp-content/uploads/2026/09/Introducing-Muse_Sizzle-Video.mp4
 muse-shopping.mp4 https://about.fb.com/wp-content/uploads/2026/09/Muse_Shopping.mp4
 muse-fieldtrip.mp4 https://about.fb.com/wp-content/uploads/2026/09/Muse_FieldTrip.mp4
+jobs-2010.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Steve_Jobs_Headshot_2010-CROP_(cropped_2).jpg?width=1600
+zuckerberg-f8-2019.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Mark_Zuckerberg_F8_2019_Keynote_(32830578717)_(cropped).jpg?width=1600
+lagerfeld-cannes.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Karl_Lagerfeld_Cannes.jpg?width=1600
