@@ -1,0 +1,89 @@
+[
+ {
+  "id": "muse3",
+  "telas": [
+   {
+    "cima": "O Muse vai *substituir* quem cuida do seu Instagram?",
+    "baixo": "Fui ver o que *a Meta diz que ele faz.*",
+    "foto_cima": "terceiros/muse-frames/sizzle-2.jpg",
+    "cy_cima": 0.5,
+    "faixa": true,
+    "grad": 430,
+    "grad_max": 252
+   },
+   {
+    "cima": "Ele lê *os números* da sua conta.",
+    "baixo": "E aponta o que *funciona e o que não.*",
+    "foto_cima": "terceiros/muse-frames/sizzle-3.jpg",
+    "cy_cima": 0.5,
+    "foto_baixo": "terceiros/muse-frames/shopping-1.jpg",
+    "cy_baixo": 0.5,
+    "faixa": true,
+    "grad": 430,
+    "grad_max": 252
+   },
+   {
+    "cima": "Ele *rascunha* a campanha da semana.",
+    "baixo": "Mas nada sai *sem a sua aprovação.*",
+    "foto_cima": "terceiros/muse-frames/fieldtrip-5.jpg",
+    "cy_cima": 0.45,
+    "foto_baixo": "terceiros/muse-frames/shopping-5.jpg",
+    "cy_baixo": 0.5,
+    "faixa": true,
+    "grad": 430,
+    "grad_max": 252
+   },
+   {
+    "cima": "Quem decide, aprova *e aparece* continua sendo você.",
+    "baixo": "E é aí que *a maioria trava.*",
+    "foto_cima": "terceiros/muse-frames/fieldtrip-6.jpg",
+    "cy_cima": 0.25,
+    "faixa": true,
+    "grad": 430,
+    "grad_max": 252
+   }
+  ],
+  "quebra": {
+   "blocos": [
+    "Ferramenta *nunca foi o problema.*",
+    "ChatGPT existe desde 2022. Canva, desde 2013. Quem tinha tempo já postava. *Quem não tinha, continua sem.*"
+   ],
+   "foto": "terceiros/muse-frames/sizzle-1.jpg",
+   "cy": 0.5
+  },
+  "dev": [
+   {
+    "chapeu": "O que muda",
+    "blocos": [
+     "Fazer post *ficou mais barato.*",
+     "Rascunho, legenda e ideia saem em segundos. Quem vende só o post vai sofrer. *Quem entrega resultado segue firme.*"
+    ]
+   },
+   {
+    "chapeu": "O que fica",
+    "blocos": [
+     "Alguém precisa *decidir todo dia.*",
+     "Sobre o que falar, o que é verdade, o que combina com a sua marca. O agente pergunta. *Alguém tem que responder.*"
+    ]
+   },
+   {
+    "chapeu": "O que eu faço",
+    "blocos": [
+     "Eu uso as IAs *pra você não precisar.*",
+     "Na Presença 365 a gente testa as ferramentas novas, inclusive o Muse, monta os posts e você só aprova. *Link na bio.*"
+    ]
+   }
+  ],
+  "cta": null,
+  "leitura": {
+   "texto": "A Meta anunciou o Muse pra pequenas empresas em 29 de setembro de 2026. Ele conecta Instagram, Página e conta de anúncios, e nada é publicado sem aprovação de quem é dono.",
+   "frase": "IA nova não cria *tempo novo.*"
+  },
+  "opiniao": "A IA vai fazer o post. Alguém ainda precisa *decidir o que dizer.*",
+  "convite": {
+   "texto": "Segue pra entender *IA sem medo.*",
+   "foto": "terceiros/muse-social.jpg",
+   "cy": 0.5
+  }
+ }
+]
