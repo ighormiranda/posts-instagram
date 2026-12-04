@@ -1,0 +1,82 @@
+{
+ "id": "muse",
+ "telas": [
+  {
+   "cima": "A Meta liberou *de graça* um agente de IA no Brasil.",
+   "baixo": "Ele compara preço, reserva carro e *compra por você.*",
+   "foto_cima": "terceiros/muse-social.jpg",
+   "cy_cima": 0.5,
+   "foto_baixo": "terceiros/muse-frames/shopping-3.jpg",
+   "cy_baixo": 0.55,
+   "grad": 430,
+   "grad_max": 252,
+   "faixa": true
+  },
+  {
+   "cima": "Funciona no app, no site e *no WhatsApp.*",
+   "baixo": "Desde 3 de dezembro, *pra maiores de 18.*",
+   "foto_cima": "terceiros/muse-frames/sizzle-1.jpg",
+   "cy_cima": 0.5,
+   "grad": 430,
+   "grad_max": 252,
+   "faixa": true
+  },
+  {
+   "cima": "Você pede: *planeja a minha viagem.*",
+   "baixo": "Ele pesquisa, compara e *pede o seu ok antes de pagar.*",
+   "foto_cima": "terceiros/muse-frames/sizzle-5.jpg",
+   "cy_cima": 0.3,
+   "foto_baixo": "terceiros/muse-frames/shopping-5.jpg",
+   "cy_baixo": 0.55,
+   "grad": 430,
+   "grad_max": 252,
+   "faixa": true
+  },
+  {
+   "cima": "Seu cliente ganhou um *assistente pessoal.*",
+   "baixo": "E é ele que escolhe *quem entra na comparação.*"
+  }
+ ],
+ "quebra": {
+  "blocos": [
+   "O nome é *Muse*, o agente de IA da Meta.",
+   "Chegou aos Estados Unidos em 8 de setembro, a Singapura em 27 de outubro e ao Brasil em 3 de dezembro. Já vem com mais de 20 parceiros, como Magalu, Shopee, Localiza e Wellhub. *O uso do dia a dia é gratuito.*"
+  ],
+  "foto": "terceiros/muse-frames/sizzle-2.jpg",
+  "cy": 0.5
+ },
+ "dev": [
+  {
+   "chapeu": "Como usar em 4 passos",
+   "blocos": [
+    "Baixa o app, entra no site ou *chama no WhatsApp.*",
+    "Dá um nome e um jeito de falar pra ele. Liga só os parceiros que você usa. Pede a tarefa e *aprova antes de ele comprar ou mandar e-mail.*"
+   ]
+  },
+  {
+   "chapeu": "O que muda pro seu negócio",
+   "blocos": [
+    "Antes o cliente pesquisava. *Agora ele delega.*",
+    "Se um agente vai comparar pelo cliente, a sua empresa precisa estar onde a IA procura: site claro, preço, avaliação e informação atualizada. *Quem não aparece fica fora da lista.*"
+   ]
+  },
+  {
+   "chapeu": "Testa hoje",
+   "blocos": [
+    "Pede pra ele indicar uma empresa como a sua *na sua cidade.*",
+    "Se você não apareceu, já sabe por onde começar: site, Google e Instagram falando a mesma coisa, *todo dia.*"
+   ]
+  }
+ ],
+ "cta": null,
+ "leitura": {
+  "texto": "Agente de IA é um assistente que vai além da resposta: ele executa a tarefa. O Muse pesquisa, compara e espera o seu ok pra fechar.",
+  "frase": "Quem vende pra gente agora *precisa convencer a IA primeiro.*"
+ },
+ "opiniao": "O Google ensinou a gente a aparecer pra quem busca. *Os agentes vão premiar quem é fácil de recomendar.*",
+ "convite": {
+  "texto": "Eu sigo testando essas IAs *pra você não perder tempo.*",
+  "foto": "terceiros/muse-social.jpg",
+  "cy": 0.5
+ }
+}

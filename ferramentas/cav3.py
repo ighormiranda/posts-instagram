@@ -96,7 +96,7 @@ def tela(t, n, out):
         tem_foto = bool(t.get(kf))
         if tem_foto:
             im.paste(foto(t[kf], W, h, t.get('cy_' + k, 0.3)), (0, y0))
-            gradiente(im, 0, y0 + h - 330, W, y0 + h)
+            gradiente(im, 0, y0 + h - t.get('grad', 330), W, y0 + h, t.get('grad_max', 235))
             cor, cord = BRANCO, LIMA
         else:
             fundo, cor, cord = (PRETO, BRANCO, LIMA) if i == 0 else (OSSO, PRETO, VERDE)
@@ -110,6 +110,9 @@ def tela(t, n, out):
             topo = y0 + h - 60 - (40 if i == 1 else 0) - hh
         else:
             topo = y0 + (h - hh) // 2 - (20 if i == 1 else 0)
+        if tem_foto and t.get('faixa'):
+            # print de tela claro atrás do texto: faixa preta sólida pra leitura
+            d.rectangle((0, topo - 34, W, y0 + h), fill=PRETO)
         escreve(d, t[k], M, topo, SER(tam), SERI(tam), cor, cord, W - 2 * M, lh, centro=True, stroke=2 if tem_foto else 0)
     d.rectangle((0, h, W, h + 6), fill=LIMA)
     rodape(d, n, CINZA)
