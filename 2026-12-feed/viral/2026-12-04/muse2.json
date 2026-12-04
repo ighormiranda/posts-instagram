@@ -1,0 +1,18 @@
+{"id":"muse2",
+ "telas":[
+  {"cima":"Todo mundo tá falando *do Muse.*","baixo":"Pouca gente sabe *o que pedir pra ele.*","foto_cima":"terceiros/muse-frames/sizzle-2.jpg","cy_cima":0.5,"faixa":true,"grad":430,"grad_max":252},
+  {"cima":"Pede pra ele *comparar preço* antes de comprar.","baixo":"Ele mostra o pedido e *espera o seu ok.*","foto_cima":"terceiros/muse-frames/shopping-1.jpg","cy_cima":0.35,"foto_baixo":"terceiros/muse-frames/shopping-5.jpg","cy_baixo":0.5,"faixa":true,"grad":430,"grad_max":252},
+  {"cima":"Pede pra *planejar a viagem* inteira.","baixo":"Ou pra *preencher aquele formulário* chato.","foto_cima":"terceiros/muse-frames/sizzle-5.jpg","cy_cima":0.3,"foto_baixo":"terceiros/muse-frames/fieldtrip-3.jpg","cy_baixo":0.4,"faixa":true,"grad":430,"grad_max":252},
+  {"cima":"Pede pra *montar uma rotina* de treino ou de projeto.","baixo":"E pra virar o que se repete *num comando só.*","foto_cima":"terceiros/muse-frames/sizzle-3.jpg","cy_cima":0.5,"faixa":true,"grad":430,"grad_max":252}
+ ],
+ "quebra":{"blocos":["O pedido *manda no resultado.*","Agente faz o que você pede, do jeito que você pede. Pedido vago volta genérico, igual com estagiário no primeiro dia. *Quem sabe delegar sai na frente.*"],"foto":"terceiros/muse-frames/sizzle-1.jpg","cy":0.5},
+ "dev":[
+  {"chapeu":"Pedido fraco x pedido bom","blocos":["Fraco: *me ajuda com a viagem.*","Bom: acha voo de São Paulo pra Recife entre 10 e 14 de janeiro, até R$ 1.500 por pessoa, saindo depois das 9h, e *me mostra as 3 melhores opções antes de reservar.*"]},
+  {"chapeu":"Os cuidados","blocos":["Você escolhe *o que ele pode acessar.*","Ele pede aprovação antes de mandar e-mail ou fechar compra. Lê o resumo com calma antes de aprovar: *quem decide é você.*"]},
+  {"chapeu":"Pra quem tem negócio","blocos":["Começa pelo que te *rouba tempo toda semana.*","Orçamento de fornecedor, viagem de trabalho, agenda. Testa numa tarefa pequena *antes de entregar uma grande.*"]}
+ ],
+ "cta":null,
+ "leitura":{"texto":"O Muse é gratuito no uso do dia a dia, funciona no app, no site e no WhatsApp, e continua trabalhando com o app fechado.","frase":"Agente bom não salva *pedido ruim.*"},
+ "opiniao":"A habilidade de 2027 vai ser *pedir bem.* Pra gente, pra IA e pro estagiário.",
+ "convite":{"texto":"Segue pra aprender a *pedir melhor pra IA.*","foto":"terceiros/muse-social.jpg","cy":0.5}
+}
