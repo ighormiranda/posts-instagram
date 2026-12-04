@@ -115,6 +115,8 @@ def tela(t, n, out):
             d.rectangle((0, topo - 34, W, y0 + h), fill=PRETO)
         escreve(d, t[k], M, topo, SER(tam), SERI(tam), cor, cord, W - 2 * M, lh, centro=True, stroke=2 if tem_foto else 0)
     d.rectangle((0, h, W, h + 6), fill=LIMA)
+    if t.get('credito'):
+        fc = MONO(18); d.text((W - M - d.textlength(t['credito'], font=fc), 24), t['credito'], font=fc, fill=CINZA)
     rodape(d, n, CINZA)
     im.save(out, quality=92)
 
@@ -178,13 +180,22 @@ def opiniao_slide(o, out):
 
 def convite_slide(c, out):
     im = Image.new('RGB', (W, H), PRETO)
-    im.paste(foto(c['foto'], W, H, c.get('cy', 0.3)), (0, 0))
-    gradiente(im, 0, 520, W, H, 245)
-    d = ImageDraw.Draw(im)
-    hh = altura(d, c['texto'], SER(54), SERI(54), W - 2 * M, 64)
-    y = 1150 - hh
-    escreve(d, c['texto'], M, y, SER(54), SERI(54), BRANCO, LIMA, W - 2 * M, 64, stroke=1)
-    d.text((M, 1190), 'Segue @o.ighormiranda', font=SANSB(34), fill=LIMA)
+    if c.get('foto'):
+        im.paste(foto(c['foto'], W, H, c.get('cy', 0.3)), (0, 0))
+        gradiente(im, 0, 520, W, H, 245)
+        d = ImageDraw.Draw(im)
+        hh = altura(d, c['texto'], SER(54), SERI(54), W - 2 * M, 64)
+        y = 1150 - hh
+        escreve(d, c['texto'], M, y, SER(54), SERI(54), BRANCO, LIMA, W - 2 * M, 64, stroke=1)
+        d.text((M, 1190), 'Segue @o.ighormiranda', font=SANSB(34), fill=LIMA)
+    else:
+        # sem foto (post que não fala do Ighor): tela tipográfica centralizada
+        d = ImageDraw.Draw(im)
+        hh = altura(d, c['texto'], SER(66), SERI(66), W - 2 * M, 78)
+        y = (H - hh) // 2 - 60
+        d.rectangle((M, y - 70, M + 90, y - 64), fill=LIMA)
+        escreve(d, c['texto'], M, y, SER(66), SERI(66), BRANCO, LIMA, W - 2 * M, 78)
+        d.text((M, y + hh + 50), 'Segue @o.ighormiranda', font=SANSB(40), fill=LIMA)
     rodape(d, 11)
     im.save(out, quality=92)
 

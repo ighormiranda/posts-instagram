@@ -23,9 +23,7 @@
    "blocos": [
     "Sheena Iyengar e Mark Lepper montaram duas mesas de degustação num supermercado da Califórnia, nos anos 1990.",
     "Uma com 24 geleias, outra com 6. A mesa cheia chamou mais gente. A mesa enxuta vendeu muito mais. *Opção demais trava quem precisa decidir.*"
-   ],
-   "foto": "evento-makers/maca-mordida.jpg",
-   "cy": 0.35
+   ]
   },
   "dev": [
    {
@@ -57,9 +55,7 @@
   },
   "opiniao": "A maioria dos perfis pede tudo em todo post. Por isso ninguém faz nada. *Escolha um pedido* e repita até ele virar hábito de quem te segue.",
   "convite": {
-   "texto": "Se você olhou pro seu último post e contou *mais de um pedido nele,* me segue. Aqui a gente simplifica.",
-   "foto": "evento-makers/conversa-em-pe.jpg",
-   "cy": 0.3
+   "texto": "Se você olhou pro seu último post e contou *mais de um pedido nele,* me segue. Aqui a gente simplifica."
   }
  },
  {
@@ -67,15 +63,24 @@
   "telas": [
    {
     "cima": "Steve Jobs: gola alta preta, jeans e tênis cinza.",
-    "baixo": "Pediu ao estilista Issey Miyake *várias golas iguais.*"
+    "baixo": "Pediu ao estilista Issey Miyake *várias golas iguais.*",
+    "foto_cima": "terceiros/jobs-2010.jpg",
+    "cy_cima": 0.25,
+    "credito": "Foto: Matthew Yohe / Wikimedia Commons (CC BY-SA 3.0)"
    },
    {
     "cima": "Karl Lagerfeld, estilista da Chanel: óculos escuros e rabo de cavalo branco.",
-    "baixo": "Virou figura *reconhecida em qualquer lugar.*"
+    "baixo": "Virou figura *reconhecida em qualquer lugar.*",
+    "foto_cima": "terceiros/lagerfeld-cannes.jpg",
+    "cy_cima": 0.12,
+    "credito": "Foto: Georges Biard / Wikimedia Commons (CC BY-SA 3.0)"
    },
    {
     "cima": "Mark Zuckerberg: a mesma camiseta cinza todo dia.",
-    "baixo": "Disse que não quer gastar energia *com o que é bobo.*"
+    "baixo": "Disse que não quer gastar energia *com o que é bobo.*",
+    "foto_cima": "terceiros/zuckerberg-f8-2019.jpg",
+    "cy_cima": 0.1,
+    "credito": "Foto: Anthony Quintano / Wikimedia Commons (CC BY 2.0)"
    },
    {
     "cima": "Seu Instagram: cor, letra e jeito novos toda semana.",
@@ -86,9 +91,7 @@
    "blocos": [
     "Três nomes que resolveram a aparência uma vez e nunca mais mexeram nela.",
     "Jobs contou ao biógrafo Walter Isaacson que pediu várias golas iguais. Zuckerberg explicou numa sessão de perguntas em 2014 que não quer gastar energia com o que é bobo. *Repetir libera a cabeça e vira marca.*"
-   ],
-   "foto": "estudio-branco-camisa-preta/serio-frente.jpg",
-   "cy": 0.25
+   ]
   },
   "dev": [
    {
@@ -117,9 +120,7 @@
   },
   "opiniao": "Perfil que troca de identidade visual a cada mês está pagando pra ser esquecido. *Escolha um uniforme* e use até enjoar. O seguidor ainda nem começou a reparar.",
   "convite": {
-   "texto": "Se o seu feed parece *de três empresas diferentes,* me segue. A gente resolve isso por aqui.",
-   "foto": "estudio-branco-camisa-preta/sorrindo-bracos-cruzados.jpg",
-   "cy": 0.25
+   "texto": "Se o seu feed parece *de três empresas diferentes,* me segue. A gente resolve isso por aqui."
   }
  },
  {
@@ -146,9 +147,7 @@
    "blocos": [
     "Em fevereiro de 2026, a OpenAI anunciou que o ChatGPT chegou a 900 milhões de usuários por semana.",
     "O Google, pelo número que a própria empresa divulgou em 2025, passa de 5 trilhões de buscas por ano. *O cliente agora pergunta em dois lugares.*"
-   ],
-   "foto": "estudio-camisa-roxa/apontando-cima.jpg",
-   "cy": 0.25
+   ]
   },
   "dev": [
    {
@@ -180,9 +179,7 @@
   },
   "opiniao": "Daqui a pouco, *não aparecer na resposta da IA* vai pesar igual a não ter site em 2010. Quem começar agora vai parecer visionário. Quem esperar vai parecer atrasado.",
   "convite": {
-   "texto": "Se você perguntou pro ChatGPT e *o seu nome não apareceu,* me segue. Aqui eu mostro como mudar isso.",
-   "foto": "estudio-camisa-roxa/apontando-lado.jpg",
-   "cy": 0.25
+   "texto": "Se você perguntou pro ChatGPT e *o seu nome não apareceu,* me segue. Aqui eu mostro como mudar isso."
   }
  },
  {
@@ -209,9 +206,7 @@
    "blocos": [
     "Em 1951, o psicólogo Solomon Asch pôs estudantes numa sala com atores que davam a resposta errada de propósito.",
     "A tarefa era fácil: dizer qual linha tinha o mesmo tamanho de outra. Mesmo assim, três em cada quatro seguiram o grupo ao menos uma vez. *A gente confia no que os outros já escolheram.*"
-   ],
-   "foto": "evento-makers/cubo-verde-plateia.jpg",
-   "cy": 0.4
+   ]
   },
   "dev": [
    {
@@ -243,9 +238,7 @@
   },
   "opiniao": "Tem empresa com dez anos de cliente satisfeito e *zero depoimento no perfil.* É como fazer festa boa e não deixar ninguém tirar foto.",
   "convite": {
-   "texto": "Se o seu perfil tem *mais promessa do que prova,* me segue. Aqui a gente muda isso.",
-   "foto": "evento-makers/conversando-sorrindo.jpg",
-   "cy": 0.3
+   "texto": "Se o seu perfil tem *mais promessa do que prova,* me segue. Aqui a gente muda isso."
   }
  },
  {
@@ -272,9 +265,7 @@
    "blocos": [
     "Em 1920, Edward Thorndike analisou as notas que oficiais do Exército davam aos próprios soldados.",
     "Quem ia bem num quesito ia bem em quase todos, como se uma impressão boa contaminasse o resto. *A primeira qualidade que a gente vê vira lente pras outras.*"
-   ],
-   "foto": "estudio-blazer-azul/retrato-bracos-cruzados.jpg",
-   "cy": 0.25
+   ]
   },
   "dev": [
    {
@@ -303,9 +294,7 @@
   },
   "opiniao": "Tem profissional excelente escondido atrás de *um perfil que parece abandonado.* E tem profissional mediano lotado porque cuidou da vitrine. Não é justo. Mas é assim.",
   "convite": {
-   "texto": "Se você abriu o seu perfil agora e *daria nota baixa pra ele,* me segue.",
-   "foto": "estudio-blazer-marinho/olhar-lado-abotoando.jpg",
-   "cy": 0.25
+   "texto": "Se você abriu o seu perfil agora e *daria nota baixa pra ele,* me segue."
   }
  },
  {
@@ -332,9 +321,7 @@
    "blocos": [
     "Em 1955, o historiador C. Northcote Parkinson publicou um ensaio na revista The Economist que virou lei.",
     "O exemplo mais famoso é de uma senhora que passa o dia inteiro escolhendo, escrevendo e postando um único cartão-postal. *O trabalho se expande até ocupar o tempo que você dá pra ele.*"
-   ],
-   "foto": "blazer-bege/anotando-mao-no-queixo.jpg",
-   "cy": 0.3
+   ]
   },
   "dev": [
    {
@@ -366,9 +353,7 @@
   },
   "opiniao": "Metade dos posts perfeitos que você imaginou este ano *ainda está no rascunho.* O seu concorrente postou o mediano dele trinta vezes.",
   "convite": {
-   "texto": "Se você tem *um post pronto há semanas* esperando a hora certa, me segue. Aqui a gente publica.",
-   "foto": "evento-makers/andando-com-cafe.jpg",
-   "cy": 0.3
+   "texto": "Se você tem *um post pronto há semanas* esperando a hora certa, me segue. Aqui a gente publica."
   }
  },
  {
@@ -395,9 +380,7 @@
    "blocos": [
     "Em 1885, o psicólogo alemão Hermann Ebbinghaus decorou listas de sílabas sem sentido e mediu quanto ele mesmo esquecia com o passar do tempo.",
     "Nasceu ali a curva do esquecimento: a memória cai rápido nos primeiros dias e só se firma com repetição. *Lembrança é coisa que se renova.*"
-   ],
-   "foto": "estudio-camisa-roxa/dedo-na-testa.jpg",
-   "cy": 0.25
+   ]
   },
   "dev": [
    {
@@ -426,9 +409,7 @@
   },
   "opiniao": "Indicação boca a boca é linda, mas tem prazo de validade. *Se você some do Instagram,* o cliente satisfeito indica o concorrente que ele viu ontem.",
   "convite": {
-   "texto": "Se tem cliente antigo que *talvez nem lembre mais de você,* me segue. Aqui a gente resolve isso.",
-   "foto": "estudio-camisa-roxa/serio.jpg",
-   "cy": 0.25
+   "texto": "Se tem cliente antigo que *talvez nem lembre mais de você,* me segue. Aqui a gente resolve isso."
   }
  }
 ]
