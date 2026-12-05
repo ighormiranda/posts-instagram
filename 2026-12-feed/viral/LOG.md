@@ -12,3 +12,5 @@ Conferir antes de escolher: assunto e molde dos últimos 14 dias não se repetem
 - Fontes: O Tempo (02/12/2026) e Diário do Pará (02/12/2026), lançamento e rankings; Spotify Newsroom, balanço do 4º tri de 2025 (10/02/2026): 300 mi engajados, 630 mi compartilhamentos, 56 idiomas, 751 mi usuários; TechCrunch (04/12/2025): 200 mi em 24 h, 62 h em 2024, +41% compartilhamentos, "AI-centered flop"; TechCrunch (10/02/2026): recorde ligado ao Wrapped; Korea Times (03/12/2026): Sound Status.
 
 2026-12-04 · tema escolhido pelo Ighor, já agendado
+
+2026-12-05 · tema escolhido pelo Ighor, já agendado
