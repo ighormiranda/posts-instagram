@@ -6,6 +6,8 @@ Feito em 04/12/2026. Perfil: @tedtornado (Tornado Tráfego). Objetivo do perfil:
 
 **Visual proposto:** tipográfico, fundo escuro com as cores do logo da Tornado Tráfego, logo pequeno no rodapé, sem foto de pessoa. Tela final igual em todos: "Siga @tedtornado pra aparecer mais na sua cidade".
 
+**Filtro de QI 83 (05/12):** 9 linhas travavam, corrigidas antes de agendar (alcance, tráfego pago, gerenciador sem explicação, próximo passo, gestor de tráfego, lista sem chamada, constância, "isso" solto). A Escala Tornado F0 a F5 ficou como gancho de marca.
+
 **Regras aplicadas:** nenhum número de estatística (só exemplo marcado como exemplo), sem travessão, sem hashtag, post de venda no máximo 1 a cada 6 (aqui são 2 em 14: o nº 1 e o nº 12).
 
 ---
@@ -16,7 +18,7 @@ Feito em 04/12/2026. Perfil: @tedtornado (Tornado Tráfego). Objetivo do perfil:
 3. Acontece com quase todo dono de negócio: o dia acaba antes de sobrar tempo pra postar.
 4. Então eu fiz um teste comigo mesmo.
 5. A partir de hoje, este perfil posta todo dia. Sem eu gravar nada.
-6. Você vai acompanhar aqui o que muda: alcance, mensagens e clientes.
+6. Você vai acompanhar aqui o que muda: quanta gente vê, quantas mensagens chegam e quantos clientes fecham.
 7. Se der certo comigo, faço igual pra você.
 8. Siga pra acompanhar o desafio.
 
@@ -46,11 +48,11 @@ Esse checklist leva 10 minutos e pode ser o motivo de você estar perdendo clien
 Salva o post e manda pra quem cuida do Google da sua empresa.
 ```
 
-## 3. Impulsionar não é tráfego pago
-1. Apertar "impulsionar" não é fazer tráfego pago.
+## 3. Impulsionar não é anunciar de verdade
+1. Apertar "impulsionar" não é o mesmo que fazer anúncio de verdade.
 2. O botão escolhe o público por você, do jeito dele.
-3. No gerenciador de anúncios, quem escolhe é você: bairro, idade, interesse.
-4. O botão quer curtida. O gerenciador pode buscar mensagem no WhatsApp.
+3. No gerenciador de anúncios (o painel completo da Meta), quem escolhe é você: bairro, idade, interesse.
+4. O botão busca curtida. O gerenciador pode trazer cliente chamando no WhatsApp.
 5. O botão não testa nada. No gerenciador você testa 2 ou 3 anúncios e fica com o melhor.
 6. Impulsionar não é proibido. Só não espera dele o que ele não faz.
 7. Salva e manda pra quem ainda aperta o botão azul.
@@ -67,14 +69,14 @@ Comenta "já impulsionei" se isso já aconteceu com você.
 2. A venda pode morrer em 5 lugares depois do clique.
 3. 1: o WhatsApp demora horas pra responder.
 4. 2: o perfil está parado, e a pessoa desconfia.
-5. 3: a oferta não diz preço nem próximo passo.
+5. 3: o anúncio não diz o preço nem o que a pessoa faz agora.
 6. 4: o anúncio fala com todo mundo, e não com o seu cliente.
 7. 5: ninguém volta a chamar quem perguntou e sumiu.
 8. Qual desses é o seu? Comenta o número.
 
 **Legenda:**
 ```
-Antes de trocar de gestor de tráfego, confere esses 5 pontos. Na maioria dos negócios que eu atendo, o problema está do clique pra frente.
+Antes de trocar quem cuida dos seus anúncios, confere esses 5 pontos. Na maioria dos negócios que eu atendo, o problema está depois que a pessoa clica.
 
 Comenta o número do que acontece na sua empresa.
 ```
@@ -99,7 +101,7 @@ Se quiser, me manda nos comentários que eu te ajudo a pensar quanto investir.
 1. Seu cliente já pergunta pro ChatGPT: "qual a melhor pizzaria perto de mim?"
 2. A sua empresa aparece na resposta?
 3. A IA não inventa. Ela junta o que está escrito sobre você na internet.
-4. Perfil do Google completo e atualizado.
+4. O que ajuda: perfil do Google completo e atualizado.
 5. Avaliações com detalhes ("entregaram no prazo", "atendimento rápido").
 6. Site que diz com clareza o que você faz e em que cidade.
 7. Quem cuida disso hoje sai na frente amanhã.
@@ -143,12 +145,12 @@ Todo mês eu vejo empresa pagando anúncio e perdendo o cliente no WhatsApp. Man
 2. O cliente não lembra do post mais bonito. Lembra de quem ele vê sempre.
 3. Quem aparece todo dia vira a primeira lembrança quando a pessoa precisa.
 4. Quem some some também da cabeça do cliente.
-5. Constância ganha de perfeição.
+5. Aparecer sempre ganha de aparecer perfeito.
 6. E você, posta como? Comenta "todo dia" ou "quando dá".
 
 **Legenda:**
 ```
-É isso que eu estou testando no meu próprio perfil desde o começo do mês. Vou mostrar os números aqui.
+Postar todo dia é o que eu estou testando no meu próprio perfil agora. Vou mostrar os números aqui.
 
 Comenta "todo dia" ou "quando dá".
 ```
