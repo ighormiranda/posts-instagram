@@ -155,6 +155,13 @@ section{position:relative}
 .proofRow figure img{border-radius:18px;border:1px solid var(--line);max-height:620px;width:auto;margin-inline:auto}
 .proofRow figcaption{font-size:12px;color:var(--dim);margin-top:10px;text-align:center}
 .me{display:flex;flex-direction:column;gap:16px}
+.client{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(24px,5vw,56px);align-items:center;margin-top:64px;padding-top:48px;border-top:1px solid var(--line)}
+.client .vid{position:relative;aspect-ratio:9/16;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#000}
+.client .vid video,.client .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.client blockquote{margin:0;font-family:var(--f-disp);font-size:clamp(28px,4vw,44px);line-height:1.05;color:var(--branco)}
+.client blockquote .sol{color:var(--sol)}
+.client .who{color:var(--muted);margin:0}
+@media (max-width:760px){.client{grid-template-columns:minmax(0,1fr)}.client .vid{max-width:340px;width:100%;margin-inline:auto}}
 .meTop{display:flex;gap:16px;align-items:center}
 .meTop img{width:92px;height:92px;border-radius:50%;object-fit:cover;object-position:top;border:2px solid var(--violeta)}
 .meTop h3{margin:0;font-family:var(--f-display);font-weight:400;font-size:36px;text-transform:uppercase;line-height:1}
@@ -530,6 +537,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
         <p>Sou o dono da Liga do Marketing. A Maré Alta é a personagem da Liga, mas quem cuida de cada post é a minha equipe, com a mesma automação que roda no meu perfil.</p>
         <p>Não precisa acreditar só nesta página. Me segue e veja como fica, todo dia.</p>
         <a class="ig" href="https://www.instagram.com/o.ighormiranda/" target="_blank" rel="noopener">Seguir @o.ighormiranda</a>
+      </div>
+    </div>
+    <div class="client reveal">
+      <div class="vid"><!--VIDEO_LUCAO--></div>
+      <div class="me">
+        <span class="tag">Quem já está na maré</span>
+        <blockquote>"Eu odeio produzir conteúdo. <span class="sol">E eu consegui tornar um ajudador.</span>"</blockquote>
+        <p class="who"><b>Lucão Mendanha</b>, mentor de neuromarketing e cliente da Liga: "Se você tem trabalhado muito, talvez você não tem que trabalhar mais, mas automatizar melhor."</p>
+        <a class="ig" href="https://www.instagram.com/lucaomendanha/" target="_blank" rel="noopener">Ver o perfil do @lucaomendanha</a>
       </div>
     </div>
   </div>
