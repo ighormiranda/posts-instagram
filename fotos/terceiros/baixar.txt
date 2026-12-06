@@ -5,3 +5,9 @@ muse-fieldtrip.mp4 https://about.fb.com/wp-content/uploads/2026/09/Muse_FieldTri
 jobs-2010.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Steve_Jobs_Headshot_2010-CROP_(cropped_2).jpg?width=1600
 zuckerberg-f8-2019.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Mark_Zuckerberg_F8_2019_Keynote_(32830578717)_(cropped).jpg?width=1600
 lagerfeld-cannes.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Karl_Lagerfeld_Cannes.jpg?width=1600
+busca-walt.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|extmetadata|size&iiextmetadatafilter=LicenseShortName|Artist&gsrsearch=Walt+Disney+portrait
+busca-walt-oscar.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|extmetadata|size&iiextmetadatafilter=LicenseShortName|Artist&gsrsearch=Walt+Disney+Oscar
+busca-steamboat.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|extmetadata|size&iiextmetadatafilter=LicenseShortName|Artist&gsrsearch=Steamboat+Willie
+busca-oswald.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|extmetadata|size&iiextmetadatafilter=LicenseShortName|Artist&gsrsearch=Oswald+Lucky+Rabbit
+busca-michaels.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|extmetadata|size&iiextmetadatafilter=LicenseShortName|Artist&gsrsearch=Al+Michaels
+busca-walt-jovem.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=15&prop=imageinfo&iiprop=url|extmetadata|size&iiextmetadatafilter=LicenseShortName|Artist&gsrsearch=Walt+Disney+1920s+Kansas+City
