@@ -65,5 +65,6 @@ one('<div class="plan main reveal" style="--h:52%">', f'<div class="plan main re
 # final
 s=re.sub(r'<img class="reveal" src="[^"]*mare-corpo\.jpg"[^>]*>', f'<img class="reveal pose" src="{I("pose-grafico.webp")}" alt="A Maré Alta erguendo o braço, com a onda virando um gráfico que sobe" width="283" height="760" loading="lazy">',s,count=1)
 one('<section class="block final">', f'<section class="block final fxs">\n  <div class="fxbg" style="--fx:url({I("efeito-onda.webp")})" aria-hidden="true"></div>')
+one('<div class="vid"><!--VIDEO_LUCAO--></div>', f'<div class="vid"><video controls playsinline preload="none" poster="{I("lucao-capa.jpg")}" width="720" height="1280"><source src="{I("lucao.mp4")}" type="video/mp4">Seu navegador não toca este vídeo.</video></div>')
 open(dst,'w').write(s)
 print('ok')
