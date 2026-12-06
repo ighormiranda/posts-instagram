@@ -1,0 +1,79 @@
+{
+ "id": "walt",
+ "telas": [
+  {
+   "cima": "Walt Disney *perdeu o personagem* que criou.",
+   "baixo": "Na viagem de volta pra casa, *nasceu o Mickey.*",
+   "foto_cima": "terceiros/walt-1946.jpg",
+   "cy_cima": 0.3,
+   "foto_baixo": "terceiros/mickey-steamboat-1928.jpg",
+   "cy_baixo": 0.4,
+   "credito": "Fotos: Wikimedia Commons (domínio público)"
+  },
+  {
+   "cima": "Antes, em 1923, *o primeiro estúdio dele faliu.*",
+   "baixo": "Foi pra Hollywood aos 21, *com uma mala de papelão.*",
+   "foto_cima": "terceiros/walt-nbr-mickey.jpg",
+   "cy_cima": 0.3,
+   "credito": "Foto: Wikimedia Commons (domínio público)"
+  },
+  {
+   "cima": "O distribuidor levou o coelho Oswald *e metade da equipe.*",
+   "baixo": "Ele virou o maior ganhador de Oscars: *26 prêmios.*",
+   "foto_cima": "terceiros/oswald-filmdaily-1928.jpg",
+   "cy_cima": 0.35,
+   "foto_baixo": "terceiros/walt-oscar-1953.jpg",
+   "cy_baixo": 0.3,
+   "credito": "Fotos: domínio público; UCLA Library (CC BY 2.0)"
+  },
+  {
+   "cima": "Por 78 anos, o coelho *ficou longe do criador.*",
+   "baixo": "Em 2006, a Disney trocou ele *por um narrador de TV.*",
+   "foto_cima": "terceiros/oswald-uw-jun1927.jpg",
+   "cy_cima": 0.35,
+   "foto_baixo": "terceiros/al-michaels.jpg",
+   "cy_baixo": 0.25,
+   "credito": "Fotos: domínio público; Keith Allison (CC BY-SA 2.0)"
+  }
+ ],
+ "quebra": {
+  "blocos": [
+   "Em 1928, o *Oswald* era o coelho que fazia o Walt crescer.",
+   "Ele foi a Nova York renovar o contrato e achou uma cláusula: o dono do coelho era a Universal. Segundo o Museu da Família Walt Disney, o distribuidor levou junto metade dos desenhistas. *No trem de volta, ele decidiu que o próximo personagem seria só dele.*"
+  ],
+  "foto": "terceiros/walt-desenho-mickey-recorte.jpg",
+  "cy": 0.4
+ },
+ "dev": [
+  {
+   "chapeu": "O que deu errado",
+   "blocos": [
+    "O talento era do Walt. *O papel era do estúdio.*",
+    "Entre 1927 e 1928, ele e a equipe fizeram 26 desenhos do Oswald. Cada sucesso valorizava um personagem que, no contrato, tinha outro dono. Ele achava que estava construindo o próprio negócio. *Quanto mais o Walt trabalhava, mais o dono do papel ganhava.*"
+   ]
+  },
+  {
+   "chapeu": "O que veio depois",
+   "blocos": [
+    "O Mickey estreou em 1928, num dos *primeiros desenhos com som.*",
+    "Quem fazia a voz do ratinho era o próprio Walt, até 1947. E dessa vez o personagem era dele, no papel. Depois vieram os filmes longos, os parques e o recorde do Guinness de mais Oscars na vida: *26, em 64 indicações.*"
+   ]
+  },
+  {
+   "chapeu": "A volta",
+   "blocos": [
+    "Em 2006, a Disney *pegou o coelho de volta.*",
+    "A Disney liberou o narrador esportivo Al Michaels, que tinha contrato com ela, pra trabalhar na NBC Universal. Em troca, recebeu o coelho e os desenhos que o Walt tinha feito. Bob Iger, então presidente da Disney, disse que o Oswald voltou *pra casa do criador.*"
+   ]
+  }
+ ],
+ "cta": null,
+ "leitura": {
+  "texto": "O Walt aprendeu do jeito mais caro: talento em cima do que é dos outros enriquece os outros. Hoje, muito dono de negócio vive o mesmo risco. O cliente conhece o aplicativo, a plataforma e o anúncio. *E não conhece o rosto de quem atende.*",
+  "frase": "O seu rosto é o seu Mickey. *Ninguém tira ele de você.*"
+ },
+ "opiniao": "Quem vende só por aplicativo e anúncio está desenhando o Oswald dos outros. Parou de pagar, *sumiu.* O perfil com a sua cara, aparecendo todo dia, é o lugar onde o cliente lembra de você.",
+ "convite": {
+  "texto": "Se você olhou pro seu negócio e percebeu que o cliente conhece a plataforma *e não conhece você,* me segue. Aqui eu mostro como virar o rosto da sua marca sem ter tempo sobrando."
+ }
+}
