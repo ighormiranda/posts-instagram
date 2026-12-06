@@ -5,3 +5,4 @@ muse-fieldtrip.mp4 https://about.fb.com/wp-content/uploads/2026/09/Muse_FieldTri
 jobs-2010.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Steve_Jobs_Headshot_2010-CROP_(cropped_2).jpg?width=1600
 zuckerberg-f8-2019.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Mark_Zuckerberg_F8_2019_Keynote_(32830578717)_(cropped).jpg?width=1600
 lagerfeld-cannes.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Karl_Lagerfeld_Cannes.jpg?width=1600
+nast-santa-1881.jpg https://upload.wikimedia.org/wikipedia/commons/4/49/Merry_Old_Santa_Claus_by_Thomas_Nast.jpg
