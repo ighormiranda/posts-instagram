@@ -25,3 +25,5 @@ Conferir antes de escolher: assunto e molde dos últimos 14 dias não se repetem
 - Fora por falta de fonte: "US$ 40 no bolso", "demitido por falta de imaginação".
 - 10 imagens (walt10_*): saiu o slide 8, da troca pelo Al Michaels (a tela 4 já conta). A HighLevel só manda 10 pro Instagram.
 - 07/12 sem viral: o carrossel da Euromonitor ocupa as 19h07. De 08 a 10/12, viral às 19h07.
+
+2026-12-07 · 19h07 já ocupado (Euromonitor), sem carrossel novo
