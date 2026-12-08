@@ -21,7 +21,7 @@ css='''
 .fxs>.wrap{position:relative;z-index:1}
 .fxbg{position:absolute;z-index:0;pointer-events:none;width:min(760px,80vw);aspect-ratio:1;right:-12%;top:50%;transform:translateY(-50%);background:var(--fx) center/contain no-repeat;mix-blend-mode:screen;opacity:.42}
 .fxbg.l{right:auto;left:-14%}
-.does .pose{width:auto;max-height:560px;aspect-ratio:auto;border-radius:0;object-fit:contain;margin-inline:auto;filter:brightness(1.3) saturate(1.1) drop-shadow(0 0 40px rgba(140,90,255,.5))}
+.does .pose{width:auto;max-height:560px;aspect-ratio:auto;border-radius:0;object-fit:contain;margin-inline:auto;filter:drop-shadow(0 0 46px rgba(150,100,255,.6))}
 .does>.pose{background:radial-gradient(closest-side,rgba(110,70,255,.35),transparent)}
 .plan.main .fly{position:absolute;right:-18px;top:-8px;width:130px;opacity:.95;pointer-events:none;z-index:0}
 .plan.main>*:not(.wv):not(.fly){position:relative;z-index:1}
@@ -39,7 +39,7 @@ css='''
  .heroTxt{padding-top:24px}
  .mood{width:60px;height:60px}
  .tide .cals{display:none}
- .does .pose{max-height:none;width:min(58vw,230px);height:auto;filter:brightness(1.35) saturate(1.15) drop-shadow(0 0 40px rgba(140,90,255,.6))}
+ .does .pose{max-height:none;width:min(58vw,230px);height:auto;filter:drop-shadow(0 0 40px rgba(150,100,255,.6))}
  .does{gap:20px}
  .fxbg{width:120vw;right:-40%;opacity:.3}
  .plan.main .fly{width:96px}
