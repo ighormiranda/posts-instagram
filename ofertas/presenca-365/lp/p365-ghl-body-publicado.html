@@ -1,0 +1,736 @@
+<!-- Presença 365: cole este bloco inteiro no código de rastreamento do corpo (Body) da página -->
+<style>#preview-container .c-section{display:none!important}html,body{margin:0;background:#07050B}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@500;600&family=Poppins:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: a maré sobe com a rolagem na abertura; depois, faixas alternadas separadas por ondas, com a heroína guiando a leitura. */
+:root{
+  --ink:#07050B; --abismo:#0D0817; --navy:#2D1A47; --roxo:#47017D; --violeta:#4E49C1; --carmim:#CE143D; --sol:#E3E62A; --branco:#FEFEFE;
+  --muted:#BDB7CE; --dim:#857E9C; --line:#2A2140; --card:#140E20; --lilas:#C9C6FF;
+  --f-display:"Anton","Impact","Arial Narrow",sans-serif;
+  --f-body:"Poppins",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--ink);color:var(--branco);font-family:var(--f-body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.tag{font-family:var(--f-mono);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--sol)}
+.pill{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:6px 12px;font-family:var(--f-mono);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.disp{font-family:var(--f-display);font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:.98;text-wrap:balance;margin:0}
+h2.disp{font-size:clamp(40px,6vw,82px)}
+.lead{font-size:clamp(17px,1.8vw,20px);color:var(--muted);max-width:58ch;margin:0}
+.sol{color:var(--sol)}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--sol);color:var(--ink);text-decoration:none;font-weight:700;font-size:18px;padding:18px 28px;border-radius:12px;min-height:48px;transition:transform .2s,box-shadow .2s}
+.cta:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(227,230,42,.28)}
+.cta:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
+.cta svg{flex:0 0 auto}
+section{position:relative}
+.band{background:var(--abismo)}
+.wtop{position:absolute;left:0;right:0;top:-1px;height:48px;transform:translateY(-100%);pointer-events:none}
+.wtop svg{width:100%;height:100%;display:block}
+.wtop path{fill:var(--abismo)}
+.wtop.ink path{fill:var(--ink)}
+
+/* topo */
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:18px;position:relative;z-index:3}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+.brand img{width:34px;height:34px;border-radius:8px}
+.top .pill{border:1px solid var(--violeta);color:var(--lilas)}
+
+/* ===== abertura ===== */
+.tide{position:relative}
+.stage{position:relative;overflow:hidden;padding-block:16px 110px}
+.water{position:absolute;left:-5%;right:-5%;bottom:0;height:100%;transform:translateY(62%);z-index:1;pointer-events:none}
+.water svg{display:block;width:100%;height:70px;margin-bottom:-1px}
+.water .body{height:100%;background:linear-gradient(180deg,rgba(78,73,193,.82),rgba(71,1,125,.9) 45%,#1A0B33)}
+.wave1{fill:rgba(78,73,193,.82)}
+.wave2{fill:rgba(140,136,255,.32)}
+.heroGrid{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(20px,4vw,56px);align-items:center}
+.heroTxt{display:flex;flex-direction:column;gap:14px;min-width:0}
+.heroTxt .pill{align-self:flex-start;background:rgba(78,73,193,.18);color:var(--lilas);border:1px solid rgba(78,73,193,.6)}
+.h1{font-size:clamp(38px,5vw,74px)}
+.h1 em{font-style:normal;display:block;font-size:.72em;line-height:1.06;color:var(--sol);margin-top:.35em}
+.caps{position:relative;min-height:3.3em;font-size:clamp(16px,1.8vw,21px);font-weight:600}
+.cap{margin:0;color:#ECE9F7}
+.cap b{color:var(--sol);font-weight:700}
+.cals{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:min(520px,calc((100svh - 420px) * 1.9))}
+.cal{background:rgba(20,14,32,.82);border:1px solid var(--line);border-radius:14px;padding:12px;backdrop-filter:blur(4px)}
+.cal.mare{border-color:rgba(227,230,42,.5)}
+.calTop{display:flex;justify-content:space-between;gap:6px;font-family:var(--f-mono);font-size:10.5px;font-weight:600;letter-spacing:.06em;color:var(--muted);margin-bottom:8px}
+.cal.mare .calTop{color:var(--sol)}
+.grid7{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}
+.d{aspect-ratio:1;border-radius:4px;background:rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center;gap:2px}
+.pt{width:4px;height:4px;border-radius:50%;background:var(--branco);display:block}
+.cal.mare .pt{background:var(--sol)}
+.calN{margin-top:8px;font-family:var(--f-display);font-size:30px;line-height:1}
+.calN small{font-family:var(--f-body);font-size:12px;color:var(--muted);margin-left:6px}
+.cal.mare .calN{color:var(--sol)}
+.heroCta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+.price{display:flex;flex-direction:column;line-height:1.3}
+.price b{font-size:19px}
+.price span{color:var(--muted);font-size:13.5px}
+.note{font-size:12px;color:var(--dim);margin:0}
+.heroImg{position:relative;min-width:0;order:2}
+.heroImg img{border-radius:22px;width:100%;max-height:calc(100svh - 120px);aspect-ratio:4/5;object-fit:cover;object-position:top;box-shadow:0 30px 80px rgba(71,1,125,.55)}
+.heroImg .who{position:absolute;left:14px;bottom:14px;background:rgba(7,5,11,.82);border:1px solid var(--violeta);border-radius:12px;padding:8px 12px;font-size:13px;line-height:1.35}
+.heroImg .who b{display:block;font-family:var(--f-display);font-weight:400;font-size:20px;letter-spacing:.02em;text-transform:uppercase}
+
+/* blocos */
+.block{padding-block:clamp(76px,10vw,132px)}
+.head{display:flex;flex-direction:column;gap:16px;max-width:820px}
+
+/* problema */
+.probGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:44px}
+.week{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:16px;min-width:0}
+.week.mare{border-color:rgba(227,230,42,.4)}
+.weekRow{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.wd{display:flex;flex-direction:column;align-items:center;gap:6px;font-family:var(--f-mono);font-size:11px;color:var(--dim)}
+.wd i{width:100%;aspect-ratio:1;border-radius:8px;background:rgba(255,255,255,.05);display:flex;align-items:center;justify-content:center;gap:3px}
+.wd.on i{background:rgba(255,255,255,.14)}
+.wd i::before{content:"";width:22%;aspect-ratio:1;border-radius:50%;background:transparent}
+.wd.on i::before{background:var(--branco)}
+.week.mare .wd i{background:rgba(227,230,42,.12)}
+.week.mare .wd i::before{background:var(--sol);box-shadow:-9px 0 0 var(--sol),9px 0 0 var(--sol)}
+.week h3{margin:0;font-size:18px}
+.week p{margin:0;color:var(--muted);font-size:15px}
+.gone{color:#FF5F7E;font-weight:700}
+
+/* o que ela faz */
+.does{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,5vw,64px);align-items:center;margin-top:44px}
+.does img{border-radius:22px;width:100%;aspect-ratio:1.9;object-fit:cover}
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:24px}
+.steps li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;align-items:start}
+.steps .n{font-family:var(--f-display);font-size:54px;line-height:.9;color:var(--sol)}
+.steps h3{margin:0 0 4px;font-size:21px}
+.steps p{margin:0;color:var(--muted)}
+
+/* como começa */
+.path{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:p}
+.path li{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 20px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.path li::before{counter-increment:p;content:"0" counter(p);font-family:var(--f-mono);font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--sol)}
+.path h3{margin:0;font-size:18px;line-height:1.3}
+.path p{margin:0;color:var(--muted);font-size:14.5px}
+.path li.last{background:linear-gradient(160deg,var(--roxo),var(--navy));border-color:var(--violeta)}
+
+/* contatos */
+.leadBox{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:44px}
+.mock{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;min-width:0}
+.mockTop{display:flex;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--line);font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;color:var(--muted)}
+.postImg{background:linear-gradient(135deg,var(--violeta),var(--roxo));padding:28px 18px;font-family:var(--f-display);font-size:26px;text-transform:uppercase;line-height:1.05}
+.cms{padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.cm{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--muted)}
+.cm b{color:var(--branco)}
+.av{width:28px;height:28px;border-radius:50%;flex:0 0 28px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:12px;color:var(--ink)}
+.kw{background:var(--sol);color:var(--ink);border-radius:5px;padding:0 6px;font-weight:700}
+.row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line);font-size:14px}
+.row small{display:block;font-family:var(--f-mono);font-size:10.5px;color:var(--lilas);letter-spacing:.05em}
+.ok{color:var(--sol);font-size:12px;font-weight:700;text-align:right}
+.dm{margin:14px 16px;background:#22193A;border-radius:14px 14px 14px 4px;padding:10px 14px;font-size:14px;max-width:88%}
+.dm small{display:block;color:var(--dim);font-size:11px;margin-top:4px}
+.demo{font-size:12px;color:var(--dim);margin:12px 0 0}
+
+/* comparação */
+.vs{margin-top:44px;overflow-x:auto;border-radius:20px;border:1px solid var(--line)}
+.vs table{width:100%;border-collapse:collapse;min-width:520px;font-variant-numeric:tabular-nums}
+.vs th,.vs td{padding:16px 18px;text-align:left;border-bottom:1px solid var(--line);font-size:15.5px}
+.vs thead th{font-family:var(--f-mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:var(--card)}
+.vs thead th.me{color:var(--ink);background:var(--sol)}
+.vs tbody th{font-weight:500;color:var(--muted)}
+.vs td.me{background:rgba(227,230,42,.07);font-weight:700;color:var(--branco)}
+.vs tr:last-child th,.vs tr:last-child td{border-bottom:0}
+.src{font-size:12px;color:var(--dim);margin:12px 0 0}
+
+/* prova */
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px}
+.num{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.num b{font-family:var(--f-display);font-weight:400;font-size:clamp(46px,5vw,70px);line-height:1;color:var(--sol);font-variant-numeric:tabular-nums}
+.num span{color:var(--muted);font-size:15px}
+.proofRow{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,56px);align-items:center;margin-top:48px}
+.proofRow figure{margin:0}
+.proofRow figure img{border-radius:18px;border:1px solid var(--line);max-height:620px;width:auto;margin-inline:auto}
+.proofRow figcaption{font-size:12px;color:var(--dim);margin-top:10px;text-align:center}
+.me{display:flex;flex-direction:column;gap:16px}
+.client{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(24px,5vw,56px);align-items:center;margin-top:64px;padding-top:48px;border-top:1px solid var(--line)}
+.client .vid{position:relative;aspect-ratio:9/16;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#000}
+.client .vid video,.client .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.client blockquote{margin:0;font-family:var(--f-disp);font-size:clamp(28px,4vw,44px);line-height:1.05;color:var(--branco)}
+.client blockquote .sol{color:var(--sol)}
+.client .who{color:var(--muted);margin:0}
+@media (max-width:760px){.client{grid-template-columns:minmax(0,1fr)}.client .vid{max-width:340px;width:100%;margin-inline:auto}}
+.meTop{display:flex;gap:16px;align-items:center}
+.meTop img{width:92px;height:92px;border-radius:50%;object-fit:cover;object-position:top;border:2px solid var(--violeta)}
+.meTop h3{margin:0;font-family:var(--f-display);font-weight:400;font-size:36px;text-transform:uppercase;line-height:1}
+.me p{margin:0;color:var(--muted)}
+.ig{display:inline-flex;align-items:center;gap:10px;border:2px solid var(--violeta);color:var(--lilas);text-decoration:none;font-weight:700;padding:12px 18px;border-radius:12px;align-self:flex-start}
+.ig:hover{background:var(--violeta);color:var(--branco)}
+
+/* planos */
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px;align-items:stretch}
+.plan{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px 26px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.plan .wv{position:absolute;left:0;right:0;bottom:0;height:var(--h,18%);background:linear-gradient(180deg,rgba(78,73,193,.22),rgba(71,1,125,.32));pointer-events:none}
+.plan .wv::before{content:"";position:absolute;left:0;right:0;top:-10px;height:12px;background:radial-gradient(12px 8px at 12px 12px,rgba(78,73,193,.22) 98%,transparent) repeat-x;background-size:24px 12px}
+.plan>*:not(.wv){position:relative}
+.plan.main{background:linear-gradient(165deg,var(--roxo),var(--navy) 70%);border:2px solid var(--sol);box-shadow:0 30px 90px rgba(71,1,125,.55)}
+.plan .pill{align-self:flex-start;background:var(--sol);color:var(--ink)}
+.plan .rit{font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;color:var(--muted)}
+.plan h3{margin:0;font-family:var(--f-display);font-weight:400;font-size:46px;text-transform:uppercase;line-height:1}
+.plan .why{margin:0;color:var(--muted);font-size:15px;min-height:3em}
+.plan .mix{font-weight:600}
+.plan .val{font-family:var(--f-display);font-size:54px;line-height:1}
+.plan .val small{font-family:var(--f-body);font-size:15px;color:var(--muted)}
+.plan ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14.5px;color:#DEDAEE}
+.plan li{display:grid;grid-template-columns:16px minmax(0,1fr);gap:8px}
+.plan li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--sol);margin-top:8px}
+.plan .pp{margin-top:auto;padding-top:8px;font-weight:700;color:var(--sol)}
+.allIn{margin:24px 0 0;color:var(--muted);max-width:78ch}
+.allIn b{color:var(--branco)}
+
+/* combinado */
+.deal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px}
+.col{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;min-width:0}
+.col h3{margin:0 0 14px;font-size:19px}
+.col ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;font-size:15px;color:#DEDAEE}
+.col li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:8px}
+.col li span:first-child{font-weight:700}
+.c1 h3,.c1 li span:first-child{color:var(--sol)}
+.c3 h3,.c3 li span:first-child{color:var(--dim)}
+.health{margin:18px 0 0;font-size:14px;color:var(--dim)}
+
+/* perguntas */
+.faq{max-width:860px;margin-top:32px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 0;font-weight:700;font-size:clamp(17px,2vw,21px)}
+summary::-webkit-details-marker{display:none}
+summary:hover{color:var(--sol)}
+summary .plus{flex:0 0 32px;height:32px;border-radius:50%;border:1.5px solid var(--violeta);position:relative;transition:transform .25s,background .25s}
+summary .plus::before,summary .plus::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;background:var(--sol);transform:translate(-50%,-50%)}
+summary .plus::after{transform:translate(-50%,-50%) rotate(90deg)}
+details[open] summary .plus{transform:rotate(45deg);background:var(--violeta)}
+details p{margin:0 0 22px;color:var(--muted);max-width:70ch}
+
+/* final */
+.final{overflow:hidden;background:radial-gradient(80% 70% at 75% 60%,rgba(78,73,193,.38),transparent 70%),var(--ink)}
+.finalGrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,5vw,56px);align-items:center}
+.finalGrid img{max-height:640px;width:auto;margin-inline:auto;border-radius:22px}
+.finalTxt{display:flex;flex-direction:column;gap:22px}
+footer{border-top:1px solid var(--line);padding-block:28px 120px;color:var(--dim);font-size:13px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+/* barra fixa no celular */
+.dock{display:none}
+@media (max-width:760px){
+  .dock{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;gap:12px;align-items:center;justify-content:space-between;background:rgba(7,5,11,.94);border-top:1px solid var(--line);backdrop-filter:blur(8px);padding:12px max(16px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+  .dock .t{font-size:12px;line-height:1.35;color:var(--muted)}
+  .dock .t b{display:block;color:var(--branco);font-size:13px}
+  .dock .cta{padding:12px 16px;font-size:15px}
+  .top .pill{display:none}
+  /* no celular a Maré Alta vira o fundo da abertura, com o rosto no alto */
+  .heroGrid{display:block}
+  .heroImg{position:absolute;inset:0;z-index:0;pointer-events:none}
+  .heroImg img{width:100%;height:100%;max-height:none;aspect-ratio:auto;border-radius:0;box-shadow:none;object-fit:cover;object-position:62% 0}
+  .heroImg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,5,11,0) 0%,rgba(7,5,11,.15) 18%,rgba(7,5,11,.88) 36%,rgba(7,5,11,.94) 100%)}
+  .heroImg .who{display:block;left:auto;right:12px;top:14px;bottom:auto;font-size:11px;padding:6px 10px}
+  .heroImg .who b{font-size:16px}
+  .heroTxt{position:relative;z-index:2;padding-top:max(150px,25svh);gap:11px}
+  .heroTxt .pill{display:none}
+  .h1{font-size:clamp(34px,9.4vw,42px)}
+  .caps{font-size:15.5px;min-height:3.3em}
+  .cals{gap:8px}
+  .cal{padding:9px}
+  .calTop{font-size:9px}
+  .calN{font-size:22px}
+  .heroCta .cta,.stage .note{display:none}
+  .price b{font-size:16px}
+  .probGrid,.nums,.plans,.deal,.leadBox,.does,.proofRow,.finalGrid{grid-template-columns:minmax(0,1fr)}
+  .path{grid-template-columns:minmax(0,1fr)}
+  .finalGrid img{max-height:380px}
+  .vs table{min-width:0}
+  .vs th,.vs td{padding:12px 10px;font-size:13.5px}
+  .vs thead th{font-size:10px;letter-spacing:.06em}
+  .plan .why{min-height:0}
+}
+@media (min-width:761px) and (max-width:1000px){.path{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ===== rolagem conduz a maré ===== */
+@supports (animation-timeline: view()){
+  .tide{height:420vh;view-timeline-name:--tide;view-timeline-axis:block}
+  .stage{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;justify-content:safe center;padding-block:12px 24px}
+  .stage>.wrap{width:100%}
+  @media (max-width:760px){.stage{justify-content:flex-start;padding-top:0;padding-bottom:84px}.stage>.wrap{position:static}}
+  .water{animation:rise linear both;animation-timeline:--tide;animation-range:contain 0% contain 88%}
+  .wave2{animation:sway 5s ease-in-out infinite alternate}
+  .cap{position:absolute;inset:0 0 auto 0;opacity:0;animation:capIO linear both;animation-timeline:--tide}
+  .cap.k1{opacity:1;animation-name:capOut;animation-range:contain 16% contain 21%}
+  .cap.k2{animation-range:contain 19% contain 44%}
+  .cap.k3{animation-range:contain 42% contain 70%}
+  .cap.k4{animation-name:capIn;animation-range:contain 68% contain 74%}
+  .pt{opacity:0;animation:pop linear both;animation-timeline:--tide}
+  .ag .d:nth-child(-n+14) .pt{animation-range:contain 20% contain 26%}
+  .ag .d:nth-child(n+15) .pt{animation-range:contain 26% contain 32%}
+  .mare .d:nth-child(-n+7) .pt{animation-range:contain 44% contain 49%}
+  .mare .d:nth-child(n+8):nth-child(-n+14) .pt{animation-range:contain 49% contain 54%}
+  .mare .d:nth-child(n+15):nth-child(-n+21) .pt{animation-range:contain 54% contain 59%}
+  .mare .d:nth-child(n+22) .pt{animation-range:contain 59% contain 65%}
+  .ag .calN{opacity:0;animation:fade linear both;animation-timeline:--tide;animation-range:contain 30% contain 34%}
+  .mare .calN{opacity:0;animation:pop linear both;animation-timeline:--tide;animation-range:contain 63% contain 67%}
+  .heroCta,.stage .note{opacity:0;animation:pop linear both;animation-timeline:--tide;animation-range:contain 74% contain 82%}
+  .heroImg img{animation:lift linear both;animation-timeline:--tide;animation-range:contain 40% contain 80%}
+  .reveal{animation:up linear both;animation-timeline:view();animation-range:entry 0% cover 26%}
+  .plan .wv{animation:fill linear both;animation-timeline:view();animation-range:entry 10% cover 45%}
+}
+@keyframes rise{from{transform:translateY(80%)}to{transform:translateY(8%)}}
+@keyframes sway{from{transform:translateX(0)}to{transform:translateX(-4%)}}
+@keyframes capIO{0%{opacity:0;transform:translateY(12px)}15%,85%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-12px)}}
+@keyframes capIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes capOut{from{opacity:1}to{opacity:0;transform:translateY(-12px)}}
+@keyframes pop{from{opacity:0;transform:scale(.3)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes lift{from{transform:none}to{transform:translateY(-3%) scale(1.03);filter:brightness(1.12)}}
+@keyframes up{from{opacity:.35;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes fill{from{height:0}to{height:var(--h,18%)}}
+@media (prefers-reduced-motion:reduce){
+  .water,.wave2,.cap,.pt,.calN,.heroCta,.note,.heroImg img,.reveal,.plan .wv{animation:none!important;opacity:1!important}
+  .cap{position:static}
+  .tide{height:auto}
+  .stage{position:relative;height:auto}
+}
+
+/* ===== efeitos de maré ===== */
+/* ondas vivas entre as seções (o JS troca o SVG estático por duas camadas que correm) */
+.wtop.live{height:64px;overflow:hidden}
+.wtop.live svg{position:absolute;left:0;bottom:-1px;width:200%;height:100%}
+.wtop.live .back{animation:drift 22s linear infinite reverse;opacity:.45}
+.wtop.live .back path{fill:var(--violeta)}
+.wtop.live .front{animation:drift 14s linear infinite}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* luz de água no fundo das faixas */
+.band::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background:radial-gradient(40% 30% at 20% 30%,rgba(78,73,193,.18),transparent 70%),radial-gradient(35% 28% at 80% 70%,rgba(140,136,255,.12),transparent 70%);
+  background-size:140% 140%;animation:caustic 18s ease-in-out infinite alternate}
+.band>.wrap{position:relative;z-index:1}
+@keyframes caustic{from{background-position:0% 0%,100% 100%}to{background-position:100% 60%,0% 40%}}
+/* bolhas subindo */
+.bubbles{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.bubbles i{position:absolute;bottom:-20px;width:var(--s,8px);height:var(--s,8px);border-radius:50%;border:1px solid rgba(201,198,255,.5);background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.35),rgba(140,136,255,.08) 60%,transparent);animation:bubble var(--d,9s) linear var(--w,0s) infinite;opacity:0}
+@keyframes bubble{0%{transform:translate(0,0);opacity:0}10%{opacity:.9}50%{transform:translate(var(--x,10px),-45vh)}90%{opacity:.6}100%{transform:translate(0,-95vh);opacity:0}}
+.final>.wrap{position:relative;z-index:1}
+/* botão com ondulação */
+.cta{position:relative}
+.cta::after{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--sol);opacity:0;animation:ripple 2.8s ease-out infinite;pointer-events:none}
+@keyframes ripple{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(1.18,1.5)}}
+/* medidor de maré (computador) */
+.tidegauge{display:none}
+@media (min-width:900px){
+  .tidegauge{display:flex;flex-direction:column;align-items:center;gap:8px;position:fixed;right:max(14px,env(safe-area-inset-right,0px));top:50%;transform:translateY(-50%);z-index:15;pointer-events:none}
+  .tidegauge b{font-family:var(--f-mono);font-size:10px;letter-spacing:.2em;color:var(--lilas);writing-mode:vertical-rl;transform:rotate(180deg)}
+  .tidegauge .tube{position:relative;width:8px;height:38vh;border-radius:8px;background:rgba(255,255,255,.07);border:1px solid var(--line);overflow:hidden}
+  .tidegauge .lvl{position:absolute;left:0;right:0;bottom:0;height:100%;background:linear-gradient(0deg,var(--roxo),var(--violeta) 70%,var(--sol));transform-origin:bottom;transform:scaleY(.04)}
+}
+@supports (animation-timeline: view()){
+  /* a onda sobe quando a seção chega */
+  .wtop.live{animation:swell linear both;animation-timeline:view();animation-range:entry 0% entry 100%}
+  /* o conteúdo sobe da água */
+  .reveal{animation:surface linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
+  /* o destaque do título enche de cor de baixo pra cima, como água */
+  .head .sol,.finalTxt .sol{background:linear-gradient(0deg,var(--sol) 50%,rgba(254,254,254,.22) 50%) 0 0/100% 200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flood linear both;animation-timeline:view();animation-range:entry 30% cover 45%}
+  .tidegauge .lvl{animation:gauge linear both;animation-timeline:scroll(root)}
+}
+@keyframes swell{from{transform:translateY(-100%) scaleY(.25);transform-origin:bottom}to{transform:translateY(-100%) scaleY(1);transform-origin:bottom}}
+@keyframes surface{from{opacity:0;transform:translateY(48px);filter:blur(6px);clip-path:inset(0 0 45% 0)}to{opacity:1;transform:none;filter:none;clip-path:inset(0 0 0 0)}}
+@keyframes flood{from{background-position:0 0}to{background-position:0 100%}}
+@keyframes gauge{from{transform:scaleY(.04)}to{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){
+  .wtop.live .back,.wtop.live .front,.wtop.live,.band::before,.bubbles i,.cta::after,.tidegauge .lvl{animation:none!important}
+  .bubbles{display:none}
+  .head .sol,.finalTxt .sol{animation:none!important;background:none;color:var(--sol)}
+}
+
+/* ===== kit Maré Alta (dez/2026) ===== */
+.stage{background:#07050B}
+.heroImg{position:absolute;inset:0;z-index:0;pointer-events:none}
+.heroImg picture,.heroImg img{display:block;width:100%;height:100%}
+.heroImg img{object-fit:cover;object-position:70% 50%;border-radius:0!important;box-shadow:none!important;max-height:none!important;aspect-ratio:auto!important}
+.heroImg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,5,11,.92) 0%,rgba(7,5,11,.7) 38%,rgba(7,5,11,0) 62%)}
+.heroImg .who{display:none}
+.heroGrid{grid-template-columns:minmax(0,1fr) minmax(0,.9fr)}
+.heroGrid .heroTxt{grid-column:1;grid-row:1}
+.headTop{display:flex;align-items:center;gap:14px}
+.mood{flex:none;width:clamp(64px,7vw,96px);height:clamp(64px,7vw,96px);aspect-ratio:1;border-radius:50%;object-fit:cover;border:2px solid rgba(140,120,255,.7);box-shadow:0 0 0 6px rgba(78,73,193,.15),0 0 48px rgba(140,90,255,.55)}
+.fxs{position:relative;overflow:hidden}
+.fxs>.wrap{position:relative;z-index:1}
+.fxbg{position:absolute;z-index:0;pointer-events:none;width:min(760px,80vw);aspect-ratio:1;right:-12%;top:50%;transform:translateY(-50%);background:var(--fx) center/contain no-repeat;mix-blend-mode:screen;opacity:.42}
+.fxbg.l{right:auto;left:-14%}
+.does .pose{width:auto;max-height:560px;aspect-ratio:auto;border-radius:0;object-fit:contain;margin-inline:auto;filter:drop-shadow(0 0 46px rgba(150,100,255,.6))}
+.does>.pose{background:radial-gradient(closest-side,rgba(110,70,255,.35),transparent)}
+.plan.main .fly{position:absolute;right:-18px;top:-8px;width:130px;opacity:.95;pointer-events:none;z-index:0}
+.plan.main>*:not(.wv):not(.fly){position:relative;z-index:1}
+.finalGrid .pose{max-height:640px;border-radius:0;filter:drop-shadow(0 0 50px rgba(140,90,255,.45))}
+.pose,.plan.main .fly{-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%)}
+@supports (animation-timeline:view()){
+ @media (prefers-reduced-motion:no-preference){
+  .fxbg{animation:fxburst linear both;animation-timeline:view();animation-range:entry 0% cover 50%}
+  @keyframes fxburst{from{opacity:0;transform:translateY(-38%) scale(.6) rotate(-8deg);filter:blur(10px) brightness(2)}to{opacity:.42;transform:translateY(-50%) scale(1) rotate(0);filter:none}}
+ }
+}
+@media (max-width:760px){
+ .heroImg::after{background:linear-gradient(180deg,rgba(7,5,11,.6) 0%,rgba(7,5,11,.55) 40%,rgba(7,5,11,.05) 70%)}
+ .heroImg img{object-position:50% 100%}
+ .heroTxt{padding-top:24px}
+ .mood{width:60px;height:60px}
+ .tide .cals{display:none}
+ .does .pose{max-height:none;width:min(58vw,230px);height:auto;filter:drop-shadow(0 0 40px rgba(150,100,255,.6))}
+ .does{gap:20px}
+ .fxbg{width:120vw;right:-40%;opacity:.3}
+ .plan.main .fly{width:96px}
+}
+</style>
+
+<div class="wrap top">
+  <span class="brand"><img src="https://raw.githubusercontent.com/ighormiranda/posts-instagram/144fde942a51d85177c7f80cac5f9a38891d980f/ofertas/presenca-365/lp/img/escudo.jpg" alt="" width="34" height="34">Liga do Marketing</span>
+  <span class="pill">Presença 365</span>
+</div>
+
+<!-- ABERTURA -->
+<section class="tide" aria-label="Presença 365: 3 posts por dia pelo preço de 3 por semana">
+  <div class="stage">
+        <div class="heroImg">
+          <picture><source media="(max-width:760px)" srcset="https://cdn.jsdelivr.net/gh/ighormiranda/posts-instagram@e0cb17f1a785af239dcd4346c18f1830740584dc/ofertas/presenca-365/lp/img/kit/hero-9x16.webp"><img src="https://cdn.jsdelivr.net/gh/ighormiranda/posts-instagram@e0cb17f1a785af239dcd4346c18f1830740584dc/ofertas/presenca-365/lp/img/kit/hero-16x9.webp" alt="A Maré Alta de mãos na cintura, com a onda violeta virando um gráfico que sobe" width="1672" height="941"></picture>
+          <div class="who"><b>Maré Alta</b>a heroína da Presença 365</div>
+        </div>
+    <div class="water" aria-hidden="true">
+      <svg viewBox="0 0 1200 70" preserveAspectRatio="none"><path class="wave2" d="M0,30 C150,5 300,55 450,30 C600,5 750,55 900,30 C1050,5 1150,45 1200,30 L1200,70 L0,70Z"/><path class="wave1" d="M0,42 C200,18 350,64 600,40 C850,16 1000,62 1200,38 L1200,70 L0,70Z"/></svg>
+      <div class="body"></div>
+    </div>
+    <div class="wrap">
+      <div class="heroGrid">
+        <div class="heroTxt">
+          <span class="pill">Presença 365 · com a Maré Alta</span>
+          <h1 class="disp h1">A gente faz 3 postagens por dia.<em>Pelo preço que a sua agência cobra pra fazer 3 por semana.</em></h1>
+          <div class="caps">
+            <p class="cap k1">Sua empresa some do Instagram por uma semana. <b>E o cliente esquece de você.</b></p>
+            <p class="cap k2">Agência comum posta 3 vezes por semana. <b>Nos outros 4 dias, você some.</b></p>
+            <p class="cap k3">A Maré Alta posta <b>3 vezes por dia, todo dia</b>, enquanto você atende e vende.</p>
+            <p class="cap k4">Maré não sobe num dia só. <b>Sobe um pouco todo dia.</b></p>
+          </div>
+          <div class="cals" aria-hidden="true">
+            <div class="cal ag"><div class="calTop"><span>AGÊNCIA COMUM</span><span>3 POR SEMANA</span></div><div class="grid7" id="calAg"></div><div class="calN">12<small>posts no mês</small></div></div>
+            <div class="cal mare"><div class="calTop"><span>MARÉ ALTA</span><span>3 POR DIA</span></div><div class="grid7" id="calMare"></div><div class="calN">90<small>posts no mês</small></div></div>
+          </div>
+          <div class="heroCta">
+            <a class="cta" href="https://wa.me/5521998867022?text=PRESEN%C3%87A">Manda PRESENÇA no WhatsApp
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+            <div class="price"><b>Role e veja como ela trabalha.</b><span>O preço está no fim da página.</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- O PROBLEMA -->
+<section class="block band">
+  <div class="wtop" aria-hidden="true"><svg viewBox="0 0 1200 48" preserveAspectRatio="none"><path d="M0,30 C200,0 400,48 600,24 C800,0 1000,44 1200,20 L1200,48 L0,48Z"/></svg></div>
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="headTop"><img class="mood" src="https://cdn.jsdelivr.net/gh/ighormiranda/posts-instagram@e0cb17f1a785af239dcd4346c18f1830740584dc/ofertas/presenca-365/lp/img/kit/expr-brava.webp" alt="A Maré Alta brava" width="360" height="360" loading="lazy"><span class="tag">O problema</span></div>
+      <h2 class="disp">Quem posta 3 vezes por semana <span class="sol">some 4 dias</span> por semana.</h2>
+      <p class="lead">Não é culpa sua. Você atende, vende, resolve. Não sobra tempo pra postar. E é justamente nos dias em que você some que o cliente vê o seu concorrente.</p>
+    </div>
+    <div class="probGrid">
+      <div class="week reveal">
+        <h3>Uma semana com agência comum</h3>
+        <div class="weekRow" aria-label="Posts na segunda, quarta e sexta">
+          <span class="wd on"><i></i>SEG</span><span class="wd"><i></i>TER</span><span class="wd on"><i></i>QUA</span><span class="wd"><i></i>QUI</span><span class="wd on"><i></i>SEX</span><span class="wd"><i></i>SÁB</span><span class="wd"><i></i>DOM</span>
+        </div>
+        <p>3 posts. <span class="gone">4 dias sem aparecer.</span></p>
+      </div>
+      <div class="week mare reveal">
+        <h3>Uma semana com a Maré Alta</h3>
+        <div class="weekRow" aria-label="Três posts por dia, todos os dias">
+          <span class="wd on"><i></i>SEG</span><span class="wd on"><i></i>TER</span><span class="wd on"><i></i>QUA</span><span class="wd on"><i></i>QUI</span><span class="wd on"><i></i>SEX</span><span class="wd on"><i></i>SÁB</span><span class="wd on"><i></i>DOM</span>
+        </div>
+        <p>21 posts. <b class="sol">Nenhum dia sem aparecer.</b></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- O QUE ELA FAZ -->
+<section class="block">
+  <div class="wtop ink" aria-hidden="true"><svg viewBox="0 0 1200 48" preserveAspectRatio="none"><path d="M0,22 C220,46 420,2 640,26 C860,48 1040,6 1200,28 L1200,48 L0,48Z"/></svg></div>
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="tag">O que a Maré Alta faz</span>
+      <h2 class="disp">Você cuida da empresa. <span class="sol">Ela cuida do seu Instagram.</span></h2>
+    </div>
+    <div class="does">
+      <img class="reveal pose" src="https://cdn.jsdelivr.net/gh/ighormiranda/posts-instagram@e0cb17f1a785af239dcd4346c18f1830740584dc/ofertas/presenca-365/lp/img/kit/pose-celular.webp" alt="A Maré Alta postando pelo celular" width="170" height="620" loading="lazy">
+      <ol class="steps">
+        <li class="reveal"><span class="n">1</span><div><h3>Posta todo dia por você</h3><p>Carrosséis com a cara da sua marca, Reels editados com os vídeos que você grava no celular e um story chamando pra cada post. Tudo publicado no horário certo, sem você abrir o Instagram.</p></div></li>
+        <li class="reveal"><span class="n">2</span><div><h3>Descobre o que está dando certo</h3><p>Antes de criar, ela olha o que está funcionando no seu ramo. Depois, vê quais posts seus as pessoas mais viram e salvaram.</p></div></li>
+        <li class="reveal"><span class="n">3</span><div><h3>Faz mais disso</h3><p>O mês seguinte nasce do que funcionou. Cada mês fica um pouco melhor que o anterior.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- COMO COMEÇA -->
+<section class="block band">
+  <div class="wtop" aria-hidden="true"><svg viewBox="0 0 1200 48" preserveAspectRatio="none"><path d="M0,30 C200,0 400,48 600,24 C800,0 1000,44 1200,20 L1200,48 L0,48Z"/></svg></div>
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="headTop"><img class="mood" src="https://cdn.jsdelivr.net/gh/ighormiranda/posts-instagram@e0cb17f1a785af239dcd4346c18f1830740584dc/ofertas/presenca-365/lp/img/kit/expr-pensativa.webp" alt="A Maré Alta pensando, com a mão no queixo" width="360" height="360" loading="lazy"><span class="tag">Como começa</span></div>
+      <h2 class="disp">Do PRESENÇA no WhatsApp <span class="sol">ao primeiro post.</span></h2>
+    </div>
+    <ol class="path">
+      <li class="reveal"><h3>Você manda PRESENÇA no WhatsApp</h3><p>O botão já abre a conversa com a palavra escrita.</p></li>
+      <li class="reveal"><h3>Recebe uma amostra com a cara da sua empresa</h3><p>Um post pronto, com a sua marca, pra você ver antes de decidir.</p></li>
+      <li class="reveal"><h3>Conecta o Instagram e manda o material</h3><p>Conectar é uma vez só. Depois, fotos e vídeos curtos do celular, quando a gente pedir.</p></li>
+      <li class="reveal last"><h3>Aprova o mês e pronto</h3><p>O mês inteiro numa página só. Aprovou, a Maré Alta começa a postar.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- QUEM COMENTA VIRA CONTATO -->
+<section class="block">
+  <div class="wtop ink" aria-hidden="true"><svg viewBox="0 0 1200 48" preserveAspectRatio="none"><path d="M0,22 C220,46 420,2 640,26 C860,48 1040,6 1200,28 L1200,48 L0,48Z"/></svg></div>
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="headTop"><img class="mood" src="https://cdn.jsdelivr.net/gh/ighormiranda/posts-instagram@e0cb17f1a785af239dcd4346c18f1830740584dc/ofertas/presenca-365/lp/img/kit/expr-piscando.webp" alt="A Maré Alta piscando" width="360" height="360" loading="lazy"><span class="tag">Lista de contatos inclusa</span></div>
+      <h2 class="disp">Quem comenta <span class="sol">vira contato.</span></h2>
+      <p class="lead">Alguém comenta a palavra que você pediu no seu post. Na hora, entra na sua lista com nome e @ e recebe a sua mensagem no direct. Ninguém que se interessou fica pra trás.</p>
+    </div>
+    <div class="leadBox">
+      <div class="mock reveal">
+        <div class="mockTop"><span>sua.empresa</span><span>POST DE HOJE</span></div>
+        <div class="postImg">Comenta QUERO que eu te mando os detalhes</div>
+        <div class="cms">
+          <div class="cm"><span class="av" style="background:#F0B9B3">A</span><span><b>ana.souza</b> <span class="kw">QUERO</span></span></div>
+          <div class="cm"><span class="av" style="background:#9EC5FF">J</span><span><b>dr.joao</b> <span class="kw">QUERO</span> saber mais</span></div>
+          <div class="cm"><span class="av" style="background:#FFD27A">C</span><span><b>clinica.vida</b> <span class="kw">QUERO</span></span></div>
+        </div>
+      </div>
+      <div class="mock reveal">
+        <div class="mockTop"><span>SUA LISTA DE CONTATOS</span><span>HOJE</span></div>
+        <div class="row"><span class="av" style="background:#F0B9B3">A</span><span>Ana Souza<small>COMENTOU QUERO</small></span><span class="ok">Mensagem enviada ✓</span></div>
+        <div class="row"><span class="av" style="background:#9EC5FF">J</span><span>Dr. João<small>COMENTOU QUERO</small></span><span class="ok">Mensagem enviada ✓</span></div>
+        <div class="row"><span class="av" style="background:#FFD27A">C</span><span>Clínica Vida<small>COMENTOU QUERO</small></span><span class="ok">Mensagem enviada ✓</span></div>
+        <div class="dm">Oi, Ana! Vi seu comentário. Te mandei os detalhes aqui.<small>enviada automaticamente</small></div>
+      </div>
+    </div>
+    <p class="demo">Exemplo ilustrativo. Nomes fictícios.</p>
+  </div>
+</section>
+
+<!-- COMPARAÇÃO -->
+<section class="block band">
+  <div class="wtop" aria-hidden="true"><svg viewBox="0 0 1200 48" preserveAspectRatio="none"><path d="M0,30 C200,0 400,48 600,24 C800,0 1000,44 1200,20 L1200,48 L0,48Z"/></svg></div>
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="headTop"><img class="mood" src="https://cdn.jsdelivr.net/gh/ighormiranda/posts-instagram@e0cb17f1a785af239dcd4346c18f1830740584dc/ofertas/presenca-365/lp/img/kit/expr-determinada.webp" alt="A Maré Alta séria e confiante" width="360" height="360" loading="lazy"><span class="tag">Na ponta do lápis</span></div>
+      <h2 class="disp">Agência comum <span class="sol">x</span> Maré Alta.</h2>
+      <p class="lead">Lado a lado, o que entra no mês. A coluna da agência é a faixa do mercado; a da Maré Alta é o plano Tsunami.</p>
+    </div>
+    <div class="vs reveal">
+      <table>
+        <thead><tr><th scope="col">No mês</th><th scope="col">Agência comum¹</th><th scope="col" class="me">Maré Alta · Tsunami</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Posts no feed</th><td>12 a 16</td><td class="me">60 carrosséis + 60 posts estáticos</td></tr>
+          <tr><th scope="row">Reels</th><td>4 a 8</td><td class="me">30</td></tr>
+          <tr><th scope="row">Stories</th><td>3 a 5 por semana</td><td class="me">90 (1 para cada carrossel e cada Reels)</td></tr>
+          <tr><th scope="row">Quem comenta vira contato</th><td>—</td><td class="me">Incluso</td></tr>
+          <tr><th scope="row">Preço por mês</th><td>R$ 1.500 a R$ 3.500</td><td class="me">Na mesma faixa. Veja no fim da página.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="src">¹ Pacote intermediário de social media em 2026, segundo levantamento publicado por Jamile Fernandes (jamilefernandes.com.br).</p>
+  </div>
+</section>
+
+<!-- PROVA -->
+<section class="block fxs">
+  <div class="fxbg" style="--fx:url(https://cdn.jsdelivr.net/gh/ighormiranda/posts-instagram@e0cb17f1a785af239dcd4346c18f1830740584dc/ofertas/presenca-365/lp/img/kit/efeito-grafico.webp)" aria-hidden="true"></div>
+  <div class="wtop ink" aria-hidden="true"><svg viewBox="0 0 1200 48" preserveAspectRatio="none"><path d="M0,22 C220,46 420,2 640,26 C860,48 1040,6 1200,28 L1200,48 L0,48Z"/></svg></div>
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="tag">Testei em mim primeiro</span>
+      <h2 class="disp">No meu perfil, a maré <span class="sol">subiu.</span></h2>
+      <p class="lead">Liguei a mesma automação da Maré Alta no @o.ighormiranda em 6 de outubro. Estes números são do painel do Instagram.</p>
+    </div>
+    <div class="nums">
+      <div class="num reveal"><b>4,9x</b><span>Quase 5 vezes mais visualizações nos primeiros 30 dias (+393%).</span></div>
+      <div class="num reveal"><b>+78%</b><span>Mais pessoas vendo o perfil: 2.802 contas em 30 dias (4/11 a 3/12).</span></div>
+      <div class="num reveal"><b>33 mil</b><span>Visualizações em 60 dias. Quase 5 vezes os 60 dias anteriores (+394%).</span></div>
+    </div>
+    <div class="proofRow">
+      <figure class="reveal">
+        <img src="https://raw.githubusercontent.com/ighormiranda/posts-instagram/144fde942a51d85177c7f80cac5f9a38891d980f/ofertas/presenca-365/lp/img/print-painel.jpg" alt="Print do painel do Instagram do @o.ighormiranda em 60 dias, de 22 de setembro a 20 de novembro: 33.006 visualizações (+393,9%) e 2.567 visualizadores (+184,3%)" width="828" height="1370" loading="lazy">
+        <figcaption>Painel de 60 dias (22/09 a 20/11), capturado em 21/11/2026. Recortei a barra de status, o card de seguidores e a legenda de cores.</figcaption>
+      </figure>
+      <div class="me reveal">
+        <div class="meTop"><img src="https://raw.githubusercontent.com/ighormiranda/posts-instagram/144fde942a51d85177c7f80cac5f9a38891d980f/ofertas/presenca-365/lp/img/ighor.jpg" alt="Foto de Ighor Miranda" width="92" height="92" loading="lazy"><h3>Prazer,<br>Ighor.</h3></div>
+        <p>Sou o dono da Liga do Marketing. A Maré Alta é a personagem da Liga, mas quem cuida de cada post é a minha equipe, com a mesma automação que roda no meu perfil.</p>
+        <p>Não precisa acreditar só nesta página. Me segue e veja como fica, todo dia.</p>
+        <a class="ig" href="https://www.instagram.com/o.ighormiranda/" target="_blank" rel="noopener">Seguir @o.ighormiranda</a>
+      </div>
+    </div>
+    <div class="client reveal">
+      <div class="vid"><video controls playsinline preload="none" poster="https://cdn.jsdelivr.net/gh/ighormiranda/posts-instagram@e0cb17f1a785af239dcd4346c18f1830740584dc/ofertas/presenca-365/lp/img/kit/lucao-capa.jpg" width="720" height="1280"><source src="https://cdn.jsdelivr.net/gh/ighormiranda/posts-instagram@e0cb17f1a785af239dcd4346c18f1830740584dc/ofertas/presenca-365/lp/img/kit/lucao.mp4" type="video/mp4">Seu navegador não toca este vídeo.</video></div>
+      <div class="me">
+        <span class="tag">Quem já está na maré</span>
+        <blockquote>"Eu odeio produzir conteúdo. <span class="sol">E eu consegui tornar um ajudador.</span>"</blockquote>
+        <p class="who"><b>Lucão Mendanha</b>, mentor de neuromarketing e cliente da Liga: "Se você tem trabalhado muito, talvez você não tem que trabalhar mais, mas automatizar melhor."</p>
+        <a class="ig" href="https://www.instagram.com/lucaomendanha/" target="_blank" rel="noopener">Ver o perfil do @lucaomendanha</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PLANOS -->
+<section class="block band fxs" id="planos">
+  <div class="fxbg l" style="--fx:url(https://cdn.jsdelivr.net/gh/ighormiranda/posts-instagram@e0cb17f1a785af239dcd4346c18f1830740584dc/ofertas/presenca-365/lp/img/kit/efeito-onda.webp)" aria-hidden="true"></div>
+  <div class="wtop" aria-hidden="true"><svg viewBox="0 0 1200 48" preserveAspectRatio="none"><path d="M0,30 C200,0 400,48 600,24 C800,0 1000,44 1200,20 L1200,48 L0,48Z"/></svg></div>
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="tag">Os planos</span>
+      <h2 class="disp">Escolha o tamanho <span class="sol">da sua onda.</span></h2>
+      <p class="lead">Quanto mais você posta, menos cada post custa. Antes de fechar, você vê uma amostra com a cara da sua empresa.</p>
+    </div>
+    <div class="plans">
+      <div class="plan reveal" style="--h:16%">
+        <span class="wv" aria-hidden="true"></span>
+        <span class="rit">1 POST POR DIA</span>
+        <h3>Marola</h3>
+        <p class="why">Pra quem nunca conseguiu postar todo dia e quer começar a aparecer.</p>
+        <span class="mix">20 carrosséis + 20 posts estáticos + 10 Reels</span>
+        <span class="val">R$ 1.200<small> /mês</small></span>
+        <ul><li>30 stories por mês: 1 para cada carrossel e cada Reels</li><li>Lista de contatos de quem comenta</li></ul>
+        <span class="pp">R$ 40 por post</span>
+      </div>
+      <div class="plan reveal" style="--h:32%">
+        <span class="wv" aria-hidden="true"></span>
+        <span class="rit">2 POSTS POR DIA</span>
+        <h3>Pororoca</h3>
+        <p class="why">A onda que sobe o rio. Pra quem quer ser lembrado de manhã e de noite.</p>
+        <span class="mix">40 carrosséis + 40 posts estáticos + 20 Reels</span>
+        <span class="val">R$ 1.800<small> /mês</small></span>
+        <ul><li>60 stories por mês: 1 para cada carrossel e cada Reels</li><li>Lista de contatos de quem comenta</li></ul>
+        <span class="pp">R$ 30 por post</span>
+      </div>
+      <div class="plan main reveal" style="--h:52%">
+        <img class="fly" src="https://cdn.jsdelivr.net/gh/ighormiranda/posts-instagram@e0cb17f1a785af239dcd4346c18f1830740584dc/ofertas/presenca-365/lp/img/kit/pose-voando.webp" alt="" width="247" height="680" loading="lazy">
+        <span class="wv" aria-hidden="true"></span>
+        <span class="pill">O ritmo da Maré Alta</span>
+        <span class="rit">3 POSTS POR DIA</span>
+        <h3>Tsunami</h3>
+        <p class="why">Pra quem quer aparecer no feed do cliente todo dia, de manhã, à tarde e à noite.</p>
+        <span class="mix">60 carrosséis + 60 posts estáticos + 30 Reels</span>
+        <span class="val">R$ 2.400<small> /mês</small></span>
+        <ul><li>90 stories por mês: 1 para cada carrossel e cada Reels</li><li>Lista de contatos de quem comenta</li><li>1 campanha por mês: tem uma promoção? A gente divulga do começo ao fim.</li><li>Uma implantação por semana, por ordem de chegada</li></ul>
+        <span class="pp">R$ 26,67 por post</span>
+      </div>
+    </div>
+    <p class="allIn reveal"><b>Em todos os planos:</b> arrumação do perfil no primeiro mês (bio, destaques e post fixado), pesquisa do que está funcionando no seu ramo, a identidade visual da sua marca, legendas prontas, séries de posts com episódios, a página de aprovação do mês e a publicação feita pela Liga.</p>
+  </div>
+</section>
+
+<!-- O COMBINADO -->
+<section class="block">
+  <div class="wtop ink" aria-hidden="true"><svg viewBox="0 0 1200 48" preserveAspectRatio="none"><path d="M0,22 C220,46 420,2 640,26 C860,48 1040,6 1200,28 L1200,48 L0,48Z"/></svg></div>
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="headTop"><img class="mood" src="https://cdn.jsdelivr.net/gh/ighormiranda/posts-instagram@e0cb17f1a785af239dcd4346c18f1830740584dc/ofertas/presenca-365/lp/img/kit/expr-confiante.webp" alt="A Maré Alta confiante" width="360" height="360" loading="lazy"><span class="tag">O combinado</span></div>
+      <h2 class="disp">O que é nosso, o que é seu <span class="sol">e o que não entra.</span></h2>
+      <p class="lead">Prefiro te contar antes do que te decepcionar depois.</p>
+    </div>
+    <div class="deal">
+      <div class="col c1 reveal"><h3>A gente faz</h3><ul>
+        <li><span>✓</span><span>Carrosséis, posts estáticos, Reels e stories, todo dia</span></li>
+        <li><span>✓</span><span>Legendas prontas</span></li>
+        <li><span>✓</span><span>Mensagem automática pra quem comenta</span></li>
+        <li><span>✓</span><span>O mês inteiro pra aprovar, uma semana antes de começar</span></li>
+        <li><span>✓</span><span>A publicação, no horário certo</span></li></ul></div>
+      <div class="col c2 reveal"><h3>Você faz</h3><ul>
+        <li><span>→</span><span>Conecta o Instagram uma vez</span></li>
+        <li><span>→</span><span>Manda fotos e vídeos curtos do celular. A gente diz quais.</span></li>
+        <li><span>→</span><span>Aprova o mês em até 3 dias, com uma rodada de ajustes</span></li>
+        <li><span>→</span><span>Posta o que o Instagram só deixa você postar: enquete, caixinha, link e Reels com música</span></li></ul></div>
+      <div class="col c3 reveal"><h3>Não está incluído</h3><ul>
+        <li><span>×</span><span>Continuar a conversa no direct depois da primeira mensagem</span></li>
+        <li><span>×</span><span>Anúncio pago</span></li>
+        <li><span>×</span><span>Gravação feita pela gente. Quem grava é você, no celular, com o roteiro que a gente manda. Sem vídeo seu, o Reels vira texto em movimento sobre as suas fotos.</span></li>
+        <li><span>×</span><span>Promessa de número. Os resultados desta página são do meu perfil.</span></li></ul></div>
+    </div>
+    <p class="health">É da área da saúde? O conteúdo segue o código do seu conselho: sem antes e depois, e paciente só aparece com autorização por escrito.</p>
+  </div>
+</section>
+
+<!-- PERGUNTAS -->
+<section class="block band">
+  <div class="wtop" aria-hidden="true"><svg viewBox="0 0 1200 48" preserveAspectRatio="none"><path d="M0,30 C200,0 400,48 600,24 C800,0 1000,44 1200,20 L1200,48 L0,48Z"/></svg></div>
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="headTop"><img class="mood" src="https://cdn.jsdelivr.net/gh/ighormiranda/posts-instagram@e0cb17f1a785af239dcd4346c18f1830740584dc/ofertas/presenca-365/lp/img/kit/expr-explicando.webp" alt="A Maré Alta explicando, com a mão aberta" width="360" height="360" loading="lazy"><span class="tag">Ainda ficou dúvida?</span></div>
+      <h2 class="disp">As perguntas de quem <span class="sol">está quase fechando.</span></h2>
+    </div>
+    <div class="faq">
+      <details><summary>Como sai mais barato que uma agência?<span class="plus" aria-hidden="true"></span></summary><p>Porque a produção e a publicação são feitas com automação. A equipe da Liga revisa tudo, mas o trabalho repetitivo não depende de alguém sentado postando. Por isso dá pra postar 3 vezes por dia sem cobrar 3 vezes mais.</p></details>
+      <details><summary>Quem é a Maré Alta?<span class="plus" aria-hidden="true"></span></summary><p>É a personagem da Presença 365, o serviço da Liga do Marketing que posta no seu Instagram todo dia. Por trás dela estão a minha equipe e a automação que eu uso no meu próprio perfil.</p></details>
+      <details><summary>Preciso gravar vídeo?<span class="plus" aria-hidden="true"></span></summary><p>Nada de estúdio nem equipe de filmagem. Você manda vídeos curtos do celular, do seu dia a dia, e a gente te diz quais. Os Reels são editados com eles. Quer mais seguidores novos? A gente manda o roteiro do Reels e você grava no celular. Pode ser frase por frase.</p></details>
+      <details><summary>Quem posta?<span class="plus" aria-hidden="true"></span></summary><p>A Liga. Você aprova o mês inteiro numa página só e a gente publica no horário certo. Só ficam com você enquete, caixinha, link e música, porque o Instagram não deixa outra pessoa fazer isso. Quando o Reels pede uma música em alta ou com direito autoral, a gente te manda o Reels pronto e você só posta pelo app.</p></details>
+      <details><summary>E se eu não gostar de algum post?<span class="plus" aria-hidden="true"></span></summary><p>Você pede o ajuste na aprovação. Todo mês tem uma rodada de ajustes antes de qualquer coisa ir pro ar. Viu algo no meio do mês que não gostou? Pode pedir. Se der, a gente ajusta. Não é promessa, mas fica anotado para não se repetir.</p></details>
+      <details><summary>Em quanto tempo eu vejo resultado?<span class="plus" aria-hidden="true"></span></summary><p>Ninguém sério promete número. O que a gente entrega é post todo dia, sem falhar. No meu perfil, a diferença apareceu nos primeiros 30 dias.</p></details>
+      <details><summary>Serve pra minha empresa?<span class="plus" aria-hidden="true"></span></summary><p>Se ela tem Instagram profissional e precisa aparecer todo dia, serve. Antes de fechar, você vê uma amostra com a sua marca e decide.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="block final fxs">
+  <div class="fxbg" style="--fx:url(https://cdn.jsdelivr.net/gh/ighormiranda/posts-instagram@e0cb17f1a785af239dcd4346c18f1830740584dc/ofertas/presenca-365/lp/img/kit/efeito-onda.webp)" aria-hidden="true"></div>
+  <div class="bubbles" aria-hidden="true"></div>
+  <div class="wrap finalGrid">
+    <div class="finalTxt reveal">
+      <span class="tag">Presença 365</span>
+      <h2 class="disp">Maré não sobe num dia só. <span class="sol">Sobe um pouco todo dia.</span></h2>
+      <p class="lead">Manda PRESENÇA no WhatsApp. Eu monto um post de amostra com a cara da sua empresa pra você ver antes de decidir. Sem compromisso. A gente implanta um cliente por semana, por ordem de chegada.</p>
+      <a class="cta" href="https://wa.me/5521998867022?text=PRESEN%C3%87A">Manda PRESENÇA no WhatsApp
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+      <span class="note">Abre o WhatsApp com PRESENÇA já escrito. É só enviar.</span>
+    </div>
+    <img class="reveal pose" src="https://cdn.jsdelivr.net/gh/ighormiranda/posts-instagram@e0cb17f1a785af239dcd4346c18f1830740584dc/ofertas/presenca-365/lp/img/kit/pose-grafico.webp" alt="A Maré Alta erguendo o braço, com a onda virando um gráfico que sobe" width="283" height="760" loading="lazy">
+  </div>
+</section>
+
+<footer><div class="wrap"><span>Presença 365 · Liga do Marketing</span><a href="https://www.instagram.com/o.ighormiranda/" target="_blank" rel="noopener">@o.ighormiranda</a></div></footer>
+
+<div class="tidegauge" aria-hidden="true"><b>MARÉ</b><span class="tube"><span class="lvl"></span></span></div>
+<div class="dock"><span class="t"><b>Presença 365</b>3 posts por dia, todo dia</span><a class="cta" href="https://wa.me/5521998867022?text=PRESEN%C3%87A">Manda PRESENÇA</a></div>
+
+<script>
+(function(){
+  function fill(id,fn){var el=document.getElementById(id);if(!el)return;var h='';for(var i=0;i<30;i++){h+='<span class="d">'+'<i class="pt"></i>'.repeat(fn(i))+'</span>';}el.innerHTML=h;}
+  fill('calAg',function(i){var c=i%7;return (c===2||c===4||c===6)?1:0;});
+  fill('calMare',function(){return 3;});
+
+  // ondas vivas: troca cada divisor por duas camadas periódicas que correm
+  function wave(amp,base,per,phase){var W=2400,d='M0,'+(base+amp*Math.sin(phase)).toFixed(1);for(var x=20;x<=W;x+=20){d+=' L'+x+','+(base+amp*Math.sin(phase+x/W*per*2*Math.PI)).toFixed(1);}return d+' L'+W+',64 L0,64Z';}
+  var ns='http://www.w3.org/2000/svg';
+  document.querySelectorAll('.wtop').forEach(function(w,k){
+    var fillc=getComputedStyle(w.querySelector('path')).fill;
+    w.innerHTML='';w.classList.add('live');
+    [['back',10,28,3,1.3],['front',9,34,4,0]].forEach(function(c){
+      var svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 2400 64');svg.setAttribute('preserveAspectRatio','none');svg.setAttribute('class',c[0]);
+      var p=document.createElementNS(ns,'path');p.setAttribute('d',wave(c[1],c[2],c[3],c[4]+k));if(c[0]==='front')p.style.fill=fillc;svg.appendChild(p);w.appendChild(svg);
+    });
+  });
+  // bolhas
+  var bb=document.querySelector('.bubbles');
+  if(bb){var h='';for(var i=0;i<16;i++){h+='<i style="left:'+(4+Math.random()*92).toFixed(1)+'%;--s:'+(5+Math.random()*12).toFixed(0)+'px;--d:'+(7+Math.random()*7).toFixed(1)+'s;--w:-'+(Math.random()*12).toFixed(1)+'s;--x:'+(Math.random()*40-20).toFixed(0)+'px"></i>';}bb.innerHTML=h;}
+})();
+</script>
