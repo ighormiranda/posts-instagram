@@ -13,3 +13,9 @@ oswald-filmdaily-1928.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Th
 oswald-uw-jun1927.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Oswald_the_Lucky_Rabbit_-_Jun_1927_UW.jpg?width=1600
 walt-oscar-1953.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Disney_Oscar_1953_(cropped).jpg?width=1600
 al-michaels.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Al_Michaels_(37443740985)_(cropped).jpg?width=1600
+coca-2026-mesa.png https://www.coca-colacompany.com/content/dam/corporate/us/en/Tamales-6-Still.png
+coca-2026-filme-a.jpg https://i.ytimg.com/vi/DqV0bcaIzNc/maxresdefault.jpg
+coca-2026-filme-b.jpg https://i.ytimg.com/vi/AeMsuO793Q0/maxresdefault.jpg
+coca-2025-ia-caminhao.jpg https://i.ytimg.com/vi/Yy6fByUmPuE/maxresdefault.jpg
+coca-2025-ia-panda.jpg https://i.ytimg.com/vi/JK4wmovXiUQ/maxresdefault.jpg
+coca-2024-2025-ia.jpg https://i.ytimg.com/vi/URT_pX74_qA/maxresdefault.jpg
