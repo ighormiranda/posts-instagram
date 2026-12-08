@@ -27,3 +27,14 @@ Conferir antes de escolher: assunto e molde dos últimos 14 dias não se repetem
 - 07/12 sem viral: o carrossel da Euromonitor ocupa as 19h07. De 08 a 10/12, viral às 19h07.
 
 2026-12-07 · 19h07 já ocupado (Euromonitor), sem carrossel novo
+
+## 2026-12-08 · A palavra do ano foi humano (19h07)
+- Assunto: a Coca-Cola largou a IA nos comerciais de Natal de 2026 depois de dois anos de filmes feitos com IA; o Cambridge escolheu "humano" como palavra de 2026.
+- Tipo: notícia (IA e marca). Sem CTA de venda; legenda fecha com "Salva pra lembrar antes de postar a próxima imagem feita por IA."
+- Molde: 1, a verdade por trás do óbvio (o que todo mundo acha / o fato que desmente), escada até o soco do Gallup (62%).
+- Porta de entrada: a mudança. Recência: notícias de 19/11 a 03/12, mais antigas que 48 h (nada mais forte no território nas últimas 48 h; manchetes do dia eram política).
+- Ponte: deixa a IA fazer o trabalho, a cara continua sendo sua (lente C da BASE).
+- Fotos: Coca-Cola (divulgação): still "Tamales" do filme Enjoy Joy 2026, frame do YouTube oficial DqV0bcaIzNc, panda e caminhão dos filmes de IA de 2025 (JK4wmovXiUQ, Yy6fByUmPuE), comparação 2024 × 2025 (URT_pX74_qA).
+- Fontes: Cambridge (Fast Company Brasil, 19/11/2026); Merriam-Webster, slop, 2025 (merriam-webster.com); Marketing Dive, 19/11/2026 (Enjoy Joy, Ogilvy, sem IA generativa, filmes de IA bateram metas e dividiram o público); Fast Company Brasil, 26/11/2026 (porta-voz: não muda a estratégia, contadores de histórias humanos no centro); Coca-Cola, 03/11/2025 (filmes de IA de 2025); Gallup, 19/08/2026 (3.270 adultos, 4 a 11/05/2026, 62% inaceitável criar pessoas ou vozes, 79% viram anúncio com cara de IA em 30 dias).
+- Fora: "slopaganda" do Oxford (ligado a propaganda política).
+- 10 imagens, gerado com ferramentas/cav3_10.py.
