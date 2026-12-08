@@ -1,0 +1,74 @@
+{
+ "id": "humano",
+ "telas": [
+  {
+   "cima": "2026 foi o ano da *inteligência artificial.*",
+   "baixo": "A palavra do ano do dicionário Cambridge foi *humano.*",
+   "foto_cima": "terceiros/coca-2025-ia-panda.jpg",
+   "cy_cima": 0.4,
+   "foto_baixo": "terceiros/coca-2026-mesa.png",
+   "cy_baixo": 0.4,
+   "credito": "Imagens: Coca-Cola (divulgação)"
+  },
+  {
+   "cima": "Em 2024 e 2025, a Coca-Cola fez o *Natal com IA.*",
+   "baixo": "Em 2026, voltou pra *atores de verdade.*",
+   "foto_cima": "terceiros/coca-2025-ia-caminhao.jpg",
+   "cy_cima": 0.45,
+   "foto_baixo": "terceiros/coca-2026-filme-a.jpg",
+   "cy_baixo": 0.4,
+   "credito": "Imagens: Coca-Cola (divulgação)"
+  },
+  {
+   "cima": "Em 2025, a palavra do ano do Merriam-Webster foi *slop.*",
+   "baixo": "Quer dizer conteúdo ruim, *feito em massa por IA.*"
+  },
+  {
+   "cima": "Empresa usar IA pra *criar gente no anúncio?*",
+   "baixo": "62% dos americanos acham *inaceitável.* (Gallup, 2026)",
+   "credito": "Imagens: Coca-Cola (divulgação)",
+   "foto_cima": "terceiros/coca-2024-2025-ia.jpg",
+   "cy_cima": 0.5
+  }
+ ],
+ "quebra": {
+  "blocos": [
+   "A Coca-Cola diz que os filmes de IA *bateram as metas.*",
+   "Mesmo assim, segundo a Marketing Dive, eles dividiram o público. Em 2026, a marca chamou a agência Ogilvy, um diretor e atores pra filmar amigos e família em volta da mesa. *A IA entrega volume. O cliente procura alguém.*"
+  ],
+  "foto": "terceiros/coca-2026-mesa-recorte.jpg",
+  "cy": 0.4
+ },
+ "dev": [
+  {
+   "chapeu": "O porquê",
+   "blocos": [
+    "Quando tudo pode ser gerado, *o que é de verdade vira raridade.*",
+    "O instituto Gallup ouviu 3.270 americanos em maio de 2026. 79% disseram ter visto anúncio com cara de IA nos últimos 30 dias. Com tanta coisa parecida, o olho cansa rápido. *Quem vê muito conteúdo igual aprende a pular.*"
+   ]
+  },
+  {
+   "chapeu": "Nos bastidores",
+   "blocos": [
+    "A própria Coca-Cola *não largou a IA.*",
+    "A porta-voz da marca disse à Fast Company que a escolha não muda a estratégia, e que quem conta as histórias continua sendo gente. A ferramenta segue no escritório. *A IA ficou nos bastidores. Na tela, apareceram pessoas.*"
+   ]
+  },
+  {
+   "chapeu": "x",
+   "blocos": [
+    "x",
+    "x"
+   ]
+  }
+ ],
+ "cta": null,
+ "leitura": {
+  "texto": "Pro dono de negócio, a lição é a mesma. A IA pode escrever a legenda, organizar a agenda e responder o WhatsApp. O cliente, porém, quer ver quem atende, ouvir a sua voz e *reconhecer o seu jeito.*",
+  "frase": "Deixa a IA fazer o trabalho. *A cara continua sendo sua.*"
+ },
+ "opiniao": "Perfil que só posta imagem de IA vira *slop com logotipo.* Quem aparece, nem que seja num vídeo tremido de celular, já sai na frente da maioria.",
+ "convite": {
+  "texto": "Se você usa IA no seu negócio e tem medo de virar mais um perfil genérico, *me segue.* Aqui eu mostro como deixar a IA no trabalho pesado e você na frente da câmera."
+ }
+}
