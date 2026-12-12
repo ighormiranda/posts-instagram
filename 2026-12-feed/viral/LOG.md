@@ -38,3 +38,7 @@ Conferir antes de escolher: assunto e molde dos últimos 14 dias não se repetem
 - Fontes: Cambridge (Fast Company Brasil, 19/11/2026); Merriam-Webster, slop, 2025 (merriam-webster.com); Marketing Dive, 19/11/2026 (Enjoy Joy, Ogilvy, sem IA generativa, filmes de IA bateram metas e dividiram o público); Fast Company Brasil, 26/11/2026 (porta-voz: não muda a estratégia, contadores de histórias humanos no centro); Coca-Cola, 03/11/2025 (filmes de IA de 2025); Gallup, 19/08/2026 (3.270 adultos, 4 a 11/05/2026, 62% inaceitável criar pessoas ou vozes, 79% viram anúncio com cara de IA em 30 dias).
 - Fora: "slopaganda" do Oxford (ligado a propaganda política).
 - 10 imagens, gerado com ferramentas/cav3_10.py.
+
+2026-12-09 · rotina não rodou (erro da plataforma), sem carrossel
+2026-12-10 · rotina não rodou (erro da plataforma), sem carrossel
+2026-12-11 · rotina não rodou (erro da plataforma), sem carrossel. Em 12/12 00h UTC a HighLevel estava ligada a outra subconta (wf2BN9jigbPjhoZ8kb82)
