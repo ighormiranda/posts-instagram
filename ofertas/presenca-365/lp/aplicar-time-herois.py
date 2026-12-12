@@ -18,7 +18,7 @@ css='''
 .hc .hr{font-family:var(--f-mono);font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--c);text-align:center}
 .hc p{margin:0;font-size:14.5px;line-height:1.5;color:var(--muted)}
 .hc.lead1{border-color:color-mix(in srgb,var(--c) 80%,transparent)}
-.hc.lead1::before{content:"Comanda o time";position:absolute;top:-11px;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--sol);color:var(--ink);font-family:var(--f-mono);font-size:10.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:3px 10px}
+.hc.lead1::before{content:"Lidera a Presença 365";position:absolute;top:-11px;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--sol);color:var(--ink);font-family:var(--f-mono);font-size:10.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:3px 10px}
 .team .demo{text-align:center}
 @media (max-width:1020px){.heroes{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:640px){
@@ -31,19 +31,19 @@ css='''
 }
 '''
 one('</style>\n\n<div class="wrap top">', css+'</style>\n\n<div class="wrap top">')
-H=[('mare-alta','Maré Alta','#9B4DFF','Estratégia e postagem','Monta o calendário do mês, posta todo dia no horário certo e vê o que deu certo pra fazer mais disso.','A Maré Alta, heroína de capa violeta, sorrindo'),
-   ('supercopy','Supercopy','#12C6B0','Os textos','Escreve o gancho, o carrossel, a legenda e o roteiro do Reels. Palavra simples, que o seu cliente entende de primeira.','O Supercopy, rapaz de óculos grossos e traje turquesa, rindo'),
-   ('grafite','Grafite','#B9C2CC','Arte e vídeo','Desenha os posts com a cara da sua marca e edita os Reels com os vídeos que você grava no celular.','O Grafite, rapaz de dreads com jaqueta cinza e brilho holográfico'),
-   ('olho-vivo','Olho Vivo','#FF7B7B','Revisão','Confere cada post antes de chegar até você: erro de escrita, post repetido, informação errada. Ele revisa. Quem aprova é você.','O Olho Vivo, ruivo de óculos redondos e colete coral'),
-   ('doutor-registro','Doutor Registro','#3F63FF','Seus pedidos','Anota tudo o que você pede nas reuniões com a Liga e transforma em tarefa com nome e data. Nada do que você pediu se perde.','O Doutor Registro, de óculos dourados e fone, com jaqueta azul')]
+H=[('mare-alta','Maré Alta','#9B4DFF','Planeja e posta','Planeja o mês, posta todo dia no horário certo e faz mais do que deu certo.','A Maré Alta, heroína de capa violeta, sorrindo'),
+   ('supercopy','Supercopy','#12C6B0','Escreve','Escreve os posts, as legendas e os roteiros dos Reels. Começa com uma frase que faz a pessoa parar de rolar o feed, com palavra que o seu cliente entende de primeira.','O Supercopy, rapaz de óculos grossos e traje turquesa, rindo'),
+   ('grafite','Grafite','#B9C2CC','Desenha e edita','Desenha os posts com a cara da sua marca e edita os Reels com os vídeos que você grava no celular.','O Grafite, rapaz de dreads com jaqueta cinza e brilho holográfico'),
+   ('olho-vivo','Olho Vivo','#FF7B7B','Revisa','Confere cada post antes de você ver: erro de escrita, post repetido, informação errada. Ele revisa. Quem aprova é você.','O Olho Vivo, ruivo de óculos redondos e colete coral'),
+   ('doutor-registro','Doutor Registro','#3F63FF','Anota','Anota tudo o que você pede nas reuniões com a gente. Cada pedido vira tarefa, com quem faz e até quando. Nada fica esquecido.','O Doutor Registro, de óculos dourados e fone, com jaqueta azul')]
 cards=''.join(f'''
         <li class="hc reveal{' lead1' if i==0 else ''}" style="--c:{c}"><img src="{base}{id}.webp" alt="{alt}" width="360" height="360" loading="lazy"><span class="hn">{n}</span><span class="hr">{r}</span><p>{t}</p></li>''' for i,(id,n,c,r,t,alt) in enumerate(H))
 block=f'''
     <div class="team">
       <div class="head reveal">
         <span class="tag">O time por trás de cada post</span>
-        <h3 class="disp">Ela não trabalha sozinha. <span class="sol">São cinco heróis no seu Instagram.</span></h3>
-        <p class="lead">Cada post da Presença 365 passa por um time inteiro. Cada herói cuida de uma parte, do texto à revisão, e você só aprova.</p>
+        <h3 class="disp">A Maré Alta não trabalha sozinha. <span class="sol">Cinco heróis cuidam do seu Instagram.</span></h3>
+        <p class="lead">Cada post passa pelo time inteiro antes de chegar até você. Um planeja, um escreve, um desenha, um revisa e um anota o que você pediu. Você só aprova.</p>
       </div>
       <ul class="heroes">{cards}
       </ul>
