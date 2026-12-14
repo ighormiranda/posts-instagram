@@ -19,6 +19,7 @@ coca-2026-filme-b.jpg https://i.ytimg.com/vi/AeMsuO793Q0/maxresdefault.jpg
 coca-2025-ia-caminhao.jpg https://i.ytimg.com/vi/Yy6fByUmPuE/maxresdefault.jpg
 coca-2025-ia-panda.jpg https://i.ytimg.com/vi/JK4wmovXiUQ/maxresdefault.jpg
 coca-2024-2025-ia.jpg https://i.ytimg.com/vi/URT_pX74_qA/maxresdefault.jpg
-busca-luiza.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrsearch=Luiza%20Trajano&gsrlimit=25&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal
 # rodada 14/12
 # rodada 14/12 b
+busca-luiza-cat.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:Luiza_Trajano&gcmtype=file&gcmlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal
+busca-luiza-wp.json https://pt.wikipedia.org/w/api.php?action=query&format=json&titles=Luiza_Trajano&prop=images|pageimages&piprop=original&imlimit=50
