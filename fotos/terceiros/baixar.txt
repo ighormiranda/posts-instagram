@@ -21,5 +21,7 @@ coca-2025-ia-panda.jpg https://i.ytimg.com/vi/JK4wmovXiUQ/maxresdefault.jpg
 coca-2024-2025-ia.jpg https://i.ytimg.com/vi/URT_pX74_qA/maxresdefault.jpg
 # rodada 14/12
 # rodada 14/12 b
-busca-luiza-cat.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:Luiza_Trajano&gcmtype=file&gcmlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal
-busca-luiza-wp.json https://pt.wikipedia.org/w/api.php?action=query&format=json&titles=Luiza_Trajano&prop=images|pageimages&piprop=original&imlimit=50
+luiza-trajano-2021.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Magazine_Luiza_Luiza_Helena_Trajano_(51387211323)_(cropped).jpg?width=1600
+luiza-trajano-2021-orig.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Magazine_Luiza_Luiza_Helena_Trajano_(51387211323).jpg?width=2400
+luiza-trajano-2019.jpg https://commons.wikimedia.org/wiki/Special:FilePath/-i---i-_(49127843987).jpg?width=1600
+busca-luiza-info.json https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File:Magazine_Luiza_Luiza_Helena_Trajano_(51387211323)_(cropped).jpg|File:Magazine_Luiza_Luiza_Helena_Trajano_(51387211323).jpg|File:-i---i-_(49127843987).jpg&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|ImageDescription|DateTimeOriginal
