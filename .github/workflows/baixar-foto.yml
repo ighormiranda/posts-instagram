@@ -12,7 +12,7 @@ jobs:
       - run: |
           while read -r nome url; do
             case "$nome" in ""|\#*) continue;; esac
-            curl -sL -A "LigaBot/1.0 (contato via github)" -o "fotos/terceiros/$nome" "$url"
+            curl -sL -m 60 -A "LigaBot/1.0 (contato via github)" -o "fotos/terceiros/$nome" "$url"
           done < fotos/terceiros/baixar.txt
           git config user.name "github-actions"; git config user.email "actions@github.com"
           git add fotos/terceiros; git commit -m "Baixa fotos de terceiros" || true; git pull --rebase; git push
