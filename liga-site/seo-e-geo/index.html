@@ -144,6 +144,7 @@ main{position:relative;z-index:2}
 .faq summary{cursor:pointer;padding:14px 0;font-weight:700;color:#fff;font-size:18px}
 .faq p{margin:0 0 16px;color:#E9E2F3}
 .contato h2{max-width:22ch}
+.paths{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:22px}.path{display:flex;flex-direction:column;gap:8px;padding:24px;border-radius:18px;border:1px solid rgba(227,230,42,.35);background:linear-gradient(160deg,rgba(227,230,42,.08),rgba(255,255,255,.02));color:inherit;text-decoration:none}.path small{opacity:.7;font-size:13px}.path b{font-family:"Barlow Condensed",Impact,sans-serif;font-size:30px;line-height:1.05}.path p{opacity:.85;margin:0}.path span{margin-top:auto;color:#E3E62A;font-weight:600}.path:hover{border-color:#E3E62A}
 .twins{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:18px}
 .twin{padding:28px;border-radius:22px;border:1px solid rgba(var(--prgb),.45);background:linear-gradient(160deg,rgba(var(--prgb),.16),#0b0712 60%);display:flex;flex-direction:column}
 .twin h2{font-size:52px}
@@ -392,7 +393,7 @@ footer{padding:40px max(5vw,18px) 60px;color:var(--mute);font-size:14px;border-t
  <p style="color:var(--mute);max-width:60ch;margin-top:12px">A gente faz para a gente o que faz para os clientes. Cada herói cuidou da parte dele.</p>
  <div class="credits"><div class="cr" style="--prgb:154,224,76"><img src="/img/ighor-ret.webp" alt="" loading="lazy"><div><b>Ighor Miranda</b><span>A ideia e o mapa do time como navegação</span></div></div><div class="cr" style="--prgb:18,198,176"><img src="/img/supercopy-ret.webp" alt="" loading="lazy"><div><b>Supercopy</b><span>Todos os textos, com o filtro de palavra simples</span></div></div><div class="cr" style="--prgb:154,163,174"><img src="/img/grafite-ret.webp" alt="" loading="lazy"><div><b>Grafite</b><span>Design, efeitos de luz e o acabamento final</span></div></div><div class="cr" style="--prgb:255,123,123"><img src="/img/olho-vivo-ret.webp" alt="" loading="lazy"><div><b>Olho Vivo</b><span>Revisão de cada página antes de subir</span></div></div><div class="cr" style="--prgb:63,99,255"><img src="/img/doutor-registro-ret.webp" alt="" loading="lazy"><div><b>Doutor Registro</b><span>Anotou cada decisão do Ighor sobre o time</span></div></div><div class="cr" style="--prgb:16,178,108"><img src="/img/capita-marina-ret.webp" alt="" loading="lazy"><div><b>Capitã Marina</b><span>Cuida do endereço e da hospedagem</span></div></div><div class="cr" style="--prgb:255,255,255"><span class="sq"></span><div><b>Shine e Shadow</b><span>Cuidam para este site ser achado no Google e nas IAs</span></div></div></div></div></section></main>
 <footer>
- <div class="wrap">Liga do Marketing · um herói para cada desafio do empresário. Sede em Niterói, RJ. WhatsApp <a href="https://wa.me/5521998867022">(21) 99886-7022</a> · <a href="mailto:adm@ligadomarketing.com">adm@ligadomarketing.com</a> · <a href="https://instagram.com/o.ighormiranda">@o.ighormiranda</a> · © 2026 Liga do Marketing</div>
+ <div class="wrap">Liga do Marketing · um herói para cada desafio do empresário. Sede em Niterói, RJ. WhatsApp <a href="https://wa.me/5521998867022">(21) 99886-7022</a> · <a href="mailto:adm@ligadomarketing.com">adm@ligadomarketing.com</a> · <a href="https://instagram.com/o.ighormiranda">@o.ighormiranda</a> · <a href="https://superagentes.ligadomarketing.com/">Superagentes</a> · © 2026 Liga do Marketing</div>
 </footer>
 
 <script>
@@ -715,6 +716,14 @@ function provas(){
   <span class="kicker">Perguntas frequentes</span>
   <h2>O que todo empresário pergunta</h2>
   <div class="faq">${FAQ.map(([q,a],i)=>`<details${i===0?' open':''}><summary>${q}</summary><p>${faqA(a)}</p></details>`).join('')}</div>
+ </div></section>
+ <section class="band" id="caminhos"><div class="wrap">
+  <span class="kicker">Dois caminhos</span>
+  <h2>Quer aprender? O Ighor te ensina. Quer que a gente faça? A Liga faz.</h2>
+  <div class="paths">
+   <a class="path tilt" href="https://superagentes.ligadomarketing.com/" target="_blank" rel="noopener"><small>Para quem quer fazer o próprio marketing</small><b>Aprender com os superagentes</b><p>Os mesmos superagentes que trabalham na Liga, prontos para instalar no seu Claude, com manual passo a passo e a comunidade do Ighor.</p><span>Conhecer os superagentes →</span></a>
+   <a class="path tilt" href="${CONTATO}" target="_blank" rel="noopener"><small>Para quem quer o marketing feito</small><b>Contratar a Liga</b><p>O time inteiro cuida do seu marketing: Instagram todo dia, anúncios, SEO e GEO. Serviço completo, feito por quem faz isso todo dia.</p><span>Quero um diagnóstico grátis →</span></a>
+  </div>
  </div></section>
  <section class="band" id="contato"><div class="wrap contato">
   <span class="kicker">Diagnóstico grátis</span>
