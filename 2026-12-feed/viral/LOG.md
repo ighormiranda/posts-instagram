@@ -42,3 +42,12 @@ Conferir antes de escolher: assunto e molde dos últimos 14 dias não se repetem
 2026-12-09 · rotina não rodou (erro da plataforma), sem carrossel
 2026-12-10 · rotina não rodou (erro da plataforma), sem carrossel
 2026-12-11 · rotina não rodou (erro da plataforma), sem carrossel. Em 12/12 00h UTC a HighLevel estava ligada a outra subconta (wf2BN9jigbPjhoZ8kb82)
+
+## 2026-12-14 · Luiza Trajano: do balcão ao rosto do Magalu (não agendado)
+- Assunto: aos 12 anos trabalhou no balcão da loja da tia pra comprar presentes de Natal; nome da loja por concurso de rádio; assumiu em 1991 (bilhete da tia); 46 lojas num dia em 2008; a Lu do Magalu (2003) como o rosto que a loja online não tinha.
+- Tipo: história de pessoa famosa + lição de negócio (0 histórias nos 7 dias anteriores). Sem CTA de venda; legenda fecha com "Hoje o seu perfil é vendedor ou prateleira?".
+- Molde: Silvio Santos (começo pequeno / virou o rosto). Porta: a origem. Ponte: perfil sem rosto vira prateleira (público dono de empresa, 14/12).
+- Foto: retrato oficial Magazine Luiza (Commons, CC BY 2.0, 2015), convertido de CMYK; recortes luiza-rosto/busto. Evitadas fotos de eventos políticos da categoria.
+- Fontes: InfoMoney (perfil Luiza Helena Trajano); Forbes Brasil 09/10/2026 (mais de 1.200 lojas, Fred CEO 2016, "mais psicóloga do que vendedora"); Axios 15/06/2026 (Lu desde 2003, 9,1 mi no Instagram, ~US$ 2,5 mi/ano).
+- NÃO agendado: HighLevel ligada à subconta wf2BN9jigbPjhoZ8kb82. Imagens e legenda mandadas ao Ighor pra postar pelo celular.
+- Ajuste no workflow baixar-foto: limite de 60 s por download e segue se um falhar.

@@ -1,0 +1,63 @@
+{
+ "id": "luiza",
+ "telas": [
+  {
+   "cima": "Aos 12 anos, *trabalhou no balcão* pra comprar presente de Natal.",
+   "baixo": "Virou *o rosto do Magazine Luiza.*",
+   "foto_cima": "terceiros/luiza-rosto.jpg",
+   "cy_cima": 0.12,
+   "credito": "Foto: Magazine Luiza (CC BY 2.0)"
+  },
+  {
+   "cima": "A loja era da tia, *também chamada Luiza.*",
+   "baixo": "O nome saiu de um concurso na rádio, *em troca de um colchão.*",
+   "credito": "Foto: Magazine Luiza (CC BY 2.0)",
+   "foto_baixo": "terceiros/luiza-busto.jpg",
+   "cy_baixo": 0.15
+  },
+  {
+   "cima": "Em 1991, a tia mandou *um bilhete:* era hora de ela comandar.",
+   "baixo": "Em 2008, abriu *46 lojas num dia só.*"
+  },
+  {
+   "cima": "Quando a loja foi pra internet, *faltava quem atendesse.*",
+   "baixo": "Criaram a Lu. Hoje, *9,1 milhões de seguidores* no Instagram.",
+   "foto_cima": "terceiros/luiza-rosto.jpg",
+   "cy_cima": 0.2,
+   "credito": "Foto: Magazine Luiza (CC BY 2.0)"
+  }
+ ],
+ "quebra": {
+  "blocos": [
+   "A Luiza sempre disse que era *mais psicóloga do que vendedora.*",
+   "Ela aprendeu no balcão de Franca que cliente compra de gente. Quando o Magalu começou a vender pela internet, em 2003, a empresa criou uma vendedora virtual pra fazer o papel de quem atendia na loja. *A Lu nasceu pra ser o rosto que a tela não tinha.*"
+  ],
+  "foto": "terceiros/luiza-rosto.jpg",
+  "cy": 0.35
+ },
+ "dev": [
+  {
+   "chapeu": "O que ela entendeu",
+   "blocos": [
+    "Loja sem vendedor *vira prateleira.*",
+    "Na internet, o mesmo produto aparece em várias lojas. O que faz a diferença é alguém pra explicar, mostrar e responder. Segundo a Axios, a Lu virou a influenciadora não humana mais seguida do mundo e rende *cerca de 2,5 milhões de dólares por ano* em publicidade."
+   ]
+  },
+  {
+   "chapeu": "O que veio depois",
+   "blocos": [
+    "A menina do balcão *passou o bastão.*",
+    "Em 2016, o filho dela, Frederico Trajano, virou o presidente da empresa, e ela foi pro conselho. Segundo a Forbes Brasil, hoje são *mais de 1.200 lojas.* E a Lu continua no Instagram, no TikTok e no YouTube, atendendo no lugar do vendedor."
+   ]
+  }
+ ],
+ "cta": null,
+ "leitura": {
+  "texto": "A Luiza entendeu cedo uma coisa que muito dono de empresa ainda não entendeu: no digital, o cliente também precisa de alguém pra conversar. Ela tinha dinheiro pra criar uma personagem. Você tem uma coisa melhor. *Você tem a sua cara.*",
+  "frase": "Loja sem vendedor vira prateleira. *Perfil sem rosto também.*"
+ },
+ "opiniao": "Perfil que só posta produto e promoção é vitrine sem ninguém dentro. O cliente passa, olha e vai embora. Quem aparece, explica e conversa *vira o vendedor da própria marca,* mesmo sem tempo sobrando.",
+ "convite": {
+  "texto": "Se o seu perfil hoje é uma prateleira, me segue. Aqui eu mostro como *virar o rosto do seu negócio* com a ajuda dos nossos superagentes, mesmo com a agenda cheia."
+ }
+}
