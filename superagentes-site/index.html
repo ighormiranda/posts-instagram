@@ -95,7 +95,8 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
 .fx .tl div.on b{text-shadow:0 0 24px #E3E62A88}
 .fx .quote{transform:scale(calc(.8 + var(--q,0)*.2));opacity:calc(.2 + var(--q,0)*.8)}
 @media(prefers-reduced-motion:reduce){#bar{display:none}}
-@media(max-width:820px){.fx .gym{height:auto;padding:56px 0}.fx .gym>.w{position:static;min-height:0;padding-top:0;padding-bottom:0}}
+.pth{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:32px}.pth>div{background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:28px}.pth span{color:var(--y);font-weight:600;font-size:15px}.pth h3{margin:6px 0 10px}.pth .btn{margin-top:8px}
+@media(max-width:820px){.pth{grid-template-columns:minmax(0,1fr)}.fx .gym{height:auto;padding:56px 0}.fx .gym>.w{position:static;min-height:0;padding-top:0;padding-bottom:0}}
 @media(max-width:820px){.hero .w,.big .w,.com .w,.gym .w{grid-template-columns:minmax(0,1fr)}.hero img{max-width:380px;order:-1}.steps{grid-template-columns:minmax(0,1fr)}section{padding:56px 0}.packs{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style>
@@ -107,7 +108,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
   <div>
     <span class="lm">Liga do Marketing</span>
     <h1>Coloque um time de superagentes para trabalhar na sua empresa</h1>
-    <p class="s">Você não precisa contratar mais gente para tirar do papel o marketing, o atendimento e a organização da empresa. Superagentes são agentes de IA prontos para instalar no seu Claude, o assistente de IA da Anthropic. Cada um faz uma função da sua empresa, sempre do mesmo jeito. São os mesmos que trabalham na Liga todo dia, liderados pelo Ighor Miranda. Junto vem um manual passo a passo. Em uma tarde, ele já escreve, cria e organiza do jeito da sua empresa.</p>
+    <p class="s">Agência boa não é barata, e nem toda empresa precisa de uma. Com os superagentes, você aprende a cuidar do marketing, do atendimento e da organização da sua empresa por conta própria. Superagentes são agentes de IA prontos para instalar no seu Claude, o assistente de IA da Anthropic. Cada um faz uma função da sua empresa, sempre do mesmo jeito. São os mesmos que trabalham na Liga todo dia, liderados pelo Ighor Miranda. Junto vem um manual passo a passo. Em uma tarde, ele já escreve, cria e organiza do jeito da sua empresa.</p>
     <div class="row"><a class="btn" href="#pacotes">Ver os pacotes</a><a class="btn o" href="#comunidade">Conhecer a comunidade</a></div>
   </div>
   <img src="img/ighor-fx.webp" alt="Tablet projetando o mapa do time de heróis da Liga, cada cor é um herói">
@@ -179,12 +180,20 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
   </div>
 </div></section>
 
+<section class="paths"><div class="w">
+  <h2>Dois caminhos. Você escolhe.</h2>
+  <div class="pth">
+    <div><span>Quer aprender?</span><h3>A gente te ensina</h3><p class="mute">Os superagentes e os manuais para você fazer na sua empresa. Se quiser alguém do lado, a comunidade.</p><a class="btn" href="#pacotes">Ver os pacotes</a></div>
+    <div><span>Quer que a gente faça?</span><h3>A Liga faz por você</h3><p class="mute">O time completo da Liga do Marketing cuidando do seu marketing. Não é barato, porque é bem feito.</p><a class="btn o" href="https://ligadomarketing.com" target="_blank" rel="noopener">Conhecer a agência</a></div>
+  </div>
+</div></section>
+
 <section><div class="w faq">
   <h2>Perguntas</h2>
   <div style="margin-top:20px" id="faq"></div>
 </div></section>
 
-<footer><div class="w">Prefere que a Liga faça por você? A agência continua atendendo: <a href="https://ligadomarketing.com">ligadomarketing.com</a><br>Liga do Marketing · Niterói e EUA · Os heróis são personagens criados pela Liga para representar as funções do time.</div></footer>
+<footer><div class="w">Liga do Marketing · Niterói e EUA · Os heróis são personagens criados pela Liga para representar as funções do time.</div></footer>
 
 <script>
 {
@@ -232,7 +241,7 @@ const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(!RM){
  document.documentElement.classList.add('fx');
  const mark=(sel,step)=>document.querySelectorAll(sel).forEach((e,i)=>{e.classList.add('rv');e.style.setProperty('--i',step?i%step:0)});
- mark('section h2');mark('.steps div',3);mark('.pk',2);mark('.big ul li',4);mark('.box');mark('details',6);mark('.com .lm');mark('.gym-c div');
+ mark('section h2');mark('.steps div',3);mark('.pk',2);mark('.big ul li',4);mark('.box');mark('details',6);mark('.pth>div',2);mark('.com .lm');mark('.gym-c div');
  document.querySelectorAll('.gym-c div').forEach(e=>e.classList.remove('rv'));
  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);if(e.target.classList.contains('box'))count()}}),{threshold:.15,rootMargin:'0px 0px -8% 0px'});
  document.querySelectorAll('.rv').forEach(e=>io.observe(e));
