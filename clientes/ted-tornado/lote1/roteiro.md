@@ -260,3 +260,23 @@ Escala Tornado: de F0 a F5, qual a força do marketing da sua empresa hoje? Come
 
 Quem aparece todo dia vira tornado. Quem some vira brisa. 🌪
 ```
+
+## 16. Uma página, 220 clientes, zero anúncio (Rastro do Tornado · substituto do 14, 15/12)
+1. Uma página no Google trouxe cerca de 220 clientes em um ano. Sem pagar anúncio.
+2. Era a página de um serviço, no site de um cliente da Tornado.
+3. Em um ano, mais de 30 mil pessoas chegaram nela pesquisando no Google.
+4. Cerca de 220 dessas pessoas viraram clientes pagantes.
+5. Anúncio para de trazer cliente quando você para de pagar.
+6. Página bem feita no Google continua trazendo cliente, mês depois de mês.
+7. Por isso eu defendo: aparecer no Google, bem feito, ganha de qualquer anúncio no longo prazo.
+8. Quer saber se a sua empresa aparece no Google? Me chama no WhatsApp do link da bio.
+
+**Legenda:**
+```
+Mais de 30 mil pessoas por ano chegando numa única página, sem um real de anúncio. Cerca de 220 viraram clientes.
+
+Anúncio é ótimo pra começar. Mas quem aparece no Google quando o cliente pesquisa não depende de pagar todo mês.
+
+Meu negócio é botar dinheiro no seu bolso. 🌪
+```
+*(Fonte dos números: o próprio TED, resultado de cliente da Tornado, sem nome. Mensagem de 08/12.)*

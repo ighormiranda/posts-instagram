@@ -20,7 +20,7 @@ MONO = lambda s: F('mono500.ttf', s)
 
 SERIES = {1: 'OLHO DO FURACÃO', 9: 'OLHO DO FURACÃO', 3: 'ALERTA DE TORNADO', 4: 'ALERTA DE TORNADO',
           8: 'ALERTA DE TORNADO', 13: 'ALERTA DE TORNADO', 2: 'KIT DE SOBREVIVÊNCIA',
-          6: 'KIT DE SOBREVIVÊNCIA', 7: 'KIT DE SOBREVIVÊNCIA', 15: 'ESCALA TORNADO'}
+          6: 'KIT DE SOBREVIVÊNCIA', 7: 'KIT DE SOBREVIVÊNCIA', 15: 'ESCALA TORNADO', 16: 'RASTRO DO TORNADO'}
 BORDAO = 'Quem aparece todo dia vira tornado. Quem some vira brisa.'
 
 LOGO = Image.open(os.path.join(BASE, 'logo-fundo-preto.png')).convert('RGB')
