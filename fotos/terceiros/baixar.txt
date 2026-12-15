@@ -1,25 +1,10 @@
-muse-social.jpg https://about.fb.com/wp-content/uploads/2026/09/Introducing-Muse_-Personal-AI-Agent_SocialShare.jpg
-muse-sizzle.mp4 https://about.fb.com/wp-content/uploads/2026/09/Introducing-Muse_Sizzle-Video.mp4
-muse-shopping.mp4 https://about.fb.com/wp-content/uploads/2026/09/Muse_Shopping.mp4
-muse-fieldtrip.mp4 https://about.fb.com/wp-content/uploads/2026/09/Muse_FieldTrip.mp4
-jobs-2010.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Steve_Jobs_Headshot_2010-CROP_(cropped_2).jpg?width=1600
-zuckerberg-f8-2019.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Mark_Zuckerberg_F8_2019_Keynote_(32830578717)_(cropped).jpg?width=1600
-lagerfeld-cannes.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Karl_Lagerfeld_Cannes.jpg?width=1600
-walt-1946.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Walt_Disney_1946.JPG?width=1600
-walt-desenho-mickey.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Walt_Disney_with_Mickey_Mouse_drawing.jpg?width=1600
-walt-nbr-mickey.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Walt_Disney_and_his_cartoon_creation_%22Mickey_Mouse%22_-_National_Board_of_Review_Magazine.jpg?width=1600
-mickey-steamboat-1928.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Mickey_Mouse_-_Steamboat_Willie_(1928).jpg?width=1600
-oswald-filmdaily-1928.jpg https://commons.wikimedia.org/wiki/Special:FilePath/The_Film_Daily_(1928)_featuring_Oswald_the_Lucky_Rabbit_(cropped).jpg?width=1600
-oswald-uw-jun1927.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Oswald_the_Lucky_Rabbit_-_Jun_1927_UW.jpg?width=1600
-walt-oscar-1953.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Disney_Oscar_1953_(cropped).jpg?width=1600
-al-michaels.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Al_Michaels_(37443740985)_(cropped).jpg?width=1600
-coca-2026-mesa.png https://www.coca-colacompany.com/content/dam/corporate/us/en/Tamales-6-Still.png
-coca-2026-filme-a.jpg https://i.ytimg.com/vi/DqV0bcaIzNc/maxresdefault.jpg
-coca-2026-filme-b.jpg https://i.ytimg.com/vi/AeMsuO793Q0/maxresdefault.jpg
-coca-2025-ia-caminhao.jpg https://i.ytimg.com/vi/Yy6fByUmPuE/maxresdefault.jpg
-coca-2025-ia-panda.jpg https://i.ytimg.com/vi/JK4wmovXiUQ/maxresdefault.jpg
-coca-2024-2025-ia.jpg https://i.ytimg.com/vi/URT_pX74_qA/maxresdefault.jpg
-# rodada 14/12
-# rodada 14/12 b
-ford-1919.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Henry_ford_1919.jpg?width=1600
-ford-linha-1913.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Ford_assembly_line_-_1913.jpg?width=1600
+# musicas Pixabay (licenca Pixabay, sem Content ID) 15/12
+cine-cinematic-piano-atlasaudio.mp3 https://cdn.pixabay.com/download/audio/2026/10/23/audio_4a5dbf55da.mp3
+cine-inspiring-piano-trailer-kulakovka.mp3 https://cdn.pixabay.com/download/audio/2026/10/04/audio_7a2fb1cbc8.mp3
+cine-emotional-cinematic-atlasaudio.mp3 https://cdn.pixabay.com/download/audio/2026/11/20/audio_838d992faf.mp3
+violao-acoustic-guitar-tape-echo.mp3 https://cdn.pixabay.com/download/audio/2026/11/13/audio_bdb28bf336.mp3
+violao-instrumental-acoustic-miromax.mp3 https://cdn.pixabay.com/download/audio/2026/12/03/audio_5347c5e0e6.mp3
+violao-warm-acoustic-universfield.mp3 https://cdn.pixabay.com/download/audio/2024/08/16/audio_236221fccf.mp3
+violao-acoustic-indie-folk-jonasblakewood.mp3 https://cdn.pixabay.com/download/audio/2026/10/19/audio_94cc3254c1.mp3
+violao-indie-folk-acoustic-jonasblakewood.mp3 https://cdn.pixabay.com/download/audio/2026/10/12/audio_dade326087.mp3
+violao-indie-folk-jonasblakewood.mp3 https://cdn.pixabay.com/download/audio/2026/10/19/audio_01cd203c4c.mp3
