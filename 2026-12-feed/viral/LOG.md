@@ -51,3 +51,12 @@ Conferir antes de escolher: assunto e molde dos últimos 14 dias não se repetem
 - Fontes: InfoMoney (perfil Luiza Helena Trajano); Forbes Brasil 09/10/2026 (mais de 1.200 lojas, Fred CEO 2016, "mais psicóloga do que vendedora"); Axios 15/06/2026 (Lu desde 2003, 9,1 mi no Instagram, ~US$ 2,5 mi/ano).
 - NÃO agendado: HighLevel ligada à subconta wf2BN9jigbPjhoZ8kb82. Imagens e legenda mandadas ao Ighor pra postar pelo celular.
 - Ajuste no workflow baixar-foto: limite de 60 s por download e segue se um falhar.
+
+## 2026-12-15 · Henry Ford: de 12 horas e meia pra 93 minutos (16h07)
+- Assunto: a linha de montagem móvel da Ford (1913): chassi de 12h30 pra 93 min, Ford T de 850 pra menos de 300 dólares, mais de 15 milhões, um carro a cada 24 s.
+- Tipo: história de famoso + lição de negócio (terça). Sem CTA de venda; legenda fecha com "Manda pro sócio que ainda faz cada post do zero."
+- Molde: número antes/depois (12h30 / 93 min). Porta: o processo. Ponte: postar todo dia pede linha de montagem (superagentes), público dono de empresa.
+- Steve Jobs descartado: carrossel "uniforme" dele saiu em 11/12.
+- Fotos: Henry Ford 1919 e linha do magneto 1913 (Commons, domínio público).
+- Fontes: The Henry Ford, "Ford Methods and the Ford Shops" (12½ h, 93 min, magneto 20→13→5 min, 1,8 mi em 1923); Ford Motor Company (2020: 90 min, US$ 825→260); History (07/10/1913, US$ 850 em 1908, 360 em 1916, abaixo de 300, mais de 15 mi até 1927); Cars.com 2013 (um a cada 24 s, quase metade dos carros do mundo).
+- Post 6b213f302dd1ba179ff94eb6, 10 imagens, 19:07 UTC. cav3.py: crédito com contorno pra ler em foto clara.
