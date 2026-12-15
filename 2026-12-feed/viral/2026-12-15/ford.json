@@ -1,0 +1,63 @@
+{
+ "id": "ford",
+ "telas": [
+  {
+   "cima": "Montar um carro levava *12 horas e meia.*",
+   "baixo": "Henry Ford baixou pra *93 minutos.*",
+   "foto_cima": "terceiros/ford-1919.jpg",
+   "cy_cima": 0.2,
+   "credito": "Foto: Wikimedia Commons (domínio público)"
+  },
+  {
+   "cima": "O segredo foi *pôr o carro pra andar.*",
+   "baixo": "Cada operário fazia *uma parte só.*",
+   "foto_cima": "terceiros/ford-linha-1913.jpg",
+   "cy_cima": 0.5,
+   "credito": "Foto: Wikimedia Commons (domínio público)"
+  },
+  {
+   "cima": "O preço caiu de 850 *pra menos de 300 dólares.*",
+   "baixo": "Saíram *mais de 15 milhões* de Ford T."
+  },
+  {
+   "cima": "No auge, saía um carro *a cada 24 segundos.*",
+   "baixo": "Era quase *metade dos carros do mundo.*",
+   "foto_cima": "terceiros/ford-linha-1913.jpg",
+   "cy_cima": 0.85,
+   "credito": "Foto: Wikimedia Commons (domínio público)"
+  }
+ ],
+ "quebra": {
+  "blocos": [
+   "Antes de 1913, *o carro ficava parado.*",
+   "Quem montava andava em volta dele, buscava peça, voltava e montava de novo. Segundo o museu The Henry Ford, a fábrica de Highland Park inverteu a lógica em 1913: o trabalho passou a ir até o trabalhador. *Cada um repetia uma etapa, e o carro vinha até ele.*"
+  ],
+  "foto": "terceiros/ford-1919.jpg",
+  "cy": 0.25
+ },
+ "dev": [
+  {
+   "chapeu": "Como ele testou",
+   "blocos": [
+    "Começou por *uma peça pequena.*",
+    "O primeiro teste foi no magneto, uma peça do motor. Cada operário montava um pedaço e passava pro próximo. O tempo por peça caiu de cerca de 20 minutos pra 13, e depois pra 5. *Só quando deu certo no pequeno ele levou pro carro inteiro.*"
+   ]
+  },
+  {
+   "chapeu": "O que veio depois",
+   "blocos": [
+    "O carro *coube no bolso de mais gente.*",
+    "Com menos tempo por carro, o preço desceu: 850 dólares no lançamento, em 1908, e 360 em 1916, segundo o History. Em 1923, a Ford fez 1,8 milhão de Ford T num ano só. *Quem antes via o carro passar começou a dirigir um.*"
+   ]
+  }
+ ],
+ "cta": null,
+ "leitura": {
+  "texto": "Muito dono de empresa ainda faz marketing como a Ford antes de 1913. Cada post começa do zero: busca a ideia, escreve, arruma a arte, publica e volta pro começo. Cansa, atrasa e um dia para. *O que trava é o processo.*",
+  "frase": "Quem cria cada post do zero *monta carro parado.*"
+ },
+ "opiniao": "Postar todo dia pede linha de montagem: pauta, texto, arte e agendamento em etapas que se repetem, *cada uma com um responsável.* Hoje esse responsável pode ser um agente de IA, e você fica só com a parte que precisa da sua cara.",
+ "convite": {
+  "texto": "Se você quer montar a linha de montagem do marketing da sua empresa, me segue. Aqui eu mostro como fazer isso *com a ajuda dos nossos superagentes,* mesmo com a agenda cheia."
+ }
+}

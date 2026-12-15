@@ -116,7 +116,7 @@ def tela(t, n, out):
         escreve(d, t[k], M, topo, SER(tam), SERI(tam), cor, cord, W - 2 * M, lh, centro=True, stroke=2 if tem_foto else 0)
     d.rectangle((0, h, W, h + 6), fill=LIMA)
     if t.get('credito'):
-        fc = MONO(18); d.text((W - M - d.textlength(t['credito'], font=fc), 24), t['credito'], font=fc, fill=CINZA)
+        fc = MONO(18); d.text((W - M - d.textlength(t['credito'], font=fc), 24), t['credito'], font=fc, fill=(235, 235, 235), stroke_width=2, stroke_fill=PRETO)
     rodape(d, n, CINZA)
     im.save(out, quality=92)
 
