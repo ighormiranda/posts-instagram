@@ -162,6 +162,7 @@ main{position:relative;z-index:2}
 .cmp{display:flex;justify-content:center;align-items:baseline;gap:18px;margin:6px 0 18px}
 .cmp s{color:var(--mute);font-size:24px}
 .cmp b{font:800 clamp(56px,9vw,96px) "Barlow Condensed";background:linear-gradient(90deg,#fff,#E3E62A 50%,#fff);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
+.tmotto{font:italic 800 clamp(20px,2.2vw,26px)/1.15 "Barlow Condensed",sans-serif;color:#fff;text-shadow:0 0 18px rgba(var(--prgb),.6);margin:6px 0 10px}
 .duomotto{display:block;font:italic 800 clamp(24px,3vw,34px)/1.15 "Barlow Condensed";quotes:"“" "”";margin:8px 0 18px}
 .note{font-size:14px;color:var(--mute);margin:0}
 .hprice{margin:16px 0 0;padding:12px 16px;border-radius:12px;background:rgba(var(--rgb),.14);border:1px solid rgba(var(--rgb),.5);font:800 22px "Barlow Condensed";color:#fff}
@@ -362,7 +363,7 @@ footer{padding:40px max(5vw,18px) 60px;color:var(--mute);font-size:14px;border-t
   <article class="twin shine" style="--prgb:255,255,255;--tc:#FFFFFF">
    <img class="tf" src="/img/shine-ficha.webp" alt="Ficha oficial de Shine" loading="lazy">
    <span class="kicker" style="color:#fff;border-color:#ffffff55;background:#ffffff14">O Cavaleiro da Luz</span>
-   <h2>Shine</h2><p class="tsvc">SEO: ser achado no Google</p>
+   <h2>Shine</h2><p class="tsvc">SEO: ser achado no Google</p><p class="tmotto">“Quem não é achado, não é escolhido.”</p>
    <q>Ninguém me acha no Google.</q>
    <p>Um feixe de luz ilumina a lista do Google e ajuda a sua empresa a subir.</p>
    <ul><li>Seu site arrumado para o Google entender o que você faz</li><li>Páginas e artigos sobre o que o seu cliente procura</li><li>Perfil da empresa no Google Maps completo e ativo</li></ul>
@@ -371,7 +372,7 @@ footer{padding:40px max(5vw,18px) 60px;color:var(--mute);font-size:14px;border-t
   <article class="twin shadow" style="--prgb:189,189,189;--tc:#BDBDBD">
    <img class="tf" src="/img/shadow-ficha.webp" alt="Ficha oficial de Shadow" loading="lazy">
    <span class="kicker" style="color:#fff;border-color:#ffffff55;background:#ffffff14">O Cavaleiro das Sombras</span>
-   <h2>Shadow</h2><p class="tsvc">GEO: ser citado pelas IAs</p>
+   <h2>Shadow</h2><p class="tsvc">GEO: ser citado pelas IAs</p><p class="tmotto">“Se a IA não cita você, cita o concorrente.”</p>
    <q>Perguntaram pro ChatGPT e ele indicou outro.</q>
    <p>Trabalha nos bastidores das respostas das IAs. Quando alguém pergunta, o seu nome aparece.</p>
    <ul><li>Raio-x do que as IAs respondem hoje sobre o seu assunto</li><li>Conteúdo feito para ser citado pelo ChatGPT e outras IAs</li><li>Acompanhamento de quando a IA começa a falar o seu nome</li></ul>
@@ -404,7 +405,7 @@ const H=[
  dor:'Contratei cinco fornecedores e nenhum conversa com o outro.',
  poder:'Do tablet de luz sai o mapa do time: um ponto para cada herói, todos ligados ao centro. No centro está você, o cliente.',
  entrega:['Uma reunião para entender onde o seu negócio trava','Um plano simples: quem faz o quê, e quando','Um time inteiro trabalhando junto, com um líder só para cobrar'],
- motto:'Cada um no seu posto. O cliente no centro.',fx:1,poses:1,expr:1},
+ motto:'Cada superagente no seu posto. Você no centro.',fx:1,poses:1,expr:1},
 {id:'capita-marina',grp:'suporte',role:'Cuida do contrato, da nota e dos acessos de todo cliente da Liga.',dif:["Tudo fica no nome da sua empresa, nunca no nosso", "Nota e cobrança certinhas, sem você correr atrás", "Se um dia sair, sai com tudo organizado"],name:'Capitã Marina',tag:'A co-líder',color:'#10B26C',svc:'Contrato, nota fiscal e estrutura por trás de tudo',
  lead:'Ela é a base que você não vê. Por isso nada desaba.',
  dor:'A última agência sumiu e levou meus acessos junto.',
@@ -792,8 +793,8 @@ function hero(h){
 function duo(){
  setColor('#FFFFFF');pal=['#ffffff','#bdbdbd','#ffffff','#E3E62A'];document.body.className='';
  const T=[
-  {id:'shine',n:'Shine',c:'#FFFFFF',k:'O Cavaleiro da Luz',s:'SEO: ser achado no Google',dor:'Ninguém me acha no Google.',p:'Um feixe de luz ilumina a lista do Google e ajuda a sua empresa a subir.',e:['Seu site arrumado para o Google entender o que você faz','Páginas e artigos sobre o que o seu cliente procura','Perfil da empresa no Google Maps completo e ativo']},
-  {id:'shadow',n:'Shadow',c:'#BDBDBD',k:'O Cavaleiro das Sombras',s:'GEO: ser citado pelas IAs',dor:'Perguntaram pro ChatGPT e ele indicou outro.',p:'Trabalha nos bastidores das respostas das IAs. Quando alguém pergunta, o seu nome aparece.',e:['Raio-x do que as IAs respondem hoje sobre o seu assunto','Conteúdo feito para ser citado pelo ChatGPT e outras IAs','Acompanhamento de quando a IA começa a falar o seu nome']}];
+  {id:'shine',m:'Quem não é achado, não é escolhido.',n:'Shine',c:'#FFFFFF',k:'O Cavaleiro da Luz',s:'SEO: ser achado no Google',dor:'Ninguém me acha no Google.',p:'Um feixe de luz ilumina a lista do Google e ajuda a sua empresa a subir.',e:['Seu site arrumado para o Google entender o que você faz','Páginas e artigos sobre o que o seu cliente procura','Perfil da empresa no Google Maps completo e ativo']},
+  {id:'shadow',m:'Se a IA não cita você, cita o concorrente.',n:'Shadow',c:'#BDBDBD',k:'O Cavaleiro das Sombras',s:'GEO: ser citado pelas IAs',dor:'Perguntaram pro ChatGPT e ele indicou outro.',p:'Trabalha nos bastidores das respostas das IAs. Quando alguém pergunta, o seu nome aparece.',e:['Raio-x do que as IAs respondem hoje sobre o seu assunto','Conteúdo feito para ser citado pelo ChatGPT e outras IAs','Acompanhamento de quando a IA começa a falar o seu nome']}];
  app.innerHTML=`
  <section class="open duoopen" style="--lp:url(${img('shine-e-shadow','lp')});--lpm:url(${img('shine-e-shadow','lpm')});--rx:50%;--ry:30%">
   <div class="bg"></div><div class="rays"></div>
@@ -810,7 +811,7 @@ function duo(){
   <article class="twin ${t.id}" style="--prgb:${rgb(t.c)};--tc:${t.c}">
    <img class="tf" src="${img(t.id,'ficha')}" alt="Ficha oficial de ${t.n}" loading="lazy">
    <span class="kicker" style="color:#fff;border-color:#ffffff55;background:#ffffff14">${t.k}</span>
-   <h2>${t.n}</h2><p class="tsvc">${t.s}</p>
+   <h2>${t.n}</h2><p class="tsvc">${t.s}</p><p class="tmotto">“${t.m}”</p>
    <q>${t.dor}</q>
    <p>${t.p}</p>
    <ul>${t.e.map(x=>`<li>${x}</li>`).join('')}</ul>
