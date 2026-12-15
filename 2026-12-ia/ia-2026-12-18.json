@@ -1,0 +1,43 @@
+{
+ "id": "ia-2026-12-18",
+ "semana": "SEMANA DE 14 A 18/12",
+ "titulo": "O que saiu de IA essa semana\n*e o que muda pro seu negócio.*",
+ "foto": "escritorio/em-pe-escritorio-janela.jpg",
+ "itens": [
+  {
+   "empresa": "OpenAI",
+   "titulo": "ChatGPT agora mexe no seu computador por voz",
+   "texto": "Saiu na segunda (14/12): o Skydive. Você fala e o ChatGPT clica, digita e abre programas no Mac na sua frente. Só nos planos Pro e Business; Windows vem depois.",
+   "pratica": "Delegue tarefa chata de planilha e sistema falando.",
+   "fonte": "OpenAI (comunidade oficial, 14/12) e TechCrunch"
+  },
+  {
+   "empresa": "OpenAI",
+   "titulo": "ChatGPT juntou o modo Work com a conversa normal",
+   "texto": "Desde segunda (14/12), criar slide, montar site ou agir na internet sai direto na conversa, sem trocar de aba. Chegando aos poucos no Plus, Pro e Business.",
+   "pratica": "Peça a apresentação da reunião ali mesmo, na conversa.",
+   "fonte": "OpenAI (learn.chatgpt.com, 14/12) e The Decoder"
+  },
+  {
+   "empresa": "Google",
+   "titulo": "Gemini ganhou um agente que liga e compra por você",
+   "texto": "Lançado na segunda (14/12), grátis: resumo da manhã, alerta de agenda e até ligação pra empresas pedindo orçamento. Por enquanto só em EUA, Canadá, Austrália e Coreia.",
+   "pratica": "Ainda não chegou ao Brasil. Fique de olho em 2027.",
+   "fonte": "SiliconANGLE e Dataconomy (14 e 15/12)"
+  },
+  {
+   "empresa": "Anthropic",
+   "titulo": "Claude cria widget pra tela do seu celular",
+   "texto": "Desde terça (15/12), em beta: você descreve e o Claude monta um widget pro iPhone ou Android, puxando dados dos apps conectados. Nos planos Pro, Max e Ultra.",
+   "pratica": "Crie um widget com as vendas do dia na tela inicial.",
+   "fonte": "TechCrunch e The Rundown AI (15/12)"
+  },
+  {
+   "empresa": "ElevenLabs",
+   "titulo": "IA dubla seu vídeo em 90 idiomas com a sua voz",
+   "texto": "Lançado na terça (15/12): o Eleven Dubbing v2.5 traduz vídeo e até música mantendo a voz original e a trilha de fundo.",
+   "pratica": "Leve seu melhor vídeo de vendas pra outros países.",
+   "fonte": "ElevenLabs (elevenlabs.io/blog, 15/12)"
+  }
+ ]
+}
