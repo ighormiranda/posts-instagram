@@ -1,0 +1,13 @@
+{"id":"objecao","telas":[
+{"cima":"Falei isso numa reunião com cliente:","baixo":"O motivo de não comprar *é o motivo pra comprar.*"},
+{"cima":"\"Tô sem dinheiro agora.\"","baixo":"*Então é por isso que você precisa.*"},
+{"cima":"\"Não tenho tempo.\"","baixo":"*É por isso que precisa delegar.*"},
+{"cima":"\"Não sei se funciona pra mim.\"","baixo":"*É por isso que a primeira conversa existe.*"}],
+"quebra":{"blocos":["Não é truque de vendedor.","A objeção que o cliente fala costuma mostrar exatamente o problema que o seu produto resolve. *Ela não é o fim da conversa. É a pista.*"]},
+"dev":[{"chapeu":"O erro comum","blocos":["Discutir a objeção *afasta o cliente.*","Quando você rebate, ele se defende. Quando você mostra que a objeção é a prova do problema, ele mesmo chega à conclusão."]},
+{"chapeu":"O limite","blocos":["Só vale *se for verdade.*","Se o seu produto não resolve aquilo, aceita o não. Forçar venda que não ajuda queima o seu nome com quem poderia te indicar."]},
+{"chapeu":"","blocos":["",""]}],
+"cta":null,
+"leitura":{"texto":"Quem diz que não tem tempo está contando que o problema dele é tempo. Quem diz que não tem dinheiro está contando que precisa se organizar.","frase":"Objeção *não é parede.* É *mapa* do que o cliente precisa."},
+"opiniao":"Vendedor que tem medo de objeção *muda de assunto.* Vendedor bom pergunta mais. A resposta pro não quase sempre está dentro do próprio não.",
+"convite":{"texto":"Qual objeção você *mais escuta* na sua empresa? Me conta aqui nos comentários."}}

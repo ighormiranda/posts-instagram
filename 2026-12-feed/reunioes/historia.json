@@ -1,0 +1,13 @@
+{"id":"historia","telas":[
+{"cima":"Falei isso numa reunião com cliente:","baixo":"*Seu cliente não lembra do serviço. Lembra da história.*"},
+{"cima":"Pedi ao meu cliente uma coisa só:","baixo":"*Me manda histórias.*"},
+{"cima":"Não precisa de roteiro.","baixo":"São *3 perguntas.*"},
+{"cima":"O que aconteceu? Como você resolveu?","baixo":"*O que o cliente aprendeu?*"}],
+"quebra":{"blocos":["Ninguém compartilha uma lista de serviços.","Mas todo mundo conta pra alguém a história do perrengue que um profissional resolveu. *História é o que faz o seu trabalho circular sem você.*"]},
+"dev":[{"chapeu":"Cuidado","blocos":["Sem o nome *do cliente.*","Ele pode não gostar de ver a própria história no Instagram. Conta o caso e esconde quem é. Na dúvida, pede autorização antes."]},
+{"chapeu":"Como juntar","blocos":["Lembrou de uma? *Manda um áudio.*","Não precisa esperar a reunião nem sentar pra escrever. Um áudio de 1 minuto no meio da semana já vira post."]},
+{"chapeu":"","blocos":["",""]}],
+"cta":null,
+"leitura":{"texto":"Serviço parecido todo mundo tem. A história de como você resolveu um problema de verdade é só sua.","frase":"Lista de serviço *informa.* História *convence.*"},
+"opiniao":"A maioria das empresas tem dezenas de histórias boas *guardadas na cabeça do dono.* Elas valem mais do que qualquer post de promoção.",
+"convite":{"texto":"Qual foi o *maior perrengue* que você já resolveu pra um cliente? Conta aqui embaixo."}}

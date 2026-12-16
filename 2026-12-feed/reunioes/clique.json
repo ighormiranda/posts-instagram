@@ -1,0 +1,13 @@
+{"id":"clique","telas":[
+{"cima":"Falei isso numa reunião com cliente:","baixo":"*Cada clique a mais te custa um cliente.*"},
+{"cima":"Ele queria um formulário antes do WhatsApp.","baixo":"Pra filtrar quem chega. *Faz sentido no papel.*"},
+{"cima":"Na prática, a pessoa só queria mandar um oi.","baixo":"Agora ela tem que preencher *5 campos.*"},
+{"cima":"Cada troca de página é uma porta de saída.","baixo":"*E muita gente sai por ela.*"}],
+"quebra":{"blocos":["Quem chega quente quer falar com alguém, não fazer cadastro.","Cada etapa no caminho é um lugar onde a pessoa pensa melhor, se distrai ou desiste. *Caminho curto converte mais do que caminho bonito.*"]},
+"dev":[{"chapeu":"Onde filtrar","blocos":["Filtro bom vem *depois do oi.*","Na primeira resposta do WhatsApp, com 1 ou 2 perguntas. A pessoa já está na conversa e responde sem perceber que está sendo filtrada."]},
+{"chapeu":"Teste de hoje","blocos":["Conta os toques *do post até a conversa.*","Post, perfil, link, página, botão, formulário, WhatsApp. Se passou de 3, corta um. E testa de novo na semana que vem."]},
+{"chapeu":"","blocos":["",""]}],
+"cta":null,
+"leitura":{"texto":"O cliente não desiste porque não quer. Desiste porque o caminho cansou antes de ele chegar.","frase":"Quem facilita *recebe a mensagem.* Quem complica *recebe o silêncio.*"},
+"opiniao":"Muita empresa gasta dinheiro pra trazer gente e depois coloca *obstáculo na porta.* Antes de investir em mais alcance, encurta o caminho de quem já chegou.",
+"convite":{"texto":"Conta aqui: *quantos cliques* tem o seu caminho até o WhatsApp?"}}
