@@ -1,0 +1,9 @@
+Na Anthropic, a empresa que criou o Claude, os agentes de IA já trabalham 6 horas pra cada hora de funcionário. O dado é do relatório da própria empresa, de outubro, e voltou à tona esta semana.
+
+O detalhe que quase ninguém comentou: em cerca de 80% do tempo, o agente está parado, esperando uma pessoa responder. A máquina terminou a parte dela. Quem trava a fila é quem precisa decidir.
+
+Na sua empresa é igual. Antes de contratar, escreve o passo a passo da tarefa que mais te toma tempo. Se dá pra escrever, dá pra entregar pra um agente.
+
+Fonte: Anthropic, relatório sobre o trabalho dentro da empresa (out/2026).
+
+Salva a lista do slide 6 pra escolher por onde começar. Qual dessas tarefas mais te toma tempo hoje?

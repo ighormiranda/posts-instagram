@@ -1,0 +1,65 @@
+{
+ "id": "agentes",
+ "telas": [
+  {
+   "cima": "Na empresa que criou o Claude, *quem mais trabalha não é gente.*",
+   "baixo": "E o gargalo de lá *é o mesmo da sua empresa.* Arrasta →",
+   "foto_cima": "terceiros/dario-amodei.jpg",
+   "cy_cima": 0.3,
+   "credito": "Foto: TechCrunch (CC BY 2.0)"
+  },
+  {
+   "cima": "Em março, os agentes de IA passaram *as horas dos funcionários.*",
+   "baixo": "Em agosto, já eram *6 horas de agente pra cada hora de gente.*"
+  },
+  {
+   "cima": "O código por engenheiro *ficou 5 vezes maior* em seis meses.",
+   "baixo": "A receita por funcionário é *de 2 a 4 vezes* a da Meta e do Google na mesma idade."
+  },
+  {
+   "cima": "Só que tem um detalhe *quase ninguém comentou.*",
+   "baixo": "Em 80% do tempo, o agente está *parado, esperando uma pessoa.*"
+  }
+ ],
+ "quebra": {
+  "blocos": [
+   "O gargalo virou *o humano.*",
+   "Segundo o relatório da própria Anthropic, de outubro, cerca de 80% do tempo das sessões com o Claude é espera por alguém responder. O agente terminou a parte dele e ficou parado. *Quem trava a fila é quem precisa decidir.*"
+  ],
+  "foto": "terceiros/dario-amodei-2.jpg",
+  "cy": 0.3
+ },
+ "dev": [
+  {
+   "chapeu": "Salva essa lista",
+   "blocos": [
+    "O que os agentes de lá *já fazem no dia a dia:*",
+    "Segundo o relatório da Anthropic, a lista inclui:"
+   ],
+   "itens": [
+    "*1.* Escrever o rascunho dos e-mails.",
+    "*2.* Marcar reuniões.",
+    "*3.* Preparar o resumo antes de cada reunião.",
+    "*4.* Processar contratos e notas.",
+    "*5.* Escrever e testar código.",
+    "*Escolhe uma e começa por ela esta semana.*"
+   ]
+  },
+  {
+   "chapeu": "O que sobrou pras pessoas",
+   "blocos": [
+    "Escrever a instrução *e decidir.*",
+    "Lá dentro, o trabalho humano virou dizer o que o agente faz, ler o que ele entregou e bater o martelo. O tempo médio em reunião subiu 20% em um ano. *Quem não deixa a instrução escrita vira a fila.*"
+   ]
+  }
+ ],
+ "cta": null,
+ "leitura": {
+  "texto": "Dono de empresa que testa IA costuma achar que o problema é a ferramenta. O relatório mostra o contrário: a máquina já está pronta e esperando. *O que falta é a instrução escrita e a resposta rápida de quem manda.*",
+  "frase": "Agente parado é funcionário *esperando o chefe.*"
+ },
+ "opiniao": "Antes de contratar mais alguém, escreve o passo a passo da tarefa que mais te toma tempo. Se dá pra escrever, *dá pra entregar pra um agente.* O seu trabalho passa a ser conferir e decidir.",
+ "convite": {
+  "texto": "Se você quer tirar a sua empresa da fila, me segue. Aqui eu mostro como montar isso *com a ajuda dos nossos superagentes,* em linguagem de dono de empresa."
+ }
+}

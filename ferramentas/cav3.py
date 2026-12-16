@@ -144,7 +144,10 @@ def dev_slide(s, n, escuro, out):
         d.text((M, y - 70), s['chapeu'].upper(), font=MONO(26), fill=dest)
     y, _ = escreve(d, s['blocos'][0], M, y, SER(56), SERI(56), cor, dest, W - 2 * M, 66)
     d.rectangle((M, y + 40, M + 90, y + 46), fill=dest)
-    escreve(d, s['blocos'][1], M, y + 100, SANS(38), SANSB(38), sub, dest, W - 2 * M, 54)
+    yy, _ = escreve(d, s['blocos'][1], M, y + 100, SANS(38), SANSB(38), sub, dest, W - 2 * M, 54)
+    for it in s.get('itens', []):  # lista pra salvar: um item por linha
+        yy += 0
+        yy, _ = escreve(d, it, M, yy + 28, SANS(38), SANSB(38), sub, dest, W - 2 * M, 54)
     rodape(d, n, CINZA if escuro else (90, 90, 90))
     im.save(out, quality=92)
 
