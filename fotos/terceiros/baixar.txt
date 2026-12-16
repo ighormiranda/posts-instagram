@@ -8,5 +8,5 @@ violao-warm-acoustic-universfield.mp3 https://cdn.pixabay.com/download/audio/202
 violao-acoustic-indie-folk-jonasblakewood.mp3 https://cdn.pixabay.com/download/audio/2026/10/19/audio_94cc3254c1.mp3
 violao-indie-folk-acoustic-jonasblakewood.mp3 https://cdn.pixabay.com/download/audio/2026/10/12/audio_dade326087.mp3
 violao-indie-folk-jonasblakewood.mp3 https://cdn.pixabay.com/download/audio/2026/10/19/audio_01cd203c4c.mp3
-busca-dario.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:Dario_Amodei&gcmtype=file&gcmlimit=50&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal
-busca-dario-wp.json https://pt.wikipedia.org/w/api.php?action=query&format=json&titles=Dario_Amodei&prop=pageimages&piprop=original
+dario-amodei.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg?width=1500
+dario-amodei-2.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Dario_Amodei_at_TechCrunch_Disrupt_2023_02_(close_up_cropped).jpg?width=1217
