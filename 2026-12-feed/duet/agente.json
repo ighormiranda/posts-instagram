@@ -1,0 +1,13 @@
+{"id":"agente","telas":[
+{"cima":"Até agora, o Claude respondia quando você perguntava.","baixo":"*Agora ele trabalha sem você pedir.*"},
+{"cima":"O nome é Claude Duet.","baixo":"Um agente da Anthropic *pra trabalho de verdade.*"},
+{"cima":"Ele olha o seu e-mail e a sua agenda.","baixo":"E *pega tarefa sozinho.*"},
+{"cima":"Antes de mandar e-mail ou comprar algo,","baixo":"*ele te pede o OK.*"}],
+"quebra":{"blocos":["Em 10 de dezembro, o Duet saiu da fase de testes e acabou a lista de espera.","Funciona no celular, no Mac e no computador, para quem tem plano pago do Claude. *É um funcionário digital que não espera ordem.*"]},
+"dev":[{"chapeu":"Como funciona","blocos":["Ele trabalha *em segundo plano.*","Enquanto você atende cliente, ele faz a tarefa num computador próprio, na nuvem, e só volta quando precisa da sua aprovação."]},
+{"chapeu":"Pra quem é","blocos":["Feito pra *profissional e pequena empresa.*","Quem tem mais tarefa do que mãos. Quem vive apagando incêndio e esquece o que ficou pra trás."]},
+{"chapeu":"","blocos":["",""]}],
+"cta":null,
+"leitura":{"texto":"A diferença não é a inteligência. É a iniciativa. Um assistente espera você lembrar. Um agente lembra por você.","frase":"Chat *responde.* Agente *resolve.*"},
+"opiniao":"Todo mundo está falando de IA que cria post. Pouca gente percebeu que a IA agora *cuida da rotina* do dono da empresa. É aí que mora o tempo que você perde.",
+"convite":{"texto":"Esta é a parte 1 da série *Duet na prática.* Segue o perfil pra não perder as próximas."}}

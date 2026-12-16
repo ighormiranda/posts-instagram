@@ -1,0 +1,13 @@
+{"id":"cinco","telas":[
+{"cima":"5 coisas que o Claude Duet","baixo":"faz pela sua empresa *enquanto você atende.*"},
+{"cima":"1. Resumo do dia pronto","baixo":"*antes de você abrir o e-mail.*"},
+{"cima":"2. Painel com os seus dados,","baixo":"*sem montar planilha.*"},
+{"cima":"3. Tarefa andando sozinha,","baixo":"*enquanto você faz outra coisa.*"}],
+"quebra":{"blocos":["4. Recomendações enquanto ele acompanha o que está em andamento.","5. Compras pela internet, *mas só com a sua aprovação* antes de pagar."]},
+"dev":[{"chapeu":"Onde ele se conecta","blocos":["Mais de *6 mil conectores.*","São os programas e aplicativos que ele consegue usar pra trabalhar com as informações da sua empresa."]},
+{"chapeu":"O que você faz","blocos":["Você *aprova.*","Ele faz o trabalho pesado e te chama na hora de decidir. Você continua no controle do que sai em seu nome."]},
+{"chapeu":"","blocos":["",""]}],
+"cta":null,
+"leitura":{"texto":"Nenhuma dessas cinco coisas é difícil. O problema é que todas competem com o seu tempo de atender cliente.","frase":"O que é *fácil e repetido* é o primeiro que *vale delegar.*"},
+"opiniao":"Comece por uma só. O resumo do dia é a mais simples e já *muda a sua manhã.* Depois você vai soltando o resto.",
+"convite":{"texto":"Qual dessas *5 tarefas* mais te toma tempo hoje? Me conta aqui. Parte 2 da série Duet na prática."}}

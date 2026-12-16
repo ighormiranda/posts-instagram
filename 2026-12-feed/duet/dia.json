@@ -1,0 +1,13 @@
+{"id":"dia","telas":[
+{"cima":"Um dia de dono de empresa","baixo":"*com o Claude Duet.*"},
+{"cima":"7h. Você acorda","baixo":"e o *resumo do dia já está pronto.*"},
+{"cima":"9h. Um e-mail importante chegou.","baixo":"A resposta está escrita, *esperando o seu OK.*"},
+{"cima":"14h. Você está atendendo.","baixo":"Ele *segue com a tarefa* que você pediu de manhã."}],
+"quebra":{"blocos":["18h. Antes de fechar, ele mostra o que andou e o que precisa de você.","Você decide em 10 minutos o que antes levava a noite. *Cenário ilustrativo, montado com o que o Duet faz hoje.*"]},
+"dev":[{"chapeu":"O que mudou","blocos":["Você parou de *correr atrás.*","As pendências chegam até você, já adiantadas, na hora de decidir."]},
+{"chapeu":"O que não mudou","blocos":["Quem decide *ainda é você.*","E-mail importante e compra passam pela sua aprovação. O agente adianta, você assina."]},
+{"chapeu":"","blocos":["",""]}],
+"cta":null,
+"leitura":{"texto":"Ninguém abre empresa pra responder e-mail o dia inteiro. Abre pra atender bem e crescer.","frase":"Tempo devolvido *vira atendimento.* Atendimento *vira cliente.*"},
+"opiniao":"Eu não acho que IA vai substituir o dono. Acho que ela vai *devolver o dono* pro que só ele sabe fazer.",
+"convite":{"texto":"Qual horário do seu dia você *mais queria de volta?* Comenta aqui. Última parte da série Duet na prática."}}

@@ -1,0 +1,13 @@
+{"id":"diferenca","telas":[
+{"cima":"Claude que responde","baixo":"ou *Claude que trabalha?*"},
+{"cima":"No chat, você pergunta.","baixo":"*Ele responde e para.*"},
+{"cima":"No Duet, ele acompanha o seu e-mail e a sua agenda","baixo":"*e age antes de você pedir.*"},
+{"cima":"No chat, você precisa lembrar.","baixo":"*No Duet, ele lembra por você.*"}],
+"quebra":{"blocos":["Os dois são o mesmo Claude por dentro.","O que muda é o jeito de trabalhar: um espera a sua pergunta, o outro *acompanha a sua rotina.*"]},
+"dev":[{"chapeu":"Use o chat quando","blocos":["Você quer *pensar junto.*","Escrever um texto, tirar uma dúvida, montar uma ideia. Você conduz a conversa."]},
+{"chapeu":"Use o Duet quando","blocos":["A tarefa *se repete.*","Responder, organizar, acompanhar, lembrar. Aquilo que você faz toda semana e sempre esquece um pedaço."]},
+{"chapeu":"","blocos":["",""]}],
+"cta":null,
+"leitura":{"texto":"Não é trocar um pelo outro. É saber qual ferramenta pega qual tipo de trabalho.","frase":"Ideia nova *no chat.* Rotina *no agente.*"},
+"opiniao":"O dono de empresa perde mais tempo *com rotina* do que com ideia nova. Por isso eu acho que o agente vai fazer mais diferença no dia a dia do que o chat.",
+"convite":{"texto":"Você usa mais IA pra *pensar* ou pra *fazer?* Me conta. Parte 5 da série Duet na prática."}}

@@ -1,0 +1,13 @@
+{"id":"naofaz","telas":[
+{"cima":"O que o Claude Duet não faz.","baixo":"*E por que isso é bom pra você.*"},
+{"cima":"Ele não investe o seu dinheiro.","baixo":"*Não compra nem vende ações.*"},
+{"cima":"Ele não transfere dinheiro","baixo":"*de uma conta pra outra.*"},
+{"cima":"E pede o seu OK antes de mandar e-mail","baixo":"*ou fazer uma compra.*"}],
+"quebra":{"blocos":["Por padrão, ele recusa pedido de número de cartão e de documento.","Tem um filtro que confere as mensagens pra evitar que informação sensível vaze. *Agente bom é agente com limite.*"]},
+"dev":[{"chapeu":"Por que importa","blocos":["Você delega *sem perder o controle.*","O que mexe com dinheiro e com o seu nome passa por você. O resto ele resolve."]},
+{"chapeu":"Atenção","blocos":["Tarefa agendada *pode rodar sem perguntar.*","Se você programou, ele executa. Então pensa bem no que deixa no automático."]},
+{"chapeu":"","blocos":["",""]}],
+"cta":null,
+"leitura":{"texto":"Muita gente tem medo de IA fazendo coisa no lugar dela. O jeito certo de começar é saber exatamente onde ela para.","frase":"Confiança em agente *se constrói* com *limite claro.*"},
+"opiniao":"Eu prefiro um agente que *me pergunta demais* do que um que decide sozinho sobre o meu dinheiro. Esse cuidado é o que faz o dono de empresa usar de verdade.",
+"convite":{"texto":"O que você *nunca deixaria* uma IA fazer sozinha? Comenta aqui. Parte 4 da série Duet na prática."}}
