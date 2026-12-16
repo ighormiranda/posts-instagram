@@ -60,3 +60,10 @@ Conferir antes de escolher: assunto e molde dos últimos 14 dias não se repetem
 - Fotos: Henry Ford 1919 e linha do magneto 1913 (Commons, domínio público).
 - Fontes: The Henry Ford, "Ford Methods and the Ford Shops" (12½ h, 93 min, magneto 20→13→5 min, 1,8 mi em 1923); Ford Motor Company (2020: 90 min, US$ 825→260); History (07/10/1913, US$ 850 em 1908, 360 em 1916, abaixo de 300, mais de 15 mi até 1927); Cars.com 2013 (um a cada 24 s, quase metade dos carros do mundo).
 - Post 6b213f302dd1ba179ff94eb6, 10 imagens, 19:07 UTC. cav3.py: crédito com contorno pra ler em foto clara.
+
+## 2026-12-16 · Na empresa do Claude, quem mais trabalha não é gente (16h07)
+- Assunto: relatório da Anthropic (16/10/2026, repercutido pelo Estadão em 15/12): agentes passaram as horas dos funcionários em março; 6 por 1 em agosto; ~80% do tempo das sessões é espera por humano. Ponte: o gargalo é o dono que não deixa instrução escrita.
+- Tipo: notícia (IA e gestão). Capa no molde novo: pergunta aberta + "Arrasta →". Slide pra salvar: lista de 5 tarefas que os agentes de lá fazem (slide 6). Sem venda; legenda fecha com "Salva a lista do slide 6... Qual dessas tarefas mais te toma tempo hoje?"
+- Fotos: Dario Amodei, TechCrunch Disrupt 2023 (Commons, CC BY 2.0).
+- Fontes: anthropic.com/news/employment-at-anthropic (6 a 1, março, 5x commits, receita por funcionário 2 a 4x Meta/Google, 80% espera, reuniões +20%, tarefas dos agentes); Estadão Link 15/12 (repercussão, título só).
+- Post 6b2290b7bc95d3b2e951d9b4, 10 imagens, 19:07 UTC. cav3.py: dev aceita "itens" (lista, um por linha).
