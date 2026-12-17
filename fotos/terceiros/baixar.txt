@@ -10,3 +10,6 @@ violao-indie-folk-acoustic-jonasblakewood.mp3 https://cdn.pixabay.com/download/a
 violao-indie-folk-jonasblakewood.mp3 https://cdn.pixabay.com/download/audio/2026/10/19/audio_01cd203c4c.mp3
 dario-amodei.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg?width=1500
 dario-amodei-2.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Dario_Amodei_at_TechCrunch_Disrupt_2023_02_(close_up_cropped).jpg?width=1217
+busca-pichai.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:Sundar_Pichai&gcmtype=file&gcmlimit=60&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal
+busca-googleplex.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:Googleplex&gcmtype=file&gcmlimit=80&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal
+busca-google-busca.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:Google_Search&gcmtype=file&gcmlimit=80&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal
