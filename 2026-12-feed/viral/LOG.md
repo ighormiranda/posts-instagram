@@ -67,3 +67,10 @@ Conferir antes de escolher: assunto e molde dos últimos 14 dias não se repetem
 - Fotos: Dario Amodei, TechCrunch Disrupt 2023 (Commons, CC BY 2.0).
 - Fontes: anthropic.com/news/employment-at-anthropic (6 a 1, março, 5x commits, receita por funcionário 2 a 4x Meta/Google, 80% espera, reuniões +20%, tarefas dos agentes); Estadão Link 15/12 (repercussão, título só).
 - Post 6b2290b7bc95d3b2e951d9b4, 10 imagens, 19:07 UTC. cav3.py: dev aceita "itens" (lista, um por linha).
+
+## 2026-12-17 · Google põe anúncio na resposta da IA no Brasil (16h07)
+- Assunto: desde 16/12, anúncios no Modo IA e nos Resumos de IA no Brasil e no México (Dan Taylor, Google). Ponte: o anúncio se compra; entrar na resposta orgânica depende de a IA achar e entender a empresa (GEO).
+- Tipo: notícia (marketing/busca). Molde: virada-teste (capa com foto nas duas metades, fato em cima e "Mas..." embaixo). Slide pra salvar: checklist de 5 itens pra IA achar a empresa (slide 6). Legenda abre com "Primeiro: siga" (regra do teste) e fecha com "Qual item ainda falta na sua empresa?".
+- Fotos (Commons): Sundar Pichai 2023, Lukasz Kobus/UE (CC BY 4.0, recorte sem a bandeira); laptop com busca, Panelxf (CC0); sede do Google, Anthony Quintano (CC BY 2.0); página do Google 2025 (dp); Pichai no I/O 2015, Maurizio Pesce (CC BY 2.0). Créditos na legenda.
+- Fontes: Tecnoblog 16/12/2026; blog do Google pt-BR 28/10/2026 (buscas 3x mais longas, "Patrocinado", Brasil ainda em 2026); Central de Ajuda do Google Ads 18826097 (Search, Shopping, PMax elegíveis sem criar nada; anúncio não influencia a resposta orgânica).
+- Post 6b23e355a7f72a59d6a6b035, 10 imagens, 19:07 UTC. Ferramenta nova: ferramentas/cav3_virada.py (capa do molde virada).
