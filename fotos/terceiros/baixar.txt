@@ -14,5 +14,4 @@ pichai-2023.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Sundar_Picha
 google-busca-laptop.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Laptop_Google_Search.jpg?width=2000
 google-sede-logo.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Google_Headquarters_Google_Logo_(52639793897).jpg?width=2000
 google-home-2025.png https://commons.wikimedia.org/wiki/Special:FilePath/Google_Homepage_in_2025.png?width=1919
-pichai-io2017.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Sundar_Pichai_at_Google_IO_2017_Keynote.jpg?width=2400
 pichai-io2015.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Sundar_Pichai_at_Google_IO_2015.jpg?width=2400

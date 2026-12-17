@@ -1,0 +1,72 @@
+{
+ "id": "google",
+ "telas": [
+  {
+   "cima": "O Google começou a pôr anúncio dentro da resposta da IA no Brasil.",
+   "baixo": "Mas o anúncio é o menor problema de quem vende.",
+   "foto_cima": "terceiros/pichai-rosto.jpg",
+   "cy_cima": 0.4,
+   "foto_baixo": "terceiros/google-busca-laptop.jpg",
+   "cy_baixo": 0.5,
+   "credito": "FOTOS: LUKASZ KOBUS/UE (CC BY 4.0); PANELXF (CC0)"
+  },
+  {
+   "cima": "Desde quarta, quem pergunta no Modo IA *vê um Patrocinado.*",
+   "baixo": "E as campanhas que já rodam *entram sozinhas no leilão.*",
+   "foto_cima": "terceiros/google-sede-logo.jpg",
+   "cy_cima": 0.5,
+   "foto_baixo": "terceiros/google-home-2025.png",
+   "cy_baixo": 0.4,
+   "faixa": true,
+   "credito": "Fotos: Anthony Quintano (CC BY 2.0); Wikimedia Commons"
+  },
+  {
+   "cima": "No Modo IA, a pergunta é *3 vezes mais longa* que na busca comum.",
+   "baixo": "A pessoa conta o que quer *antes de clicar em alguém.*"
+  },
+  {
+   "cima": "O anúncio pago fica *marcado e separado.*",
+   "baixo": "O resto da resposta *a IA escolhe sozinha.*"
+  }
+ ],
+ "quebra": {
+  "blocos": [
+   "O anúncio é a parte *que se compra.*",
+   "Segundo a página de ajuda do Google Ads, o anúncio pago não mexe no que a IA responde por conta própria. Pra entrar nessa resposta sem pagar, a IA precisa encontrar a sua empresa e entender o que ela faz. *Essa parte ninguém vende.*"
+  ],
+  "foto": "terceiros/pichai-io2015.jpg",
+  "cy": 0.5
+ },
+ "dev": [
+  {
+   "chapeu": "Salva esse checklist",
+   "blocos": [
+    "Pra IA *achar a sua empresa:*",
+    "Confere hoje se você já tem:"
+   ],
+   "itens": [
+    "*1.* Site dizendo o que você faz, onde e pra quem, em texto.",
+    "*2.* Perfil da empresa no Google completo e atualizado.",
+    "*3.* Perguntas frequentes respondidas do jeito que o cliente pergunta.",
+    "*4.* Avaliações recentes no Google.",
+    "*5.* Mesmo nome, endereço e telefone em todo lugar."
+   ]
+  },
+  {
+   "chapeu": "Se você já anuncia",
+   "blocos": [
+    "Olha pra onde *o dinheiro vai.*",
+    "Pesquisa, Shopping e Performance Max entram no leilão desses anúncios sem você criar nada novo, segundo o Google. Vale abrir o relatório nas próximas semanas e conferir *se o clique novo vira cliente.*"
+   ]
+  }
+ ],
+ "cta": null,
+ "leitura": {
+  "texto": "A busca virou conversa, e a conversa ganhou espaço pago. Quem tem verba compra o Patrocinado. *Quem tem conteúdo bom vira a resposta.*",
+  "frase": "Anúncio aluga o lugar. *Conteúdo é dono dele.*"
+ },
+ "opiniao": "Quem só anuncia vai pagar pra ser visto numa tela cada vez mais disputada. O que está publicado com o nome da sua empresa, explicando o que ela resolve, *continua trabalhando quando o anúncio para.*",
+ "convite": {
+  "texto": "Se você quer que a IA indique a sua empresa, me segue. Aqui eu mostro como fazer isso *com a ajuda dos nossos superagentes,* sem depender só de anúncio."
+ }
+}
