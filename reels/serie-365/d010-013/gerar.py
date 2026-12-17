@@ -21,13 +21,13 @@ def frame(path,dur,texto,chapeu=None,cta=None):
 q=sys.argv[1:] or ['10','11','12','13']
 if '10' in q:
     A.T0[0]=0
-    c=[A.pessoal(FOT+'escritorio/em-pe-escritorio-janela.jpg',2.6,'Postei todo dia\npor *60 dias.*','Rumo aos 10 mil · o que o painel mostrou',size=100),
+    c=[A.pessoal(FOT+'reais-triagem/webcam-2.jpg',2.6,'Postei todo dia\npor *60 dias.*','O que o painel mostrou',size=100),
        A.cena_txt(2.8,'*+506%*\nde visualizações.',size=150,chapeu='38.430 EM 60 DIAS'),
        A.cena_txt(2.6,'E os seguidores?\n*+5.*',size=150,chapeu='80 ENTRARAM · 75 SAÍRAM'),
        A.cena_txt(3.2,'*88%* de quem viu\njá me seguia.',size=130,chapeu='FALTOU GENTE NOVA'),
        A.cena_txt(3.0,'Por isso a série\n*1/365:* um Reels\npor dia pra quem\nainda não me conhece.',size=104),
        A.cena_txt(3.2,'Meta: *10 mil.*\nEm 29/11: 1.918.',size=130,chapeu='FONTE: MEU PAINEL, 1/10 A 29/11',cta='Me segue e acompanha')]
-    render(c,D+'d010-60-dias.mp4',10)
+    render(c,D+'d010-60-dias-repost.mp4',None)
 if '11' in q:
     c=[claud(CL+'assustado-celular-1.png',2.6,'O DONO, SEXTA, 18H:','"Claudinho, só um\n*ajustezinho* no post\nde amanhã."'),
        claud(CL+'assustado-celular-2.png',2.8,'O AJUSTEZINHO:','Trocar a foto, a legenda,\no horário, a cor\n*e o tema.*'),
