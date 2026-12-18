@@ -26,7 +26,7 @@
 </script>
 <style>
 :root{
-  --green:#0B3D2E; --green-2:#14523F; --brass:#B08A3C; --brass-l:#D2B46E; --ivory:#F7F5EF; --ink:#3A444E; --white:#fff;
+  --green:#0B3D2E; --green-2:#14523F; --brass:#B08A3C; --brass-l:#D2B46E; --brass-d:#8A6B2A; --ivory:#F7F5EF; --ink:#3A444E; --white:#fff;
   --line:rgba(11,61,46,.12);
   --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
   --sans:"Source Sans 3",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
@@ -68,7 +68,7 @@ nav.main a[aria-current="page"]{box-shadow:inset 0 -2px 0 var(--brass)}
 /* page shell + scrollytelling */
 main{padding-top:var(--hdr)}
 .page-head{padding:clamp(48px,8vw,96px) clamp(20px,6vw,80px) 20px;max-width:1240px;margin:0 auto}
-.kicker{font:700 12px var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--brass);margin-bottom:12px}
+.kicker{font:700 12px var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--brass-d);margin-bottom:12px}
 h1,h2,h3{font-family:var(--serif);color:var(--green);font-weight:600;line-height:1.08}
 h1{font-size:clamp(40px,6vw,74px);letter-spacing:-.01em}
 .page-head p.intro{font-size:clamp(19px,1.8vw,22px);max-width:62ch;margin-top:18px}
@@ -77,9 +77,9 @@ h1{font-size:clamp(40px,6vw,74px);letter-spacing:-.01em}
 .stage-in{width:min(440px,100%);aspect-ratio:1/1.05;position:relative}
 .stage svg{position:absolute;inset:0;width:100%;height:100%}
 .stage .ring{position:absolute;inset:6%;border-radius:50%;border:1px solid var(--line)}
-.stage .cap{position:absolute;left:0;right:0;bottom:-6px;text-align:center;font:700 12px var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--brass)}
-.steps{order:1;padding:6vh 0 18vh}
-.step{min-height:78svh;display:flex;flex-direction:column;justify-content:center;padding:4vh 0;opacity:.28;transition:opacity .5s}
+.stage .cap{position:absolute;left:0;right:0;bottom:-6px;text-align:center;font:700 12px var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--brass-d)}
+.steps{order:1;padding:0 0 18vh}
+.step{min-height:70svh;display:flex;flex-direction:column;justify-content:center;padding:4vh 0;opacity:.28;transition:opacity .5s}
 .step.on{opacity:1}
 .step h2{font-size:clamp(32px,3.6vw,48px);margin-bottom:16px}
 .step p{max-width:56ch;margin-bottom:12px}
@@ -105,14 +105,14 @@ h1{font-size:clamp(40px,6vw,74px);letter-spacing:-.01em}
 .card h3{font-size:24px;margin-bottom:6px}
 .card p{font-size:16px;margin:0 0 10px}
 .card a{font:700 15px var(--sans);color:var(--green)}
-.tag{display:inline-block;font:700 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--brass);border:1px solid rgba(176,138,60,.5);border-radius:999px;padding:3px 10px;margin-bottom:10px}
+.tag{display:inline-block;align-self:flex-start;font:700 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--brass-d);border:1px solid rgba(176,138,60,.5);border-radius:999px;padding:3px 10px;margin-bottom:10px}
 .empty{background:#fff;border:1.5px dashed rgba(176,138,60,.7);border-radius:16px;padding:22px}
 .empty strong{font-family:var(--serif);font-size:24px;color:var(--green);display:block}
 details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:4px 18px;margin-bottom:10px}
 summary{cursor:pointer;font:600 22px var(--serif);color:var(--green);padding:12px 0;list-style:none}
 summary::-webkit-details-marker{display:none}
 summary:after{content:"+";float:right;color:var(--brass)}
-details[open] summary:after{content:"–"}
+details[open] summary:after{content:"\2212"}
 details p{padding-bottom:14px}
 .notice{border-left:3px solid var(--brass);background:#fff;padding:14px 18px;border-radius:0 12px 12px 0;font-size:16px;margin:12px 0}
 .draft{display:inline-block;background:#FFF4DA;color:#6B4E12;font:700 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;border-radius:6px;padding:4px 10px;margin-bottom:10px}
@@ -144,7 +144,7 @@ body.scrolled .hint{opacity:0;transform:translateY(12px);pointer-events:none}
 /* next + footer */
 .next{max-width:1240px;margin:0 auto;padding:30px clamp(20px,6vw,80px) 80px}
 .next a{display:flex;justify-content:space-between;align-items:center;gap:16px;text-decoration:none;border-top:1px solid var(--line);padding-top:26px}
-.next small{font:700 12px var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--brass)}
+.next small{font:700 12px var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--brass-d)}
 .next b{font:600 clamp(28px,4vw,44px) var(--serif);color:var(--green)}
 footer{background:var(--green);color:rgba(247,245,239,.86);padding:56px clamp(20px,6vw,80px) 36px}
 .fgrid{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:36px}
@@ -160,16 +160,17 @@ footer a:hover{text-decoration:underline}
 @media (max-width:1080px){nav.main,.cta-top{display:none}.menu-btn{display:block}header .langs{display:none}}
 @media (max-width:860px){
   .story{grid-template-columns:1fr;gap:0}
-  .stage{order:0;top:var(--hdr);height:30svh;z-index:5;background:linear-gradient(var(--ivory) 82%,rgba(247,245,239,0));margin:0 -20px;padding:0 20px}
+  .stage{order:0;top:var(--hdr);height:22svh;z-index:5;background:linear-gradient(var(--ivory) 82%,rgba(247,245,239,0));margin:0 -20px;padding:0 20px}
   .stage-in{width:auto;height:92%;aspect-ratio:1/1.05}
   .stage .cap{display:none}
-  .steps{padding-top:0}
+  .steps{padding-top:0;padding-bottom:4vh}
   .step{min-height:auto;padding:6vh 0;opacity:1}
   .f .row{grid-template-columns:1fr}
   .fgrid{grid-template-columns:1fr}
   .hint{right:auto;left:50%;transform:translateX(-50%)}
   body.scrolled .hint{transform:translate(-50%,12px)}
-  .wm b{font-size:21px}.wm i{font-size:9.5px}
+  .wm b{font-size:21px}.wm i{font-size:10.5px;letter-spacing:.36em}
+  .stage .em.dim{opacity:0!important}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.step{opacity:1}}
 </style>
@@ -273,8 +274,8 @@ en:{
   end_h:'Start with the topic that weighs most at home today.', end:'One clear step is worth more than ten promises.'},
  about:{h:'About Armor 3 Academy', intro:'Armor 3 Academy helps immigrant and American families understand the U.S. financial system with clear information in English, Spanish and Portuguese. We focus on financial education, family protection concepts, professional development and community learning through content, workshops and partnerships. Our content is educational. It does not replace individualized financial, legal or tax advice, and the Academy does not sell insurance.',
   s:[{i:'compass',h:'Our mission',p:'To widen access to knowledge about financial protection, planning and professional development, through content, workshops, talks and community events.'},
-     {i:'people',h:'In plain words',p:'A new country comes with a new financial system. We explain it one concept at a time, with everyday examples before technical terms, so every family can decide with calm.'},
-     {i:'shield',h:'What we value',l:['Clarity: short sentences, one idea at a time.','Respect: culturally sensitive, in your own language.','Transparency: no hidden offers, no invented numbers.','Community: people learn better together.']},
+     {i:'people',h:'In plain words',p:'A new country, a new financial system. We explain it one idea at a time, with an everyday example before the technical word, so every family can decide calmly.'},
+     {i:'shield',h:'What we value',l:['Clarity: short sentences, one idea at a time.','Respect: culturally sensitive, in your own language.','Transparency: no hidden offers, no invented numbers.','Community: we learn better together.']},
      {i:'scale',h:'Education stays education',p:'People who learn at the Academy take on no purchase commitment. If a participant asks for insurance information, that conversation happens separately, with a licensed professional, with transparency and consent.'},
      {i:'globe',h:'Three languages',p:'Content and support in English, Spanish and Portuguese. Our name and slogan stay in English, as part of our identity.'}],
   cta:'Become a partner'},
@@ -286,7 +287,7 @@ en:{
      {i:'ladder',h:'Careers and Training',p:'Paths to work in insurance, financial services, customer care and financial education, with English terminology and professional preparation.',c:'Explore the paths',to:'careers'},
      {i:'library',h:'Digital Library',p:'Content organized by topic, language and level, to read, save and share with your family.',c:'Explore topics',to:'learn'}]},
  learn:{h:'Learn', intro:'The public library of Armor 3 Academy. Clear articles and guides, organized by topic, in English, Spanish and Portuguese.',
-  state:'First articles in preparation', stateP:'Each article is reviewed before publication. Topics below show what the library will cover.',
+  state:'First articles in preparation', soon:'In preparation', notify_h:'Get notified about the next gathering', stateP:'Each article is reviewed before publication. Topics below show what the library will cover.',
   topics:[{i:'card',h:'First steps',p:'Credit, bank accounts, cards and how to recognize financial scams.'},
           {i:'house',h:'Family and budget',p:'A simple family budget, emergency funds and a practical order to organize debt.'},
           {i:'shield',h:'Family protection',p:'Income protection in plain words, life insurance concepts and documents your family should find fast.'},
@@ -295,7 +296,7 @@ en:{
           {i:'ladder',h:'Career',p:'How the insurance industry works in the U.S., essential English terminology, resume and interview.'}],
   vid_h:'Videos', vid:'Videos from our YouTube channel will play right here, inside each lesson.', vid_c:'Visit the channel'},
  workshops:{h:'Workshops and Community', intro:'Workshops and community learning in English, Spanish and Portuguese. Dates, locations and registration details are published only when confirmed.',
-  empty_h:'We are preparing the next gatherings.', empty:'Leave your contact to be notified.',
+  empty_h:'We are preparing the next gatherings.', notify_h:'Get notified about the next gathering', empty:'Leave your contact to be notified.',
   fmt_h:'Formats', fmt:['Talks','Hands-on sessions','Community gatherings','Conversation circles','Online sessions']},
  careers:{h:'Careers', intro:'Explore professional paths in insurance, financial services, customer care and financial education. Learn the language of the industry, understand licensing in general terms and prepare for your next step with clarity. The Academy does not guarantee employment, licensing or certification.',
   s:[{i:'ladder',h:'Paths',l:['Insurance','Financial services','Customer care','Financial education']},{i:'book',h:'Prepare',l:['Industry terminology in English','Licensing in general terms','Resume and interview for beginners']},{i:'mail',h:'Tell us your interest',form:'career'}]},
@@ -334,8 +335,8 @@ es:{
   end_h:'Empieza por el tema que más pesa hoy en tu casa.', end:'Un paso claro vale más que diez promesas.'},
  about:{h:'Sobre Armor 3 Academy', intro:'Armor 3 Academy ayuda a familias inmigrantes y estadounidenses a entender el sistema financiero de Estados Unidos con información clara en inglés, español y portugués. Nos enfocamos en educación financiera, conceptos de protección familiar, desarrollo profesional y aprendizaje en comunidad por medio de contenido, talleres y alianzas. Nuestro contenido es educativo. No reemplaza la asesoría financiera, legal o fiscal individualizada, y la Academy no vende seguros.',
   s:[{i:'compass',h:'Nuestra misión',p:'Ampliar el acceso al conocimiento sobre protección financiera, planificación y desarrollo profesional, por medio de contenido, talleres, charlas y eventos comunitarios.'},
-     {i:'people',h:'En palabras simples',p:'Un país nuevo trae un sistema financiero nuevo. Lo explicamos un concepto a la vez, con ejemplos de la vida diaria antes del término técnico, para que cada familia decida con calma.'},
-     {i:'shield',h:'Lo que valoramos',l:['Claridad: frases cortas, una idea a la vez.','Respeto: con sensibilidad cultural, en tu idioma.','Transparencia: sin ofertas ocultas, sin números inventados.','Comunidad: se aprende mejor en grupo.']},
+     {i:'people',h:'En palabras simples',p:'Un país nuevo, un sistema financiero nuevo. Lo explicamos una idea a la vez, con un ejemplo de la vida diaria antes de la palabra técnica, para que cada familia decida con calma.'},
+     {i:'shield',h:'Lo que valoramos',l:['Claridad: frases cortas, una idea a la vez.','Respeto: con sensibilidad cultural, en tu idioma.','Transparencia: sin ofertas ocultas, sin números inventados.','Comunidad: juntos aprendemos mejor.']},
      {i:'scale',h:'La educación sigue siendo educación',p:'Quien aprende en la Academy no asume ningún compromiso de compra. Si un participante pide información sobre seguros, esa conversación ocurre por separado, con un profesional licenciado, con transparencia y consentimiento.'},
      {i:'globe',h:'Tres idiomas',p:'Contenido y atención en inglés, español y portugués. Nuestro nombre y nuestro lema se mantienen en inglés, como parte de nuestra identidad.'}],
   cta:'Ser aliado'},
@@ -347,7 +348,7 @@ es:{
      {i:'ladder',h:'Carreras y Formación',p:'Caminos para trabajar en seguros, servicios financieros, atención al cliente y educación financiera, con terminología en inglés y preparación profesional.',c:'Conocer los caminos',to:'careers'},
      {i:'library',h:'Biblioteca Digital',p:'Contenido organizado por tema, idioma y nivel, para leer, guardar y compartir con tu familia.',c:'Explorar temas',to:'learn'}]},
  learn:{h:'Aprende', intro:'La biblioteca pública de Armor 3 Academy. Artículos y guías claras, organizados por tema, en inglés, español y portugués.',
-  state:'Primeros artículos en preparación', stateP:'Cada artículo se revisa antes de publicarse. Los temas de abajo muestran lo que cubrirá la biblioteca.',
+  state:'Primeros artículos en preparación', soon:'En preparación', stateP:'Cada artículo se revisa antes de publicarse. Los temas de abajo muestran lo que cubrirá la biblioteca.',
   topics:[{i:'card',h:'Primeros pasos',p:'Crédito, cuentas bancarias, tarjetas y cómo reconocer fraudes financieros.'},
           {i:'house',h:'Familia y presupuesto',p:'Un presupuesto familiar simple, fondo de emergencia y un orden práctico para organizar deudas.'},
           {i:'shield',h:'Protección familiar',p:'Protección de ingresos en palabras simples, conceptos de seguro de vida y documentos que la familia debe encontrar rápido.'},
@@ -356,7 +357,7 @@ es:{
           {i:'ladder',h:'Carrera',p:'Cómo funciona el sector de seguros en Estados Unidos, terminología esencial en inglés, currículum y entrevista.'}],
   vid_h:'Videos', vid:'Los videos de nuestro canal de YouTube se reproducirán aquí mismo, dentro de cada lección.', vid_c:'Visitar el canal'},
  workshops:{h:'Talleres y Comunidad', intro:'Talleres y aprendizaje en comunidad en inglés, español y portugués. Las fechas, los lugares y los detalles de inscripción se publican solo cuando están confirmados.',
-  empty_h:'Estamos preparando los próximos encuentros.', empty:'Déjanos tu contacto para recibir el aviso.',
+  empty_h:'Estamos preparando los próximos encuentros.', notify_h:'Recibe el aviso del próximo encuentro', empty:'Déjanos tu contacto para recibir el aviso.',
   fmt_h:'Formatos', fmt:['Charlas','Talleres prácticos','Encuentros comunitarios','Círculos de conversación','Sesiones en línea']},
  careers:{h:'Carreras', intro:'Explora caminos profesionales en seguros, servicios financieros, atención al cliente y educación financiera. Aprende el lenguaje del sector, entiende el licenciamiento en términos generales y prepárate para tu próximo paso con claridad. La Academy no garantiza empleo, licencia ni certificación.',
   s:[{i:'ladder',h:'Caminos',l:['Seguros','Servicios financieros','Atención al cliente','Educación financiera']},{i:'book',h:'Prepárate',l:['Terminología del sector en inglés','Licenciamiento en términos generales','Currículum y entrevista para principiantes']},{i:'mail',h:'Cuéntanos tu interés',form:'career'}]},
@@ -395,8 +396,8 @@ pt:{
   end_h:'Comece pelo tema que mais pesa hoje na sua casa.', end:'Um passo claro vale mais que dez promessas.'},
  about:{h:'Sobre a Armor 3 Academy', intro:'A Armor 3 Academy ajuda famílias imigrantes e americanas a entender o sistema financeiro dos Estados Unidos com informação clara em inglês, espanhol e português. Nosso foco é educação financeira, conceitos de proteção familiar, desenvolvimento profissional e aprendizagem em comunidade por meio de conteúdo, workshops e parcerias. Nosso conteúdo é educacional. Ele não substitui aconselhamento financeiro, jurídico ou fiscal individualizado, e a Academy não vende seguros.',
   s:[{i:'compass',h:'Nossa missão',p:'Ampliar o acesso ao conhecimento sobre proteção financeira, planejamento e desenvolvimento profissional, por meio de conteúdo, workshops, palestras e eventos comunitários.'},
-     {i:'people',h:'Em palavras simples',p:'País novo, sistema financeiro novo. A gente explica um conceito por vez, com exemplo do dia a dia antes do termo técnico, para cada família decidir com calma.'},
-     {i:'shield',h:'O que valorizamos',l:['Clareza: frases curtas, uma ideia por vez.','Respeito: sensibilidade cultural, no seu idioma.','Transparência: sem oferta escondida, sem número inventado.','Comunidade: aprende-se melhor junto.']},
+     {i:'people',h:'Em palavras simples',p:'País novo, sistema financeiro novo. Explicamos uma ideia por vez, com um exemplo do dia a dia antes da palavra técnica, para cada família decidir com calma.'},
+     {i:'shield',h:'O que valorizamos',l:['Clareza: frases curtas, uma ideia por vez.','Respeito: sensibilidade cultural, no seu idioma.','Transparência: sem oferta escondida, sem número inventado.','Comunidade: juntos, aprendemos melhor.']},
      {i:'scale',h:'Educação continua sendo educação',p:'Quem aprende na Academy não assume compromisso de compra. Se um participante pedir informação sobre seguro, essa conversa acontece separadamente, com profissional licenciado, com transparência e consentimento.'},
      {i:'globe',h:'Três idiomas',p:'Conteúdo e atendimento em inglês, espanhol e português. Nosso nome e nosso slogan ficam em inglês, como parte da nossa identidade.'}],
   cta:'Seja parceiro'},
@@ -408,7 +409,7 @@ pt:{
      {i:'ladder',h:'Carreiras e Formação',p:'Caminhos para atuar em seguros, serviços financeiros, atendimento e educação financeira, com terminologia em inglês e preparo profissional.',c:'Conhecer os caminhos',to:'careers'},
      {i:'library',h:'Biblioteca Digital',p:'Conteúdo organizado por tema, idioma e nível, para ler, salvar e compartilhar com a família.',c:'Explorar temas',to:'learn'}]},
  learn:{h:'Aprenda', intro:'A biblioteca pública da Armor 3 Academy. Artigos e guias claros, organizados por tema, em inglês, espanhol e português.',
-  state:'Primeiros artigos em preparação', stateP:'Cada artigo é revisado antes de ser publicado. Os temas abaixo mostram o que a biblioteca vai cobrir.',
+  state:'Primeiros artigos em preparação', soon:'Em preparação', stateP:'Cada artigo é revisado antes de ser publicado. Os temas abaixo mostram o que a biblioteca vai cobrir.',
   topics:[{i:'card',h:'Primeiros passos',p:'Crédito, conta bancária, cartão e como reconhecer golpes financeiros.'},
           {i:'house',h:'Família e orçamento',p:'Orçamento familiar simples, reserva de emergência e uma ordem prática para organizar dívidas.'},
           {i:'shield',h:'Proteção familiar',p:'Proteção de renda em linguagem simples, conceitos de seguro de vida e documentos que a família precisa encontrar rápido.'},
@@ -417,7 +418,7 @@ pt:{
           {i:'ladder',h:'Carreira',p:'Como funciona o setor de seguros nos Estados Unidos, terminologia essencial em inglês, currículo e entrevista.'}],
   vid_h:'Vídeos', vid:'Os vídeos do nosso canal no YouTube vão tocar aqui mesmo, dentro de cada aula.', vid_c:'Visitar o canal'},
  workshops:{h:'Workshops e Comunidade', intro:'Workshops e aprendizagem em comunidade em inglês, espanhol e português. Datas, locais e detalhes de inscrição são publicados somente quando confirmados.',
-  empty_h:'Estamos preparando os próximos encontros.', empty:'Deixe seu contato para ser avisado.',
+  empty_h:'Estamos preparando os próximos encontros.', notify_h:'Receba o aviso do próximo encontro', empty:'Deixe seu contato para ser avisado.',
   fmt_h:'Formatos', fmt:['Palestras','Oficinas','Encontros comunitários','Rodas de conversa','Encontros online']},
  careers:{h:'Carreiras', intro:'Conheça caminhos profissionais em seguros, serviços financeiros, atendimento e educação financeira. Aprenda a linguagem do setor, entenda o licenciamento em termos gerais e prepare o próximo passo com clareza. A Academy não garante emprego, licença ou certificação.',
   s:[{i:'ladder',h:'Caminhos',l:['Seguros','Serviços financeiros','Atendimento','Educação financeira']},{i:'book',h:'Prepare-se',l:['Terminologia do setor em inglês','Licenciamento em termos gerais','Currículo e entrevista para quem está começando']},{i:'mail',h:'Conte seu interesse',form:'career'}]},
@@ -468,8 +469,8 @@ var PAGES={
   ],'')},
  about:function(l){var a=C[l].about;return head('Armor 3 Academy',a.h,a.intro)+story(a.s.map(function(s){return step({i:s.i,html:'<h2>'+esc(s.h)+'</h2>'+(s.p?'<p>'+esc(s.p)+'</p>':'')+(s.l?ul(s.l):'')})}).concat([step({i:'hands',html:'<h2>'+esc(C[l].nav.partners)+'</h2><p>'+esc(C[l].home.pa)+'</p><div class="btns"><a class="btn brass" href="'+href('partners',l)+'">'+esc(a.cta)+'</a></div>'})]))},
  programs:function(l){var a=C[l].programs;return head('Armor 3 Academy',a.h,a.intro)+story(a.s.map(function(s){return step({i:s.i,html:'<h2>'+esc(s.h)+'</h2><p>'+esc(s.p)+'</p><div class="btns"><a class="btn ghost" href="'+href(s.to,l)+'">'+esc(s.c)+'</a></div>'})}))},
- learn:function(l){var a=C[l].learn;return head('Armor 3 Academy',a.h,a.intro)+story([step({i:'library',html:'<div class="empty"><strong>'+esc(a.state)+'</strong><p>'+esc(a.stateP)+'</p></div>'})].concat(a.topics.map(function(s){return step({i:s.i,html:'<span class="tag">'+esc(a.state)+'</span><h2>'+esc(s.h)+'</h2><p>'+esc(s.p)+'</p>'})})).concat([step({i:'play',html:'<h2>'+esc(a.vid_h)+'</h2><div class="video"><div>'+icon('play').replace('stroke="#0B3D2E"','stroke="#D2B46E"')+'<p>'+esc(a.vid)+'</p><p><a href="'+YT+'" target="_blank" rel="noopener">'+esc(a.vid_c)+' @Armor3Academy</a></p></div></div>'+fixed(l)})]))},
- workshops:function(l){var a=C[l].workshops;return head('Armor 3 Academy',a.h,a.intro)+story([step({i:'calendar',html:'<div class="empty"><strong>'+esc(a.empty_h)+'</strong><p>'+esc(a.empty)+'</p></div>'}),step({i:'people',html:'<h2>'+esc(a.fmt_h)+'</h2>'+ul(a.fmt)}),step({i:'mail',html:'<h2>'+esc(C[l].form.notify)+'</h2>'+form('notify',l)})])},
+ learn:function(l){var a=C[l].learn;return head('Armor 3 Academy',a.h,a.intro)+story([step({i:'library',html:'<div class="empty"><strong>'+esc(a.state)+'</strong><p>'+esc(a.stateP)+'</p></div>'})].concat(a.topics.map(function(s){return step({i:s.i,html:'<span class="tag">'+esc(a.soon)+'</span><h2>'+esc(s.h)+'</h2><p>'+esc(s.p)+'</p>'})})).concat([step({i:'play',html:'<h2>'+esc(a.vid_h)+'</h2><div class="video"><div>'+icon('play').replace('stroke="#0B3D2E"','stroke="#D2B46E"')+'<p>'+esc(a.vid)+'</p><p><a href="'+YT+'" target="_blank" rel="noopener">'+esc(a.vid_c)+' @Armor3Academy</a></p></div></div>'+fixed(l)})]))},
+ workshops:function(l){var a=C[l].workshops;return head('Armor 3 Academy',a.h,a.intro)+story([step({i:'calendar',html:'<div class="empty"><strong>'+esc(a.empty_h)+'</strong><p>'+esc(a.empty)+'</p></div>'}),step({i:'people',html:'<h2>'+esc(a.fmt_h)+'</h2>'+ul(a.fmt)}),step({i:'mail',html:'<h2>'+esc(a.notify_h)+'</h2>'+form('notify',l)})])},
  careers:function(l){var a=C[l].careers;return head('Armor 3 Academy',a.h,a.intro)+story(a.s.map(function(s){return step({i:s.i,html:'<h2>'+esc(s.h)+'</h2>'+(s.l?ul(s.l):'')+(s.form?form(s.form,l):'')})}))},
  partners:function(l){var a=C[l].partners;return head('Armor 3 Academy',a.h,a.intro)+story(a.s.map(function(s){return step({i:s.i,html:'<h2>'+esc(s.h)+'</h2>'+(s.l?ul(s.l):'')+(s.form?form(s.form,l):'')})}))},
  faq:function(l){var a=C[l].faq;return head('Armor 3 Academy',a.h,a.intro)+story([step({i:'question',html:a.q.map(function(q){return '<details><summary>'+esc(q[0])+'</summary><p>'+esc(q[1])+'</p></details>'}).join('')+fixed(l)})])},
@@ -513,8 +514,8 @@ var lastI=-1;
 function apply(i){if(!steps.length)return;var s=steps[i];steps.forEach(function(x,k){x.classList.toggle('on',k===i)});
  var build=+(s.dataset.build||0),ic=s.dataset.icon;var em=stageEm;if(!em)return;
  var e1=em.querySelector('.e1'),e2=em.querySelector('.e2'),e3=em.querySelector('.e3');
- if(build||!ic){var b=build||3;e1.style.opacity=1;e2.style.opacity=b>=2?1:0;e2.style.transform=b>=2?'scaleY(1)':'scaleY(.2)';e3.style.opacity=b>=3?1:0;e3.style.transform=b>=3?'translateY(0)':'translateY(14px)';em.style.opacity=1;stageIc.style.opacity=0}
- else{em.style.opacity=.06;e2.style.opacity=1;e3.style.opacity=1;if(i!==lastI){stageIc.style.opacity=0;setTimeout(function(){stageIc.innerHTML=icon(ic);stageIc.style.opacity=1},180)}}
+ if(build||!ic){em.classList.remove('dim');var b=build||3;e1.style.opacity=1;e2.style.opacity=b>=2?1:0;e2.style.transform=b>=2?'scaleY(1)':'scaleY(.2)';e3.style.opacity=b>=3?1:0;e3.style.transform=b>=3?'translateY(0)':'translateY(14px)';em.style.opacity=1;stageIc.style.opacity=0}
+ else{em.style.opacity=.06;em.classList.add('dim');e2.style.opacity=1;e3.style.opacity=1;if(i!==lastI){stageIc.style.opacity=0;setTimeout(function(){stageIc.innerHTML=icon(ic);stageIc.style.opacity=1},180)}}
  lastI=i}
 function onScroll(){document.body.classList.toggle('scrolled',scrollY>60);if(!steps.length)return;var mid=innerHeight*0.55,best=0,bd=1e9;steps.forEach(function(s,k){var r=s.getBoundingClientRect();var d=Math.abs((r.top+r.bottom)/2-mid);if(r.top<mid&&r.bottom>mid)d=0;if(d<bd){bd=d;best=k}});if(best!==lastI)apply(best)}
 addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);
