@@ -19,4 +19,3 @@ fernanda-2023.png https://commons.wikimedia.org/wiki/Special:FilePath/Fernanda_M
 fernanda-2015.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Fernanda_Montenegro_em_2015_(cropped).jpg?width=1600
 fernanda-atriz.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Atriz_Fernanda_Montenegro.jpg?width=1600
 itau-agencia-2024.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Ag%C3%AAncia_Ita%C3%BA_2024_Ara%C3%A7atuba.jpg?width=1600
-busca-info.json https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File:Fernanda_Montenegro_em_2023.png|File:Fernanda_Montenegro_em_2015_(cropped).jpg|File:Atriz_Fernanda_Montenegro.jpg|File:Ag%C3%AAncia_Ita%C3%BA_2024_Ara%C3%A7atuba.jpg&prop=imageinfo&iiprop=size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription

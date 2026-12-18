@@ -74,3 +74,10 @@ Conferir antes de escolher: assunto e molde dos últimos 14 dias não se repetem
 - Fotos (Commons): Sundar Pichai 2023, Lukasz Kobus/UE (CC BY 4.0, recorte sem a bandeira); laptop com busca, Panelxf (CC0); sede do Google, Anthony Quintano (CC BY 2.0); página do Google 2025 (dp); Pichai no I/O 2015, Maurizio Pesce (CC BY 2.0). Créditos na legenda.
 - Fontes: Tecnoblog 16/12/2026; blog do Google pt-BR 28/10/2026 (buscas 3x mais longas, "Patrocinado", Brasil ainda em 2026); Central de Ajuda do Google Ads 18826097 (Search, Shopping, PMax elegíveis sem criar nada; anúncio não influencia a resposta orgânica).
 - Post 6b23e355a7f72a59d6a6b035, 10 imagens, 19:07 UTC. Ferramenta nova: ferramentas/cav3_virada.py (capa do molde virada).
+
+## 2026-12-18 · 10º fim de ano da Fernanda Montenegro com o Itaú (NÃO agendado)
+- Assunto: filme de fim de ano do Itaú 2026, "Conversar é o que nos torna melhores" (estreia 15/12, Africa Creative), 10ª participação da Fernanda (desde 2015, fora em 2018 e 2019). Ponte: o assunto muda, a cara fica; consistência de rosto pra empresa pequena; a IA escreve, a conversa é do dono.
+- Tipo: notícia (propaganda/marca). Molde: virada-teste. Slide pra salvar: lista de 5 passos pra empresa ter um rosto (slide 6). Legenda abre com "Primeiro: siga" e fecha com "Quem é o rosto da sua empresa hoje?".
+- Fotos (Commons): Fernanda 2023 (Globoplay Novelas, CC BY 3.0), 2015 (Fernando Frazão/Agência Brasil) e 2003 (Antonio Milena/ABr), CC BY 3.0 BR; agência Itaú Araçatuba 2024 (Barão de Itararé, CC BY-SA 4.0). Créditos na legenda.
+- Fontes: Meio & Mensagem 18/12/2026 (histórico das 10 campanhas); Propmark 16/12/2026 (conceito, Alice, Juliana Cury CMO, pesquisa Fundação Itaú/Datafolha 23% e 30%).
+- HighLevel ligada à subconta igHEhwQraE8U6RuAsIoU: não agendado; imagens e legenda mandadas ao Ighor.

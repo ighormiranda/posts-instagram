@@ -1,0 +1,71 @@
+{
+ "id": "itau",
+ "telas": [
+  {
+   "cima": "Pela 10ª vez, o Itaú fechou o ano com o mesmo rosto.",
+   "baixo": "Mas, em 2026, o filme é sobre o que a IA não faz.",
+   "foto_cima": "terceiros/fernanda-2023.png",
+   "cy_cima": 0.25,
+   "foto_baixo": "terceiros/itau-agencia-2024.jpg",
+   "cy_baixo": 0.35,
+   "credito": "FOTOS: GLOBOPLAY NOVELAS (CC BY 3.0); BARÃO DE ITARARÉ (CC BY-SA 4.0)"
+  },
+  {
+   "cima": "Ela estreou em 2015, *como narradora.*",
+   "baixo": "Ficou fora em 2018 e 2019. *Desde 2020, não faltou mais.*",
+   "foto_cima": "terceiros/fernanda-2015.jpg",
+   "cy_cima": 0.25,
+   "foto_baixo": "terceiros/fernanda-atriz.jpg",
+   "cy_baixo": 0.15,
+   "credito": "Fotos: Fernando Frazão e Antonio Milena/Agência Brasil"
+  },
+  {
+   "cima": "Em 2026, ela contracena com Alice, *a menina das palavras difíceis.*",
+   "baixo": "O conceito: *conversar é o que nos torna melhores.*"
+  },
+  {
+   "cima": "Na pesquisa da Fundação Itaú com o Datafolha, *23% dizem que a IA já otimiza o tempo.*",
+   "baixo": "Desses, *30% conseguem ter mais lazer e descanso.*"
+  }
+ ],
+ "quebra": {
+  "blocos": [
+   "Dez anos com *o mesmo rosto.*",
+   "O tema troca todo ano: tempo, escolhas, esperança, respeito, IA. Quem fala, não. Segundo o Meio & Mensagem, desde 2020 a Fernanda está em todas as edições, e a de 2026 é a 10ª. *O assunto muda. A cara fica.*"
+  ],
+  "foto": "terceiros/fernanda-2015.jpg",
+  "cy": 0.3
+ },
+ "dev": [
+  {
+   "chapeu": "Salva essa lista",
+   "blocos": [
+    "Pra sua empresa ter *um rosto que o cliente lembra:*",
+    "Começa por aqui:"
+   ],
+   "itens": [
+    "*1.* Escolhe quem fala pela empresa e não troca.",
+    "*2.* Aparece no mesmo dia e horário toda semana.",
+    "*3.* Muda o assunto, mantém o jeito de falar.",
+    "*4.* Fecha o ano com um recado seu, além da promoção.",
+    "*5.* Pensa em anos, não em semanas."
+   ]
+  },
+  {
+   "chapeu": "O que a IA não faz por você",
+   "blocos": [
+    "A IA escreve. *Quem conversa é você.*",
+    "Ao Propmark, a CMO do Itaú, Juliana Cury, disse que as melhores decisões nascem da combinação entre intimidade, confiança e boas conversas. Os superagentes cuidam da pauta, do texto e da agenda. *A conversa com o cliente continua sendo sua.*"
+   ]
+  }
+ ],
+ "cta": null,
+ "leitura": {
+  "texto": "Empresa pequena costuma achar que consistência é coisa de banco com verba de TV. O Itaú, que pode trocar de estrela quando quiser, escolheu repetir. *Verba troca o elenco. A memória do cliente fica com quem volta.*",
+  "frase": "O assunto muda. *A cara fica.*"
+ },
+ "opiniao": "Dono de empresa que some do próprio perfil deixa a marca sem rosto. O cliente não guarda logo, guarda gente. *Aparece toda semana, e daqui a dez anos o rosto que ele lembra é o seu.*",
+ "convite": {
+  "texto": "Se você quer ser o rosto que o seu cliente lembra, me segue. Aqui eu mostro como aparecer toda semana *com a ajuda dos nossos superagentes,* mesmo sem tempo sobrando."
+ }
+}
