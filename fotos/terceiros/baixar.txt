@@ -15,7 +15,8 @@ google-busca-laptop.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Lapt
 google-sede-logo.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Google_Headquarters_Google_Logo_(52639793897).jpg?width=2000
 google-home-2025.png https://commons.wikimedia.org/wiki/Special:FilePath/Google_Homepage_in_2025.png?width=1919
 pichai-io2015.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Sundar_Pichai_at_Google_IO_2015.jpg?width=2400
-busca-fernanda-wp.json https://pt.wikipedia.org/w/api.php?action=query&format=json&titles=Fernanda_Montenegro|Ita%C3%BA_Unibanco&prop=images|pageimages&piprop=original&imlimit=80
-busca-fernanda2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:Fernanda_Montenegro_in_2010s&gcmtype=file&gcmlimit=80&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal
-busca-itau2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:Ita%C3%BA_Unibanco&gcmtype=file&gcmlimit=80&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal
-busca-fernanda-sub.json https://commons.wikimedia.org/w/api.php?action=query&format=json&list=categorymembers&cmtitle=Category:Fernanda_Montenegro&cmtype=subcat&cmlimit=50
+fernanda-2023.png https://commons.wikimedia.org/wiki/Special:FilePath/Fernanda_Montenegro_em_2023.png?width=1600
+fernanda-2015.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Fernanda_Montenegro_em_2015_(cropped).jpg?width=1600
+fernanda-atriz.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Atriz_Fernanda_Montenegro.jpg?width=1600
+itau-agencia-2024.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Ag%C3%AAncia_Ita%C3%BA_2024_Ara%C3%A7atuba.jpg?width=1600
+busca-info.json https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File:Fernanda_Montenegro_em_2023.png|File:Fernanda_Montenegro_em_2015_(cropped).jpg|File:Atriz_Fernanda_Montenegro.jpg|File:Ag%C3%AAncia_Ita%C3%BA_2024_Ara%C3%A7atuba.jpg&prop=imageinfo&iiprop=size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal|ImageDescription
