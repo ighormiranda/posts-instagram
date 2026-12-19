@@ -22,6 +22,4 @@ itau-agencia-2024.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Ag%C3%
 vivo-loja-botafogo.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Loja_da_Vivo,_no_Botafogo_Praia_Shopping.jpg?width=2000
 vivo-loja.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Loja_da_operadora_Vivo.jpg?width=1600
 vivo-filial-bh.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Filial_da_Vivo,_em_Belo_Horizonte_(05_03_2009).jpg?width=2048
-busca-com1.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrsearch=comerciante%20balc%C3%A3o%20loja%20filetype:bitmap&gsrlimit=40&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal
-busca-com2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:Shopkeepers_in_Mexico&gcmtype=file&gcmlimit=60&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal
-busca-com3.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrsearch=small%20business%20owner%20laptop%20filetype:bitmap&gsrlimit=40&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal
+comerciante-livraria.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Librer%C3%ADa_de_lance_en_M%C3%A9xico_DF.jpg?width=1743
