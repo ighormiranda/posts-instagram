@@ -1,0 +1,71 @@
+{
+ "id": "vivo",
+ "telas": [
+  {
+   "cima": "A Vivo lançou 5 agentes de IA pra pequena empresa.",
+   "baixo": "Mas mais da metade das pequenas ainda só testa IA.",
+   "foto_cima": "terceiros/vivo-filial-bh.jpg",
+   "cy_cima": 0.35,
+   "foto_baixo": "terceiros/comerciante-livraria.jpg",
+   "cy_baixo": 0.35,
+   "credito": "FOTOS: ANDREVRUAS (CC BY 3.0); ENEAS DE TROYA (CC BY 2.0)"
+  },
+  {
+   "cima": "Conteúdo pra redes, anúncio, proposta, tarefas *e fluxo de caixa.*",
+   "baixo": "Vêm com o Gemini do Google, *a partir de R$ 90 por mês.*",
+   "foto_cima": "terceiros/vivo-loja-botafogo.jpg",
+   "cy_cima": 0.4,
+   "foto_baixo": "terceiros/vivo-loja.jpg",
+   "cy_baixo": 0.75,
+   "credito": "Fotos: Eduardo P (CC BY-SA 3.0)"
+  },
+  {
+   "cima": "Numa pesquisa com cerca de mil pequenas empresas, *24% usam IA todo dia.*",
+   "baixo": "Outras *53% só testam ou usam de vez em quando.*"
+  },
+  {
+   "cima": "A ferramenta chegou. *O hábito, ainda não.*",
+   "baixo": "E agente que ninguém usa *vira mais um aplicativo parado.*"
+  }
+ ],
+ "quebra": {
+  "blocos": [
+   "O que falta na pequena empresa *é rotina, mais que ferramenta.*",
+   "Segundo a pesquisa do Vivo ID, feita entre maio e novembro, menos de um quarto das micro e pequenas usa IA de forma integrada ao dia a dia. A maioria abriu, testou e ficou no de vez em quando. *O pulo é tirar a IA do teste e pôr numa tarefa fixa.*"
+  ],
+  "foto": "terceiros/comerciante-livraria.jpg",
+  "cy": 0.4
+ },
+ "dev": [
+  {
+   "chapeu": "Salva esse passo a passo",
+   "blocos": [
+    "Do teste *pro dia a dia:*",
+    "Uma tarefa por vez:"
+   ],
+   "itens": [
+    "*1.* Escolhe uma tarefa que se repete toda semana.",
+    "*2.* Escreve o passo a passo dela como se fosse pra um funcionário novo.",
+    "*3.* Entrega pro agente e confere as três primeiras entregas.",
+    "*4.* Marca na agenda o dia em que o agente roda.",
+    "*5.* Só depois parte pra próxima tarefa."
+   ]
+  },
+  {
+   "chapeu": "Por onde começar",
+   "blocos": [
+    "A lista da Vivo *é um bom mapa.*",
+    "Conteúdo, anúncio, proposta, tarefas e caixa foram as cinco frentes que a operadora escolheu pra começar. Pra muito dono, conteúdo pra redes é a que mais toma tempo e a primeira que some quando a semana aperta. *Começa por ela.*"
+   ]
+  }
+ ],
+ "cta": null,
+ "leitura": {
+  "texto": "Ferramenta de IA virou brinde de operadora. A diferença agora está em quem transforma o teste em rotina. *Quem usa toda semana sai na frente de quem só tem a assinatura.*",
+  "frase": "IA que você só testa *é academia que você só paga.*"
+ },
+ "opiniao": "Antes de instalar mais um aplicativo, usa bem o que já tem. Uma tarefa, toda semana, do mesmo jeito. *Em poucas semanas, o agente entrega e você só confere.*",
+ "convite": {
+  "texto": "Se você quer tirar a IA do teste e pôr pra trabalhar na sua empresa, me segue. Aqui eu mostro como *com a ajuda dos nossos superagentes,* uma tarefa por vez."
+ }
+}

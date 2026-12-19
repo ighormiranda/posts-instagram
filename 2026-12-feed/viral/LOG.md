@@ -81,3 +81,9 @@ Conferir antes de escolher: assunto e molde dos últimos 14 dias não se repetem
 - Fotos (Commons): Fernanda 2023 (Globoplay Novelas, CC BY 3.0), 2015 (Fernando Frazão/Agência Brasil) e 2003 (Antonio Milena/ABr), CC BY 3.0 BR; agência Itaú Araçatuba 2024 (Barão de Itararé, CC BY-SA 4.0). Créditos na legenda.
 - Fontes: Meio & Mensagem 18/12/2026 (histórico das 10 campanhas); Propmark 16/12/2026 (conceito, Alice, Juliana Cury CMO, pesquisa Fundação Itaú/Datafolha 23% e 30%).
 - HighLevel estava na subconta igHEhwQraE8U6RuAsIoU; o Ighor reconectou na Liga às 11h32 e o post foi agendado (6b2543fab5daeae0c51ed1fc, 19:07 UTC).
+
+## 2026-12-19 · Vivo lança agentes de IA pra PME (NÃO agendado)
+- Molde: virada-teste (dia 3 de 3). Capa: "A Vivo lançou 5 agentes de IA pra pequena empresa." / "Mas mais da metade das pequenas ainda só testa IA."
+- Fonte: Teletime 18/12/2026 (Hub de Agentes Vivo + Google; pesquisa Vivo ID, ~mil MPEs: 24% usam IA todo dia, 53% testam ou usam às vezes).
+- Fotos: Andrevruas (CC BY 3.0), Eneas De Troya (CC BY 2.0), Eduardo P (CC BY-SA 3.0), Commons.
+- HighLevel ligada à subconta igHEhwQraE8U6RuAsIoU (get-posts LOCATION_NOT_AUTHORIZED): imagens e legenda mandadas ao Ighor (project-files/instagram-ighor/viral-2026-12-19/).
