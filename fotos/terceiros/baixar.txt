@@ -19,6 +19,9 @@ fernanda-2023.png https://commons.wikimedia.org/wiki/Special:FilePath/Fernanda_M
 fernanda-2015.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Fernanda_Montenegro_em_2015_(cropped).jpg?width=1600
 fernanda-atriz.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Atriz_Fernanda_Montenegro.jpg?width=1600
 itau-agencia-2024.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Ag%C3%AAncia_Ita%C3%BA_2024_Ara%C3%A7atuba.jpg?width=1600
-busca-vivo.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:Vivo_(telecommunications)&gcmtype=file&gcmlimit=80&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal
-busca-gemini.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:Google_Gemini&gcmtype=file&gcmlimit=80&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal
-busca-loja.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:Shops_in_S%C3%A3o_Paulo_(city)&gcmtype=file&gcmlimit=80&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal
+vivo-loja-botafogo.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Loja_da_Vivo,_no_Botafogo_Praia_Shopping.jpg?width=2000
+vivo-loja.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Loja_da_operadora_Vivo.jpg?width=1600
+vivo-filial-bh.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Filial_da_Vivo,_em_Belo_Horizonte_(05_03_2009).jpg?width=2048
+busca-com1.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrsearch=comerciante%20balc%C3%A3o%20loja%20filetype:bitmap&gsrlimit=40&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal
+busca-com2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:Shopkeepers_in_Mexico&gcmtype=file&gcmlimit=60&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal
+busca-com3.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrsearch=small%20business%20owner%20laptop%20filetype:bitmap&gsrlimit=40&prop=imageinfo&iiprop=url|size|extmetadata&iiextmetadatafilter=LicenseShortName|Artist|DateTimeOriginal
