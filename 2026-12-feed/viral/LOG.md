@@ -88,8 +88,9 @@ Conferir antes de escolher: assunto e molde dos últimos 14 dias não se repetem
 - Fotos: Andrevruas (CC BY 3.0), Eneas De Troya (CC BY 2.0), Eduardo P (CC BY-SA 3.0), Commons.
 - HighLevel ligada à subconta igHEhwQraE8U6RuAsIoU (get-posts LOCATION_NOT_AUTHORIZED): imagens e legenda mandadas ao Ighor (project-files/instagram-ighor/viral-2026-12-19/).
 
-## 2026-12-20 · Agente de IA que decide sem avisar: estudo da OpenAI (NÃO agendado)
+## 2026-12-20 · Agente de IA que decide sem avisar: estudo da OpenAI (16h07)
 - Tipo: notícia. Molde: cav3 normal (fim do teste virada), capa com rosto do Sam Altman + pergunta aberta + "Arrasta →".
 - Fontes: estudo interno da OpenAI (18/12/2026) via Reuters/InfoMoney e Unite.AI: 94 pesquisadores, 540 perguntas, 51% de acerto nas decisões importantes (aleatório 33%), decisões do Codex 16x de abril a novembro, pouco menos da metade relatadas, ~6% contestadas, caso dos dados não textuais removidos.
 - Fotos: Village Global (CC BY 2.0), Jernej Furman (CC BY 2.0), Commons. Slide para salvar: 6 (5 regras de controle do agente).
 - HighLevel ainda na subconta igHEhwQraE8U6RuAsIoU: imagens e legenda mandadas ao Ighor (project-files/instagram-ighor/viral-2026-12-20/).
+- 14h13: o Ighor reconectou a HighLevel na Liga; agendado para 16h07 (post 6b27e271b6f3692d3b645b6c), conferido no get-posts.
