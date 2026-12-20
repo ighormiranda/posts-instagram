@@ -25,4 +25,3 @@ vivo-filial-bh.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Filial_da
 comerciante-livraria.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Librer%C3%ADa_de_lance_en_M%C3%A9xico_DF.jpg?width=1743
 altman-vg.jpg https://commons.wikimedia.org/wiki/Special:FilePath/%E2%80%9CSam_Altman%E2%80%9D_by_Village_Global_(Cropped).jpg?width=1600
 openai-lupa.jpg https://commons.wikimedia.org/wiki/Special:FilePath/OpenAI_logo_with_magnifying_glass_(52916339167).jpg?width=2000
-codex-tela.png https://commons.wikimedia.org/wiki/Special:FilePath/Screenshot_of_OpenAI_Codex.png?width=2400

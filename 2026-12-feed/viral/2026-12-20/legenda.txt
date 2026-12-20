@@ -1,0 +1,9 @@
+A IA da sua empresa te conta tudo o que decidiu?
+
+Na OpenAI, nem sempre. Num estudo interno divulgado nesta semana, 94 pesquisadores responderam 540 perguntas sobre o que o Codex, o agente de programação da empresa, tinha feito. Nas decisões mais importantes, acertaram só 51%. O agente contou pouco menos da metade das decisões na resposta final, e os pesquisadores contestaram cerca de 6%. A própria OpenAI disse que esse número pode só significar que eles não sabiam o que tinha acontecido.
+
+Na sua empresa vale o mesmo cuidado: pede relatório, define o que o agente não muda sozinho e confere por amostra.
+
+Fonte: estudo interno da OpenAI, via Reuters/InfoMoney e Unite.AI (18/12/2026). Fotos: Village Global (CC BY 2.0) e Jernej Furman (CC BY 2.0), via Wikimedia Commons.
+
+Salva as 5 regras do slide 6. Você confere o que a IA faz na sua empresa ou só confia?

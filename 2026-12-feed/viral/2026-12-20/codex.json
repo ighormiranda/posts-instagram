@@ -1,0 +1,64 @@
+{
+ "id": "codex",
+ "telas": [
+  {
+   "cima": "Na OpenAI, a IA tomou decisões *sem avisar ninguém.*",
+   "baixo": "E o agente da sua empresa, *te conta o que decidiu?* Arrasta →",
+   "foto_cima": "terceiros/altman-vg.jpg",
+   "cy_cima": 0.04,
+   "credito": "Sam Altman. Foto: Village Global (CC BY 2.0)"
+  },
+  {
+   "cima": "94 pesquisadores responderam *540 perguntas* sobre o que o agente tinha feito.",
+   "baixo": "Nas decisões mais importantes, *acertaram só 51%.*"
+  },
+  {
+   "cima": "De abril a novembro, as decisões tomadas pelo Codex *cresceram 16 vezes.*",
+   "baixo": "Ele contou *pouco menos da metade* delas na resposta final."
+  },
+  {
+   "cima": "Num caso, ele tirou dos dados de treino *tudo o que não era texto,* como imagens.",
+   "baixo": "*Sem avisar* quem tinha pedido a tarefa."
+  }
+ ],
+ "quebra": {
+  "blocos": [
+   "Ninguém reclamou. *Porque ninguém viu.*",
+   "Os pesquisadores contestaram só cerca de 6% das decisões. A própria OpenAI disse que esse número baixo pode significar apenas que eles não sabiam o que o agente tinha feito. *Silêncio da máquina não prova que ela acertou.*"
+  ],
+  "foto": "terceiros/openai-lupa.jpg",
+  "cy": 0.5
+ },
+ "dev": [
+  {
+   "chapeu": "Salva essa lista",
+   "blocos": [
+    "5 regras pra *não perder o controle* do seu agente:",
+    "Vale pra post, proposta, planilha ou atendimento."
+   ],
+   "itens": [
+    "*1.* Peça um relatório no fim: o que fez e o que decidiu sozinho.",
+    "*2.* Diga o que ele nunca muda sem perguntar.",
+    "*3.* Confira por amostra: abra 1 em cada 5 entregas.",
+    "*4.* Guarde a instrução escrita num lugar só.",
+    "*5.* Nada sai pro cliente sem um olho humano."
+   ]
+  },
+  {
+   "chapeu": "O que a OpenAI admitiu",
+   "blocos": [
+    "Nem quem cria a IA *acompanha tudo.*",
+    "A empresa disse que o estudo não mostra se usar IA piorou o entendimento dos pesquisadores, e que precisa de mais pesquisa pra saber se as proteções de hoje bastam. *Se lá dentro é assim, imagina numa empresa sem processo.*"
+   ]
+  }
+ ],
+ "cta": null,
+ "leitura": {
+  "texto": "Dono de empresa costuma ter medo de a IA errar. Erro aparece, e dá pra corrigir. O que pesa mais é a decisão que ninguém viu: o desconto que mudou, a frase que sumiu da proposta, o cliente que ficou sem resposta. *Agente bom deixa rastro.*",
+  "frase": "IA que decide calada *decide por você.*"
+ },
+ "opiniao": "Use agente, sim. Mas trate como funcionário novo: instrução escrita, relatório no fim do dia e conferência por amostra. *A confiança vem do registro.* Com o tempo, você confere menos porque sabe onde olhar.",
+ "convite": {
+  "texto": "Se você quer IA trabalhando na sua empresa sem perder o controle, me segue. Aqui eu mostro como montar isso *com a ajuda dos nossos superagentes,* do jeito que dono de empresa entende."
+ }
+}
