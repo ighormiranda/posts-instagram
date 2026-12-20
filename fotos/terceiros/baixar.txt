@@ -23,3 +23,5 @@ vivo-loja-botafogo.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Loja_
 vivo-loja.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Loja_da_operadora_Vivo.jpg?width=1600
 vivo-filial-bh.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Filial_da_Vivo,_em_Belo_Horizonte_(05_03_2009).jpg?width=2048
 comerciante-livraria.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Librer%C3%ADa_de_lance_en_M%C3%A9xico_DF.jpg?width=1743
+busca-altman.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:Sam_Altman&gcmtype=file&gcmlimit=50&prop=imageinfo&iiprop=extmetadata|size&iiextmetadatafilter=LicenseShortName|Artist
+busca-openai.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:OpenAI&gcmtype=file&gcmlimit=50&prop=imageinfo&iiprop=extmetadata|size&iiextmetadatafilter=LicenseShortName|Artist
