@@ -99,3 +99,4 @@ Conferir antes de escolher: assunto e molde dos últimos 14 dias não se repetem
 - Tipo: notícia/útil. Molde: cav3 normal, capa com rosto do Adam Mosseri + "Arrasta →".
 - Fontes: TechCrunch 02/12/2026 (regra: conteúdo realista de IA sem aviso perde recomendação; reincidente sai das recomendações; arte estilizada e pequenos ajustes ficam de fora; recurso por revisão) e Exame 21/12/2026 (rótulo "Informações sobre IA", metadados C2PA/IPTC, sem botão pra remover, aviso não é punição).
 - Fotos: Anthony Quintano (CC BY 2.0), Santeri Viinamäki (CC BY-SA 4.0), Commons. Slide para salvar: 6 (checklist de 5 pontos).
+- Agendado: post 6b2928e4f73b507730fa673f, 16h07.
