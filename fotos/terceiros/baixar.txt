@@ -25,5 +25,5 @@ vivo-filial-bh.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Filial_da
 comerciante-livraria.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Librer%C3%ADa_de_lance_en_M%C3%A9xico_DF.jpg?width=1743
 altman-vg.jpg https://commons.wikimedia.org/wiki/Special:FilePath/%E2%80%9CSam_Altman%E2%80%9D_by_Village_Global_(Cropped).jpg?width=1600
 openai-lupa.jpg https://commons.wikimedia.org/wiki/Special:FilePath/OpenAI_logo_with_magnifying_glass_(52916339167).jpg?width=2000
-busca-mosseri.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:Adam_Mosseri&gcmtype=file&gcmlimit=50&prop=imageinfo&iiprop=extmetadata|size&iiextmetadatafilter=LicenseShortName|Artist
-busca-instagram.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:Instagram&gcmtype=file&gcmlimit=80&prop=imageinfo&iiprop=extmetadata|size&iiextmetadatafilter=LicenseShortName|Artist
+mosseri.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Head_of_Instagram_Adam_Mosseri_META_(52321290009)_(cropped).jpg?width=1600
+instagram-celular.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Instagram_app_on_smartphone.jpg?width=2000
