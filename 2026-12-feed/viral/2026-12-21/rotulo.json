@@ -1,0 +1,64 @@
+{
+ "id": "rotulo",
+ "telas": [
+  {
+   "cima": "O Instagram mudou a regra pra post *feito com IA.*",
+   "baixo": "E o seu pode estar *sumindo pra quem não te segue.* Arrasta →",
+   "foto_cima": "terceiros/mosseri.jpg",
+   "cy_cima": 0.2,
+   "credito": "Adam Mosseri, chefe do Instagram. Foto: Anthony Quintano (CC BY 2.0)"
+  },
+  {
+   "cima": "Pela regra anunciada em 2 de dezembro, imagem realista de IA *precisa de aviso.*",
+   "baixo": "Sem o aviso, ela pode *sair das recomendações.*"
+  },
+  {
+   "cima": "Perfil que repete o erro *pode sair inteiro* das recomendações.",
+   "baixo": "E é na recomendação que *quem não te segue* te encontra."
+  },
+  {
+   "cima": "O aviso pode aparecer *até sem você marcar.*",
+   "baixo": "A Meta lê os *dados escondidos* dentro do arquivo."
+  }
+ ],
+ "quebra": {
+  "blocos": [
+   "O que pesa é *parecer foto de verdade.*",
+   "Segundo a Meta, precisa de aviso o conteúdo que pode ser confundido com uma foto autêntica. Desenho, ilustração e arte claramente estilizada ficam de fora, assim como pequenos ajustes feitos com IA. *O problema é a imagem falsa que passa por real.*"
+  ],
+  "foto": "terceiros/instagram-celular.jpg",
+  "cy": 0.5
+ },
+ "dev": [
+  {
+   "chapeu": "Salva esse checklist",
+   "blocos": [
+    "Antes de postar *imagem feita com IA:*",
+    "Confere estes 5 pontos."
+   ],
+   "itens": [
+    "*1.* Parece foto de verdade? Marca o aviso de IA.",
+    "*2.* É desenho ou arte estilizada? Não precisa.",
+    "*3.* Ajuste pequeno não precisa, mas o app pode marcar sozinho.",
+    "*4.* Aviso errado? Pede revisão no próprio app.",
+    "*5.* Na dúvida, avisa. O aviso não é punição."
+   ]
+  },
+  {
+   "chapeu": "Se o post já saiu",
+   "blocos": [
+    "Post publicado *não tem botão pra tirar o aviso.*",
+    "Se ele entrou sozinho, a Meta não oferece ferramenta pra remover. Se estiver errado, dá pra pedir revisão pelo app. Pra voltar a ser recomendado, o caminho é declarar o uso de IA ou pedir essa revisão. *Marcar antes sai mais barato do que explicar depois.*"
+   ]
+  }
+ ],
+ "cta": null,
+ "leitura": {
+  "texto": "Muito dono de empresa começou a usar IA pra fazer foto de produto, de equipe, de ambiente. Economiza e fica bonito. Só que o cliente que descobre uma foto falsa sem aviso perde a confiança junto. *O aviso protege o alcance e a reputação.*",
+  "frase": "Foto de IA sem aviso *cobra juros na confiança.*"
+ },
+ "opiniao": "Use IA pra produzir mais, sim. Mas guarde a foto real pro que precisa ser real: seu rosto, sua equipe, seu produto. *IA ajuda na ideia, no texto e na arte.* A prova do seu negócio continua sendo a câmera.",
+ "convite": {
+  "texto": "Se você posta com IA e quer crescer sem tropeçar nas regras do Instagram, me segue. Aqui eu mostro como fazer isso *com a ajuda dos nossos superagentes,* sem perder alcance."
+ }
+}

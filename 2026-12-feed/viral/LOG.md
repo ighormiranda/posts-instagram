@@ -94,3 +94,8 @@ Conferir antes de escolher: assunto e molde dos últimos 14 dias não se repetem
 - Fotos: Village Global (CC BY 2.0), Jernej Furman (CC BY 2.0), Commons. Slide para salvar: 6 (5 regras de controle do agente).
 - HighLevel ainda na subconta igHEhwQraE8U6RuAsIoU: imagens e legenda mandadas ao Ighor (project-files/instagram-ighor/viral-2026-12-20/).
 - 14h13: o Ighor reconectou a HighLevel na Liga; agendado para 16h07 (post 6b27e271b6f3692d3b645b6c), conferido no get-posts.
+
+## 2026-12-21 · Post feito com IA perdendo alcance: regra nova da Meta (16h07)
+- Tipo: notícia/útil. Molde: cav3 normal, capa com rosto do Adam Mosseri + "Arrasta →".
+- Fontes: TechCrunch 02/12/2026 (regra: conteúdo realista de IA sem aviso perde recomendação; reincidente sai das recomendações; arte estilizada e pequenos ajustes ficam de fora; recurso por revisão) e Exame 21/12/2026 (rótulo "Informações sobre IA", metadados C2PA/IPTC, sem botão pra remover, aviso não é punição).
+- Fotos: Anthony Quintano (CC BY 2.0), Santeri Viinamäki (CC BY-SA 4.0), Commons. Slide para salvar: 6 (checklist de 5 pontos).
