@@ -285,6 +285,9 @@ body.hp #prog{opacity:1}
  .open.home::after{background:linear-gradient(0deg,#07050B 44%,#07050Be6 54%,#07050B00 74%)}
  .open.home h1{font-size:clamp(44px,13vw,64px)}
  .sv .pr strong{font-size:26px}.sv b{font-size:27px}}
+@media(min-width:561px) and (max-width:820px){.open.home .bg{height:64svh;background-size:auto 100%;background-position:100% 0}
+ .open:not(.home):not(.duoopen):not(.contain) .bg{inset:62px 0 0;background-image:var(--lp);background-position:82% 0;background-size:cover;transform:none}
+ .open:not(.home):not(.duoopen)::after{background:linear-gradient(0deg,#07050B 12%,#07050Bcc 46%,#07050B00 76%)}}
 /* pains */
 .pains{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px;margin-top:34px}
 .pain{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:center;padding:16px;border-radius:16px;background:linear-gradient(135deg,rgba(var(--prgb),.14),rgba(255,255,255,.02));border:1px solid rgba(var(--prgb),.35);text-decoration:none;transition:transform .3s,box-shadow .3s}
