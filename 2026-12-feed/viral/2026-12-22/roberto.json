@@ -1,0 +1,64 @@
+{
+ "id": "roberto",
+ "telas": [
+  {
+   "cima": "Todo fim de ano, ele marca *o mesmo encontro com o Brasil.*",
+   "baixo": "E a sua empresa, *o cliente sabe quando ela aparece?* Arrasta →",
+   "foto_cima": "terceiros/roberto-carlos.jpg",
+   "cy_cima": 0.22,
+   "credito": "Foto: Cipriano1976 (CC BY-SA 4.0)"
+  },
+  {
+   "cima": "O especial do Roberto Carlos estreou na Globo *em 1974.*",
+   "baixo": "Em mais de 50 anos, só *2 ficaram sem especial inédito.*"
+  },
+  {
+   "cima": "Mesmo mês, mesma emissora, *mesmo encontro marcado.*",
+   "baixo": "Nesta quarta (23), vai ao ar *mais uma edição.*"
+  },
+  {
+   "cima": "Só que o show *nunca ficou parado no tempo.*",
+   "baixo": "Ele já chamou *Anitta, Ludmilla e Jennifer Lopez.*"
+  }
+ ],
+ "quebra": {
+  "blocos": [
+   "O formato fica. *Os convidados mudam.*",
+   "Em 2006, o MC Leozinho levou o funk pro especial. Em 2013 veio a Anitta, em 2015 a Ludmilla, em 2016 a Jennifer Lopez e em 2024 o Andrea Bocelli. *O público antigo ganha o encontro de sempre, e o público novo ganha um motivo pra chegar.*"
+  ],
+  "foto": "terceiros/roberto-carlos-2.jpg",
+  "cy": 0.3
+ },
+ "dev": [
+  {
+   "chapeu": "Salva esse passo a passo",
+   "blocos": [
+    "Como criar o *seu encontro marcado:*",
+    "Vale pra post, live, e-mail ou evento."
+   ],
+   "itens": [
+    "*1.* Escolha um dia e um horário fixos.",
+    "*2.* Repita o mesmo formato, pra pessoa saber o que vem.",
+    "*3.* De tempos em tempos, traga um convidado novo.",
+    "*4.* Avise antes, como a Globo avisa a data.",
+    "*5.* Se precisar pular, explique e volte."
+   ]
+  },
+  {
+   "chapeu": "Por que funciona",
+   "blocos": [
+    "Quem aparece sempre *vira hábito do cliente.*",
+    "O especial virou parte do fim de ano de muita família: a data chega e a TV já está ligada. Empresa que aparece com hora marcada ganha o mesmo lugar na rotina de quem compra. *Quem some e volta quando quer precisa reconquistar a atenção toda vez.*"
+   ]
+  }
+ ],
+ "cta": null,
+ "leitura": {
+  "texto": "Muito dono de empresa posta quando sobra tempo. Numa semana aparece todo dia, depois some um mês. O cliente não sabe quando te encontrar e esquece. *Presença é compromisso marcado na agenda dos outros.*",
+  "frase": "Constância cria plateia. *Novidade traz gente nova pra ela.*"
+ },
+ "opiniao": "Escolha hoje o encontro fixo da sua empresa e coloque na agenda como reunião com cliente. *Com um processo simples, dá pra manter o ritmo até na semana mais corrida.* O que não pode é depender de inspiração.",
+ "convite": {
+  "texto": "Se você quer que a sua empresa vire encontro marcado pro seu cliente, me segue. Aqui eu mostro como manter a constância *com a ajuda dos nossos superagentes,* sem viver de inspiração."
+ }
+}

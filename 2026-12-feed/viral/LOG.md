@@ -100,3 +100,9 @@ Conferir antes de escolher: assunto e molde dos últimos 14 dias não se repetem
 - Fontes: TechCrunch 02/12/2026 (regra: conteúdo realista de IA sem aviso perde recomendação; reincidente sai das recomendações; arte estilizada e pequenos ajustes ficam de fora; recurso por revisão) e Exame 21/12/2026 (rótulo "Informações sobre IA", metadados C2PA/IPTC, sem botão pra remover, aviso não é punição).
 - Fotos: Anthony Quintano (CC BY 2.0), Santeri Viinamäki (CC BY-SA 4.0), Commons. Slide para salvar: 6 (checklist de 5 pontos).
 - Agendado: post 6b2928e4f73b507730fa673f, 16h07.
+
+## 2026-12-22 · Roberto Carlos: o mesmo encontro marcado desde 1974 (NÃO agendado)
+- Tipo: história de famoso + lição (constância e convidados novos). Molde: cav3 normal, capa com rosto + "Arrasta →".
+- Fontes: BBC News Brasil via O Povo 23/12/2025 (estreia 1974; 1999 e 2020 sem especial inédito; Leozinho 2006, Anitta 2013, Ludmilla 2015, J.Lo 2016, Bocelli 2024); NC News 30/10/2026 e DCI 28/11/2026 (especial 2026 vai ao ar em 23/12).
+- Fotos: Cipriano1976 (CC BY-SA 4.0), Commons. Slide para salvar: 6 (encontro marcado em 5 passos).
+- HighLevel ligada à subconta JUFszABBnjTP0anoLpKD: imagens e legenda mandadas ao Ighor (project-files/instagram-ighor/viral-2026-12-22/).
