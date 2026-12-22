@@ -1,0 +1,163 @@
+#!/usr/bin/env python3
+"""Gera liga-site/ a partir de ferramentas/site-liga/index.html.
+
+O código do site mora em index.html (uma página só). Este script abre cada endereço
+no Chrome, grava o conteúdo já pronto dentro do HTML (para o Google e as IAs lerem
+sem JavaScript) e escreve título, descrição, dados estruturados e sitemap.
+
+Uso: python3 ferramentas/site-liga/build.py [--data AAAA-MM-DD]
+Precisa de: node + playwright e /usr/bin/google-chrome.
+"""
+import argparse, datetime, functools, html, http.server, json, pathlib, re, subprocess, threading
+
+AQUI = pathlib.Path(__file__).resolve().parent
+SITE = AQUI.parent.parent / 'liga-site'
+BASE = 'https://ligadomarketing.com'
+PIXEL = "<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','366192342438521');fbq('track','PageView');</script>"
+SERVICO = {
+    'mare-alta': ('Presença 365: posts no Instagram todo dia', 'Gestão de mídia social', [('Marola', 1200), ('Pororoca', 1800), ('Tsunami', 2400)]),
+    'barao-do-roi': ('Gestão de tráfego pago', 'Tráfego pago (Meta Ads e Google Ads)', [('Gestão mensal', 3000)]),
+    'shine-e-shadow': ('SEO e GEO', 'SEO e GEO (otimização para Google e IAs)', [('SEO', 3000), ('GEO', 3000), ('SEO e GEO juntos', 5000)]),
+}
+
+ORG = {'@type': 'ProfessionalService', '@id': BASE + '/#org', 'name': 'Liga do Marketing', 'url': BASE + '/',
+       'logo': BASE + '/logo-liga.svg', 'image': BASE + '/img/og-liga.jpg', 'email': 'adm@ligadomarketing.com',
+       'telephone': '+55 21 99886-7022', 'priceRange': 'R$ 1.200 a R$ 5.000',
+       'address': {'@type': 'PostalAddress', 'addressLocality': 'Niterói', 'addressRegion': 'RJ', 'addressCountry': 'BR'},
+       'areaServed': [{'@type': 'Country', 'name': 'Brasil'}, {'@type': 'Country', 'name': 'Estados Unidos'}],
+       'sameAs': ['https://instagram.com/o.ighormiranda'], 'founder': {'@id': BASE + '/ighor-miranda/#ighor'}, 'knowsLanguage': 'pt-BR',
+       'description': 'Agência de marketing com superagentes de IA: Instagram todo dia (Presença 365), tráfego pago, SEO e GEO.'}
+PESSOA = {'@type': 'Person', '@id': BASE + '/ighor-miranda/#ighor', 'name': 'Ighor Miranda',
+          'jobTitle': 'Fundador da Liga do Marketing e líder dos superagentes', 'worksFor': {'@id': BASE + '/#org'},
+          'sameAs': ['https://instagram.com/o.ighormiranda'], 'url': BASE + '/ighor-miranda/'}
+SITEJ = {'@type': 'WebSite', '@id': BASE + '/#site', 'url': BASE + '/', 'name': 'Liga do Marketing', 'inLanguage': 'pt-BR',
+         'publisher': {'@id': BASE + '/#org'}}
+
+CAPTURA = r"""
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox']});
+const base=process.argv[2],slugs=JSON.parse(process.argv[3]);
+const out=await Promise.all(slugs.map(async s=>{const c=await b.newContext({viewport:{width:1280,height:800},reducedMotion:'reduce'});const p=await c.newPage();
+ const er=[];p.on('pageerror',e=>er.push(e.message));
+ await p.route(u=>!u.href.startsWith(base),r=>r.abort());
+ await p.addInitScript(()=>{window.__PATHMODE=1;window.__PRERENDER=1;window.__TESTE=1});
+ await p.goto(base+'/'+(s?s+'/':''),{waitUntil:'load'});
+ const d=await p.evaluate(()=>{const a=document.getElementById('app').cloneNode(true);a.querySelectorAll('canvas').forEach(c=>{c.removeAttribute('width');c.removeAttribute('height')});
+  return {app:a.innerHTML,title:document.title,desc:document.querySelector('meta[name=description]').content,svc:window.__SVC}});
+ if(er.length)throw new Error(s+': '+er.join('|'));return [s,d]}));
+await b.close();process.stdout.write(JSON.stringify(out))})().catch(e=>{console.error(e);process.exit(1)});
+"""
+
+
+class Servidor(http.server.SimpleHTTPRequestHandler):
+    """/img vem de liga-site; qualquer outro caminho devolve o index.html de origem."""
+    def log_message(self, *a): pass
+    def translate_path(self, p):
+        p = p.split('?')[0]
+        return str(SITE / p.lstrip('/')) if p.startswith('/img/') else str(AQUI / 'index.html')
+
+
+def faq(itens):
+    return {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in itens]}
+
+
+SUPER = r"""
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox']});const p=await (await b.newContext({reducedMotion:'reduce'})).newPage();
+const er=[];p.on('pageerror',e=>er.push(e.message));await p.route(/^http/,r=>r.abort());await p.addInitScript(()=>{window.__TESTE=1});await p.goto('file://'+process.argv[2]);
+const d=await p.evaluate(()=>({faq:window.__FAQ,b:Object.fromEntries(['cast','fr','steps','team','av','ex','plans','faq'].map(i=>[i,document.getElementById(i).innerHTML]))}));
+await b.close();if(er.length)throw new Error(er.join('|'));process.stdout.write(JSON.stringify(d))})().catch(e=>{console.error(e);process.exit(1)});
+"""
+
+
+def superagentes():
+    """superagentes.ligadomarketing.com: mesma ideia, uma página só."""
+    fonte = AQUI / 'superagentes.html'
+    r = subprocess.run(['node', '-', str(fonte)], input=SUPER, capture_output=True, text=True)
+    if r.returncode: raise SystemExit(r.stderr)
+    d = json.loads(r.stdout)
+    p = fonte.read_text()
+    for i, h in d['b'].items():
+        p, n = re.subn(rf'(<div[^>]*id="{i}"[^>]*>)</div>', lambda m: m.group(1) + h + '</div>', p, count=1)
+        assert n == 1, i
+    url = 'https://superagentes.ligadomarketing.com/'
+    t = html.escape(re.search(r'<title>(.*?)</title>', p).group(1))
+    ds = re.search(r'<meta name="description" content="([^"]*)"', p).group(1)
+    ofertas = [('Time de mídia social, 5 superagentes', 997)] + [(n, 397) for n in ('Maré Alta', 'Supercopy', 'Grafite', 'Olho Vivo', 'Doutor Registro', 'Lady Foco', 'Shine e Shadow')]
+    ld = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'Product', 'name': 'Superagentes da Liga do Marketing', 'description': html.unescape(ds), 'image': BASE + '/img/og-superagentes.jpg',
+         'brand': {'@type': 'Brand', 'name': 'Liga do Marketing'},
+         'offers': [{'@type': 'Offer', 'name': n, 'price': str(v), 'priceCurrency': 'BRL', 'url': url} for n, v in ofertas]},
+        faq(d['faq']), ORG]}
+    head = f'''<link rel="canonical" href="{url}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Liga do Marketing"><meta property="og:locale" content="pt_BR"><meta property="og:url" content="{url}"><meta property="og:title" content="{t}"><meta property="og:description" content="{ds}">
+<meta property="og:image" content="{BASE}/img/og-superagentes.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{BASE}/logo-liga.svg" type="image/svg+xml">
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace('</', '<\\/')}</script>
+{PIXEL}
+</head>'''
+    (SITE.parent / 'superagentes-site' / 'index.html').write_text(p.replace('</head>', head, 1))
+    print(url, len(p) // 1024, 'KB')
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--data', default=datetime.date.today().isoformat())
+    data = ap.parse_args().data
+    fonte = (AQUI / 'index.html').read_text()
+    slug = dict(re.findall(r"'([\w-]+)':'([\w-]+)'", re.search(r'const SLUG=\{(.*?)\}', fonte).group(1)))
+    srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), Servidor)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    r = subprocess.run(['node', '-', f'http://127.0.0.1:{srv.server_port}', json.dumps([''] + list(slug.values()))],
+                       input=CAPTURA, capture_output=True, text=True)
+    if r.returncode: raise SystemExit(r.stderr)
+    paginas = dict(json.loads(r.stdout))
+    por_slug = {v: k for k, v in slug.items()}
+    svc = paginas['']['svc']
+    for s, d in paginas.items():
+        hid = por_slug.get(s, '')
+        url = BASE + '/' + (s + '/' if s else '')
+        grafo = [ORG, PESSOA, SITEJ]
+        if not s: grafo.append(faq(svc['FAQ']))
+        if hid in SERVICO:
+            nome, tipo, ofertas = SERVICO[hid]
+            grafo.append({'@type': 'Service', 'name': nome, 'serviceType': tipo, 'provider': {'@id': BASE + '/#org'},
+                          'areaServed': ['Brasil', 'Estados Unidos'], 'url': url,
+                          'offers': [{'@type': 'Offer', 'name': n, 'price': str(p), 'priceCurrency': 'BRL', 'url': url} for n, p in ofertas]})
+            grafo.append(faq(svc['SVC'][hid]['faq']))
+        if s:
+            grafo.append({'@type': 'BreadcrumbList', 'itemListElement': [
+                {'@type': 'ListItem', 'position': 1, 'name': 'Liga do Marketing', 'item': BASE + '/'},
+                {'@type': 'ListItem', 'position': 2, 'name': d['title'].split(' | ')[0], 'item': url}]})
+        grafo.append({'@type': 'WebPage', 'url': url, 'name': d['title'], 'description': d['desc'], 'inLanguage': 'pt-BR',
+                      'dateModified': data, 'isPartOf': {'@id': BASE + '/#site'}, 'about': {'@id': BASE + '/#org'}})
+        t, ds = html.escape(d['title']), html.escape(d['desc'])
+        lcp = (hid or 'ighor') + '-lpm'
+        larga = lcp if hid in ('', 'ighor') else hid + '-lp'
+        head = f'''<title>{t}</title>
+<meta name="description" content="{ds}">
+<link rel="canonical" href="{url}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Liga do Marketing"><meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="{url}"><meta property="og:title" content="{t}"><meta property="og:description" content="{ds}">
+<meta property="og:image" content="{BASE}/img/og-liga.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/logo-liga.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="/img/{lcp}.webp" media="(max-width:820px)" fetchpriority="high"><link rel="preload" as="image" href="/img/{larga}.webp" media="(min-width:821px)" fetchpriority="high">
+<script type="application/ld+json">{json.dumps({'@context': 'https://schema.org', '@graph': grafo}, ensure_ascii=False).replace('</', '<\\/')}</script>
+<script>window.__PATHMODE=1</script>
+{PIXEL}'''
+        p = re.sub(r'<title>.*?</title>\n<meta name="description"[^>]*>\n', '', fonte, count=1, flags=re.S)
+        p = p.replace('</style>\n</head>', '</style>\n' + head + '\n</head>', 1)
+        p, n = re.subn(r'<main id="app">.*?</main>', lambda m: '<main id="app">' + d['app'] + '</main>', p, count=1, flags=re.S)
+        assert n == 1 and 'rel="canonical"' in p, s
+        dest = SITE / s / 'index.html'
+        dest.parent.mkdir(exist_ok=True); dest.write_text(p)
+        print(f'{url}  {len(p) // 1024} KB')
+    extras = sorted(x.parent.name for x in SITE.glob('*/index.html') if x.parent.name not in paginas)
+    urls = [''] + [s for s in paginas if s] + extras
+    (SITE / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+        ''.join(f'<url><loc>{BASE}/{u + "/" if u else ""}</loc><lastmod>{data}</lastmod></url>\n' for u in urls) + '</urlset>\n')
+    superagentes()
+
+
+if __name__ == '__main__':
+    main()

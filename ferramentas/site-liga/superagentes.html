@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Superagentes de IA para o Instagram da sua empresa | Liga do Marketing</title>
+<meta name="description" content="Cinco superagentes de IA para o Instagram da sua empresa sair todo dia: Maré Alta, Supercopy, Grafite, Olho Vivo e Doutor Registro. R$ 997 o time todo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#07050B;--bg2:#100A1A;--ink:#F3EEF9;--mute:#B9AECB;--y:#E3E62A;--line:#2A2138}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(42px,6.6vw,74px)}h2{font-size:clamp(32px,4.6vw,52px)}h3{font-size:28px}
+p{margin:0 0 12px}a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:84px 0}
+.mute{color:var(--mute)}
+.lm{font:800 16px "Barlow Condensed",sans-serif;color:var(--y);display:block;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 28px;border-radius:999px;background:var(--y);color:#111;text-decoration:none;border:0;font:600 17px Barlow,sans-serif;cursor:pointer;text-align:center}
+.btn.o{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+
+.top{position:sticky;top:0;z-index:40;background:#07050Bf2;border-bottom:1px solid #ffffff14}.top .w{display:flex;align-items:center;justify-content:space-between;min-height:62px;gap:12px}.top a:first-child{font:800 21px "Barlow Condensed",sans-serif;text-decoration:none;color:var(--y);padding:10px 0}.top .btn{min-height:44px;padding:0 20px;font-size:16px}html{scroll-padding-top:70px}
+/* hero */
+.hero{padding:48px 0 64px;background:radial-gradient(60% 70% at 70% 40%,#1d0b33 0,var(--bg) 70%)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px;align-items:center}
+.hero p.s{font-size:20px;color:var(--mute);max-width:32em;margin:20px 0 28px}
+.cast{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;height:min(78vh,640px)}
+.cast figure{margin:0;position:relative;border-radius:16px;overflow:hidden;border:1px solid #ffffff1a;transform:translateY(calc(var(--o)*1px))}
+.cast img{width:100%;height:100%;object-fit:cover;object-position:50% 75%;display:block}
+.cast figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 8px 10px;background:linear-gradient(transparent,#000d);font:800 clamp(14px,1.6vw,19px) "Barlow Condensed";text-align:center;color:var(--c)}
+
+/* linha de produção (scrollytelling) */
+.line{background:var(--bg2);padding:0}
+.line .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+.stage{position:sticky;top:0;height:100vh;display:flex;align-items:center;justify-content:center}
+.stage .fr{position:relative;width:min(100%,420px);aspect-ratio:9/16;max-height:86vh;border-radius:22px;overflow:hidden;border:2px solid var(--c,#fff3);box-shadow:0 0 80px color-mix(in srgb,var(--c,#000) 35%,transparent);transition:border-color .5s,box-shadow .5s}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .6s,transform .9s}
+.stage img.on{opacity:1;transform:none}
+.steps{padding:30vh 0}
+.st{min-height:70vh;display:flex;flex-direction:column;justify-content:center;opacity:.28;transition:opacity .5s}
+.st.on{opacity:1}
+.st .n{font:800 18px "Barlow Condensed";color:var(--c)}
+.st h3{font-size:clamp(34px,4vw,48px);margin:6px 0 4px}
+.st .rl{font:600 19px Barlow;color:var(--c);margin-bottom:12px}
+.st ul{margin:0;padding-left:20px}.st li{margin-bottom:6px}
+.st .not{margin-top:14px;font-size:15px;color:var(--mute);border-left:3px solid var(--c);padding-left:12px}
+.line-h{padding:84px 0 0}
+.st .mob{display:none}
+
+/* preços */
+.team{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:36px}
+.hc{background:var(--bg2);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:18px;padding:20px 16px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.hc img{width:96px;height:96px;border-radius:50%;border:3px solid var(--c);margin-bottom:12px}
+.hc b{font:800 24px "Barlow Condensed"}.hc span{font-size:15px;color:var(--mute);margin:4px 0 14px}
+.hc .pr{margin-top:auto;font:800 26px "Barlow Condensed"}
+.hc a{margin-top:10px;font-size:15px;font-weight:600;color:var(--c)}
+.big{background:var(--y);color:#111}
+.big .w{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+.big ul{padding-left:20px;margin:16px 0 0}.big li{margin-bottom:6px}
+.box{background:#111;color:var(--ink);border-radius:22px;padding:32px;text-align:center}
+.box s{color:var(--mute);font-size:20px}.box .price{font:800 84px "Barlow Condensed";color:var(--y);line-height:1;margin:6px 0}
+.box .av{display:flex;justify-content:center;margin-bottom:14px}
+.box .av img{width:54px;height:54px;border-radius:50%;border:2px solid #111;margin-left:-10px;background:#000}
+
+/* extras */
+.ex{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:36px}
+.xc{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:20px;background:var(--bg2);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.xc img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;min-height:260px}
+.xc>div{padding:24px 22px 24px 0;display:flex;flex-direction:column}
+.xc .tg{font-size:14px;font-weight:600;color:var(--c)}
+.xc h3{margin:4px 0 8px}
+.xc .ft{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:12px}
+.xc .pr{font:800 32px "Barlow Condensed"}
+
+.pth{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:32px}
+.pth>div{background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:28px}
+.pth span{color:var(--y);font-weight:600;font-size:15px}.pth h3{margin:6px 0 10px}
+
+.p365{background:linear-gradient(160deg,#2a0d52,#120724 60%,var(--bg))}
+.p365h{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:40px;align-items:center}
+.p365h img{width:100%;max-width:300px;justify-self:center;border-radius:20px;border:2px solid #9B4DFF;aspect-ratio:3/4;object-fit:cover;object-position:50% 70%}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.pl{background:#0b0614cc;border:1px solid #9B4DFF55;border-radius:20px;padding:24px;display:flex;flex-direction:column}
+.pl.hi{border:2px solid var(--y)}
+.pl b{font:800 30px "Barlow Condensed"}.pl .rt{color:#C9A6FF;font-weight:600;margin-bottom:12px}
+.pl ul{padding-left:20px;margin:0 0 18px}.pl li{margin-bottom:4px}
+.pl .pr{font:800 40px "Barlow Condensed";line-height:1;margin-top:auto}.pl .pr small{font:500 15px Barlow;color:var(--mute)}
+.pl .btn{margin-top:14px}
+@media(max-width:820px){.p365h,.plans{grid-template-columns:minmax(0,1fr)}.p365h img{max-width:220px;order:-1}}
+.faq{max-width:820px}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:600;font-size:18px;min-height:28px}
+details p{margin-top:10px;color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(--mute)}
+#bar{position:fixed;top:0;left:0;height:4px;width:100%;background:var(--y);transform-origin:0 50%;transform:scaleX(0);z-index:50}
+
+.fx .rv{opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*90ms)}
+.fx .rv.on{opacity:1;transform:none}
+.fx .cast figure{animation:up .9s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--k)*110ms)}
+@keyframes up{from{opacity:0;transform:translateY(80px)}}
+
+@media(max-width:980px){.team{grid-template-columns:repeat(2,minmax(0,1fr))}.team .hc:last-child{grid-column:1/-1}}
+@media(max-width:820px){
+ section{padding:56px 0}
+ .hero .w,.big .w{grid-template-columns:minmax(0,1fr)}
+ .cast{height:40vh;order:-1}.cast figure{transform:none}
+ .line .w{grid-template-columns:minmax(0,1fr)}.stage{display:none}.steps{padding:0 0 40px}
+ .st{min-height:0;opacity:1;padding:26px 0;border-bottom:1px solid var(--line)}
+ .st .mob{display:block;width:100%;max-width:360px;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:16px;border:2px solid var(--c);margin-bottom:16px}
+ .line-h{padding:56px 20px 0}
+ .ex,.pth{grid-template-columns:minmax(0,1fr)}
+ .xc{grid-template-columns:minmax(0,110px) minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){#bar{display:none}.stage img{transition:none}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<div class="top"><div class="w"><a href="https://ligadomarketing.com/">Liga do Marketing</a><a class="btn" href="#time">Ver preços</a></div></div>
+
+<header class="hero"><div class="w">
+  <div>
+    <span class="lm">Liga do Marketing · Superagentes</span>
+    <h1>O time que faz o Instagram da sua empresa sair todo dia</h1>
+    <p class="s">Cinco superagentes de IA para instalar no seu Claude. Um decide o que postar, outro escreve, outro cria a arte e edita o vídeo, outro confere tudo antes de sair, e outro guarda tudo o que você já disse. É o mesmo time que trabalha na Liga do Marketing todo dia. Você aprova, eles fazem.</p>
+    <div class="row"><a class="btn" href="#time">Quero o time por R$ 997</a><a class="btn o" href="#linha">Ver como eles trabalham</a></div>
+  </div>
+  <div class="cast" id="cast"></div>
+</div></header>
+
+<div class="w line-h" id="linha">
+  <span class="lm">A linha de produção</span>
+  <h2>Cada herói no seu posto. Nenhum faz o trabalho do outro.</h2>
+  <p class="mute" style="max-width:40em;margin-top:12px">É por isso que funciona: quem decide não é quem escreve, quem escreve não é quem desenha, e quem revisa não fez o post. Role a página e acompanhe um post do começo ao fim.</p>
+</div>
+<section class="line"><div class="w">
+  <div class="stage"><div class="fr" id="fr"></div></div>
+  <div class="steps" id="steps"></div>
+</div></section>
+
+<section id="time"><div class="w">
+  <span class="lm">O time de mídia social</span>
+  <h2>Leve um herói ou o time inteiro</h2>
+  <p class="mute" style="margin-top:12px;max-width:40em">Cada superagente vem com o manual que faz o seu Claude te guiar passo a passo. Pagamento único. Funciona no Claude, inclusive no plano gratuito.</p>
+  <div class="team" id="team"></div>
+</div></section>
+
+<section class="big"><div class="w">
+  <div>
+    <h2>Os cinco juntos, por quase metade do preço</h2>
+    <p style="margin-top:14px;font-size:19px">Sozinho, cada herói já ajuda. Juntos, eles viram uma linha de produção: o post sai planejado, escrito, desenhado, revisado e registrado, todo dia.</p>
+    <ul>
+      <li>Maré Alta, Supercopy, Grafite, Olho Vivo e Doutor Registro</li>
+      <li>Os cinco manuais, já ligados entre si</li>
+      <li>Atualizações dos superagentes por 12 meses</li>
+    </ul>
+  </div>
+  <div class="box">
+    <div class="av" id="av"></div>
+    <s>Separados: R$ 1.985</s>
+    <div class="price">R$ <span id="cnt">997</span></div>
+    <p class="mute">pagamento único</p>
+    <a class="btn" data-buy href="https://wa.me/5521998867022?text=Oi%2C%20Ighor.%20Quero%20o%20time%20de%20m%C3%ADdia%20social%20com%20os%205%20superagentes%20%28R%24%20997%29." target="_blank" rel="noopener">Quero o time completo</a>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <span class="lm">Para ir além do Instagram</span>
+  <h2>Mais dois reforços para o seu time</h2>
+  <div class="ex" id="ex"></div>
+</div></section>
+
+<section class="p365" id="presenca"><div class="w">
+  <div class="p365h">
+    <div>
+      <span class="lm">Presença 365 · Liga do Marketing</span>
+      <h2>Prefere que a gente faça por você?</h2>
+      <p style="margin-top:14px;font-size:19px">Na Presença 365, o time da Liga faz os seus posts com estes mesmos heróis, e você só aprova. A organização do perfil já vem junto no primeiro mês. A gente começa um cliente novo por semana, por ordem de chegada.</p>
+    </div>
+    <img src="img/mare-alta.webp" alt="Maré Alta, a heroína da Presença 365" loading="lazy">
+  </div>
+  <div class="plans" id="plans"></div>
+  <p class="mute" style="font-size:15px;margin-top:14px">Por mês. Cada carrossel ganha um post estático, e sai um story para cada carrossel e cada Reels. O roteiro do Reels vai pronto e você grava frase por frase.</p>
+</div></section>
+
+<section><div class="w faq">
+  <h2>Perguntas</h2>
+  <div style="margin-top:20px" id="faq"></div>
+</div></section>
+
+<footer><div class="w">Liga do Marketing · Os heróis são personagens criados pela Liga para representar as funções do time. Dúvidas: WhatsApp <a href="https://wa.me/5521998867022">(21) 99886-7022</a> · <a href="https://ligadomarketing.com/">Conhecer a Liga do Marketing</a>.</div></footer>
+
+<script>
+{
+const H=[
+ {id:'doutor-registro',n:'Doutor Registro',c:'#4E6BFF',rl:'A memória do time',o:-20,
+  t:'Tudo começa com o que você já disse',
+  b:['Pega a reunião de pauta, um áudio seu ou uma ideia solta e transforma em decisões e ideias de post','Anota o que deu certo, o que o cliente pediu e o que mudou','Entrega tudo organizado para a Maré Alta decidir'],
+  x:'Ele não decide o que postar. Ele garante que nenhuma ideia sua se perca.'},
+ {id:'mare-alta',n:'Maré Alta',c:'#9B4DFF',rl:'A estrategista',o:30,
+  t:'A Maré Alta decide o que vai para o ar',
+  b:['Faz o radar do que está viralizando no seu nicho','Monta o plano do mês: o que postar, quando e por quê','Todo mês lê os números, mostra o que funcionou e o que muda'],
+  x:'Ela não escreve nem desenha. Ela dá a direção e cobra o resultado.'},
+ {id:'supercopy',n:'Supercopy',c:'#12C6B0',rl:'O redator',o:0,
+  t:'O Supercopy escreve cada palavra',
+  b:['Gancho, legenda, texto dos slides, roteiro de Reels e stories','Palavra simples, que o seu cliente entende de primeira','Sempre com um pedido claro no fim'],
+  x:'Ele escreve a partir do plano da Maré, no tom da sua empresa.'},
+ {id:'grafite',n:'Grafite',c:'#9AA3AD',rl:'O designer e editor',o:40,
+  t:'O Grafite dá cara ao post',
+  b:['Cria imagens, capas e carrosséis com a identidade da sua marca','Edita os seus vídeos para Reels, ou te passa o passo a passo da edição quando o vídeo é grande demais','Pensa tudo para a tela do celular'],
+  x:'Se a sua empresa tem manual de marca, ele segue o manual.'},
+ {id:'olho-vivo',n:'Olho Vivo',c:'#FF6B5B',rl:'O revisor',o:10,
+  t:'O Olho Vivo confere tudo antes de sair',
+  b:['Erro de português, post repetido, regra do seu conselho profissional, cor errada','Quando reprova, explica o porquê para quem errou','Só depois disso o post chega para você aprovar'],
+  x:'Errou aqui dentro. Nunca lá fora.'},
+];
+const X=[
+ {id:'lady-foco',n:'Lady Foco',c:'#FF7A1A',tg:'Atendimento',pr:'R$ 397',
+  d:'Responde o cliente no seu tom, lembra prazos, cobra com educação e avisa quando um cliente está esfriando.',bd:'Firme com o problema. Suave com você.'},
+ {id:'shine-e-shadow',n:'Shine e Shadow',c:'#DDDDDD',tg:'Google e IAs · para quem leva o time',pr:'R$ 397',
+  d:'Arrumam o seu site para o Google entender o que você faz e trabalham para o seu nome aparecer nas respostas do ChatGPT e de outras IAs.',bd:'Quem não é achado, não é escolhido.'},
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const wa=t=>'https://wa.me/5521998867022?text='+encodeURIComponent(t);
+const order=['mare-alta','supercopy','grafite','olho-vivo','doutor-registro'];
+/* o HTML publicado já vem preenchido (build.py); aqui só preenche se estiver vazio */
+const box=id=>{const e=document.getElementById(id);return e.firstElementChild?{}:e};
+const byId=Object.fromEntries(H.map(h=>[h.id,h]));
+
+box('cast').innerHTML=order.map((id,k)=>{const h=byId[id];return `<figure style="--c:${h.c};--o:${h.o};--k:${k}"><img src="img/${id}.webp" alt="${esc(h.n)}, ${esc(h.rl)}"><figcaption>${esc(h.n)}</figcaption></figure>`}).join('');
+
+box('fr').innerHTML=H.map((h,i)=>`<img src="img/${h.id}.webp" alt="" data-i="${i}"${i?' loading="lazy"':''}>`).join('');
+box('steps').innerHTML=H.map((h,i)=>`<div class="st" style="--c:${h.c}" data-i="${i}">
+<img class="mob" src="img/${h.id}.webp" alt="" loading="lazy">
+<span class="n">Passo ${i+1} de ${H.length} · ${esc(h.n)}</span><h3>${esc(h.t)}</h3><div class="rl">${esc(h.rl)}</div>
+<ul>${h.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p class="not">${esc(h.x)}</p></div>`).join('')
+ +`<div class="st" style="--c:#E3E62A" data-i="1"><span class="n">E o ciclo recomeça</span><h3>Você aprova e agenda. A Maré mede.</h3><p class="mute" style="margin-top:8px">Com o post aprovado, a Maré Alta diz o melhor horário, e no fim do mês mostra o que trouxe gente nova. O Doutor Registro anota, e o próximo plano já nasce melhor.</p></div>`;
+
+box('team').innerHTML=order.map(id=>{const h=byId[id];return `<div class="hc rv" style="--c:${h.c}"><img src="img/${id}-ret.webp" alt="" loading="lazy"><b>${esc(h.n)}</b><span>${esc(h.rl)}</span><div class="pr">R$ 397</div><a data-buy href="${wa('Oi, Ighor. Quero o superagente '+h.n+' (R$ 397).')}" target="_blank" rel="noopener">Quero só este</a></div>`}).join('');
+box('av').innerHTML=order.map(id=>`<img src="img/${id}-ret.webp" alt="">`).join('');
+
+box('ex').innerHTML=X.map(x=>`<article class="xc rv" style="--c:${x.c}"><img src="img/${x.id}.webp" alt="${esc(x.n)}" loading="lazy"><div>
+<span class="tg">${esc(x.tg)}</span><h3>${esc(x.n)}</h3><p class="mute">${esc(x.d)}</p><p style="font-weight:600">“${esc(x.bd)}”</p>
+<div class="ft"><div class="pr">${esc(x.pr)}</div><a class="btn" data-buy href="${wa('Oi, Ighor. Quero o superagente '+x.n+' ('+x.pr+').')}" target="_blank" rel="noopener">Quero este</a></div></div></article>`).join('');
+
+const PL=[
+ {n:'Marola',rt:'1 post por dia',p:'R$ 1.200',it:['20 carrosséis','20 posts estáticos','10 Reels','30 stories']},
+ {n:'Pororoca',rt:'2 posts por dia',p:'R$ 1.800',it:['40 carrosséis','40 posts estáticos','20 Reels','60 stories'],hi:1},
+ {n:'Tsunami',rt:'3 posts por dia',p:'R$ 2.400',it:['60 carrosséis','60 posts estáticos','30 Reels','90 stories']},
+];
+box('plans').innerHTML=PL.map(p=>`<div class="pl rv${p.hi?' hi':''}"><b>${esc(p.n)}</b><div class="rt">${esc(p.rt)}</div><ul>${p.it.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="pr">${esc(p.p)}<small> por mês</small></div><a class="btn${p.hi?'':' o'}" data-buy href="${wa('Oi, Ighor. Quero a Presença 365, plano '+p.n+'.')}" target="_blank" rel="noopener">Quero o ${esc(p.n)}</a></div>`).join('');
+const F=[
+ ['O que é um superagente?','É um agente de IA da Liga que você instala no seu Claude, o assistente de IA da Anthropic. Ele ensina o Claude a fazer uma função do jeito certo, sempre igual. Você instala uma vez e ele passa a trabalhar quando você pede.'],
+ ['Eles postam sozinhos no meu Instagram?','Não. Eles planejam, escrevem, criam, revisam e organizam. Nada vai para o ar sem você aprovar, e quem publica ou agenda é você, no Instagram ou na ferramenta que você já usa.'],
+ ['Por que cinco heróis e não um só?','Porque um agente que faz tudo faz tudo mais ou menos. Separando quem decide, quem escreve, quem cria e quem revisa, cada um fica bom no que faz, e um confere o trabalho do outro.'],
+ ['Preciso pagar o Claude?','Não. Os superagentes funcionam também no plano gratuito do Claude. Nos planos pagos você consegue usar por mais tempo no dia. Antes de instalar, é preciso ligar nas configurações do Claude a opção de criar arquivos e executar código. O manual mostra onde.'],
+ ['Preciso saber programar?','Não. O manual mostra cada clique, e o seu Claude te acompanha em cada etapa: você escreve “Começar” e ele conduz.'],
+ ['Posso comprar um herói só?','Pode. Cada um custa R$ 397. O time completo, com os cinco, sai por R$ 997.'],
+ ['Qual a diferença entre os superagentes e a Presença 365?','Com os superagentes, você mesmo faz, com o seu Claude e o passo a passo dos manuais. Na Presença 365, o time da Liga faz por você e você só aprova.'],
+ ['Como recebo?','Você chama no WhatsApp, a gente combina o pagamento e envia os superagentes com os manuais. Se travar na instalação, é só responder na mesma conversa.'],
+];
+box('faq').innerHTML=F.map(f=>`<details class="rv"><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('');
+
+document.addEventListener('click',e=>{const a=e.target.closest('a[href*="wa.me/"]');if(a&&window.fbq)fbq('track','Contact',{content_name:'superagentes: '+a.textContent.trim().slice(0,60)})});
+if(window.__TESTE)window.__FAQ=F;
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const imgs=[...document.querySelectorAll('#fr img')],fr=document.getElementById('fr'),sts=[...document.querySelectorAll('.st')];
+let cur=-1;
+function show(i){if(i===cur)return;cur=i;imgs.forEach((m,k)=>m.classList.toggle('on',k===i));fr.style.setProperty('--c',H[i].c)}
+show(0);
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){sts.forEach(s=>s.classList.remove('on'));e.target.classList.add('on');show(+e.target.dataset.i)}}),{rootMargin:'-45% 0px -45% 0px'});
+sts.forEach(s=>so.observe(s));
+const cnt=document.getElementById('cnt');let done=0;
+function count(){if(done||RM)return;done=1;const t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1300),e=1-(1-k)**3;cnt.textContent=(n=>n.toLocaleString('pt-BR'))(Math.round(1985-988*e));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+const bo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){count();bo.disconnect()}}),{threshold:.4});
+bo.observe(document.querySelector('.box'));
+if(!RM){
+ document.documentElement.classList.add('fx');
+ document.querySelectorAll('section h2').forEach(e=>e.classList.add('rv'));
+ document.querySelectorAll('.hc').forEach((e,i)=>e.style.setProperty('--i',i));
+ const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');ro.unobserve(e.target)}}),{threshold:.15});
+ document.querySelectorAll('.rv').forEach(e=>ro.observe(e));
+ const bar=document.getElementById('bar'),root=document.documentElement;let tk=0;
+ addEventListener('scroll',()=>{if(tk)return;tk=1;requestAnimationFrame(()=>{tk=0;bar.style.transform='scaleX('+(scrollY/Math.max(1,root.scrollHeight-innerHeight))+')'})},{passive:true});
+}
+}
+</script>
+</body>
+</html>
