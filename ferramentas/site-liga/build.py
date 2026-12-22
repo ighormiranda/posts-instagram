@@ -22,7 +22,7 @@ SERVICO = {
 
 ORG = {'@type': 'ProfessionalService', '@id': BASE + '/#org', 'name': 'Liga do Marketing', 'url': BASE + '/',
        'logo': BASE + '/logo-liga.svg', 'image': BASE + '/img/og-liga.jpg', 'email': 'adm@ligadomarketing.com',
-       'telephone': '+55 21 99886-7022', 'priceRange': 'R$ 297 a R$ 5.000',
+       'telephone': '+55 21 99886-7022', 'priceRange': 'R$ 1.200 a R$ 5.000',
        'address': {'@type': 'PostalAddress', 'addressLocality': 'Niterói', 'addressRegion': 'RJ', 'addressCountry': 'BR'},
        'areaServed': [{'@type': 'Country', 'name': 'Brasil'}, {'@type': 'Country', 'name': 'Estados Unidos'}],
        'sameAs': ['https://instagram.com/o.ighormiranda'], 'founder': {'@id': BASE + '/ighor-miranda/#ighor'}, 'knowsLanguage': 'pt-BR',
