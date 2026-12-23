@@ -1,0 +1,62 @@
+{
+ "id": "natal",
+ "telas": [
+  {
+   "cima": "Neste Natal, a IA também *indicou onde comprar presente.*",
+   "baixo": "A sua empresa *apareceu na resposta?* Arrasta →",
+   "foto_cima": "terceiros/natal-compras.jpg",
+   "cy_cima": 0.45,
+   "credito": "Rua 25 de Março, SP. Foto: Otávio Nogueira (CC BY 2.0)"
+  },
+  {
+   "cima": "Uma agência fez *1.200 perguntas* de Natal pro ChatGPT e pro Google.",
+   "baixo": "Cada uma *repetida 5 vezes.* Nenhuma citava loja."
+  },
+  {
+   "cima": "No ChatGPT, a Amazon apareceu em *39% das respostas.*",
+   "baixo": "Mercado Livre em *31%.* Magazine Luiza em *23%.*"
+  },
+  {
+   "cima": "No resumo de IA do Google, a fonte mais usada *foi o Instagram.*",
+   "baixo": "Ele apareceu em *46% das respostas* sobre ideias de presente."
+  }
+ ],
+ "quebra": {
+  "blocos": [
+   "E a resposta *muda toda hora.*",
+   "Em 32% dos casos, a primeira loja citada pelo ChatGPT não era a que mais aparecia pra mesma pergunta. Só 5% das perguntas trouxeram as mesmas lojas nas cinco repetições. *Ninguém tem lugar garantido na resposta.*"
+  ]
+ },
+ "dev": [
+  {
+   "chapeu": "Salva esse checklist",
+   "blocos": [
+    "Pra sua empresa *ter chance de aparecer:*",
+    "5 coisas pra fazer antes do próximo Natal."
+   ],
+   "itens": [
+    "*1.* Escreva o produto e a cidade na legenda dos posts.",
+    "*2.* Deixe o perfil do Google com fotos, horário e avaliações.",
+    "*3.* Coloque produto e preço em texto no site, além da imagem.",
+    "*4.* Responda em post as perguntas que o cliente sempre faz.",
+    "*5.* Todo mês, pergunte pra IA o que ela recomenda no seu nicho."
+   ]
+  },
+  {
+   "chapeu": "Onde a IA foi buscar",
+   "blocos": [
+    "As fontes *que mais apareceram.*",
+    "No Google, depois do Instagram (46%), vieram Amazon e Mercado Livre (36% cada), Imaginarium (31%), YouTube (21%) e Reddit (19%). No ChatGPT, só 36% das respostas mostraram fonte. *Rede social virou vitrine pra IA também.*"
+   ]
+  }
+ ],
+ "cta": null,
+ "leitura": {
+  "texto": "Durante anos, o dono de empresa brigou pra aparecer no Google. Agora o cliente pergunta pra IA e recebe três nomes prontos. Quem fica fora dessa lista nem chega a ser comparado. *Ser lembrado pela IA virou parte do marketing.*",
+  "frase": "Quem a IA não conhece, *o cliente não encontra.*"
+ },
+ "opiniao": "Faça o teste hoje: pergunte pro ChatGPT onde comprar o que você vende na sua cidade. Se a sua empresa não aparece, *esse é o trabalho de 2027.* Constância no Instagram e informação clara no site são o começo.",
+ "convite": {
+  "texto": "Se você quer que a sua empresa apareça quando o cliente pergunta pra IA, me segue. Aqui eu mostro como fazer isso *com a ajuda dos nossos superagentes,* em linguagem de dono de empresa."
+ }
+}

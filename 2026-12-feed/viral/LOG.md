@@ -106,3 +106,9 @@ Conferir antes de escolher: assunto e molde dos últimos 14 dias não se repetem
 - Fontes: BBC News Brasil via O Povo 23/12/2025 (estreia 1974; 1999 e 2020 sem especial inédito; Leozinho 2006, Anitta 2013, Ludmilla 2015, J.Lo 2016, Bocelli 2024); NC News 30/10/2026 e DCI 28/11/2026 (especial 2026 vai ao ar em 23/12).
 - Fotos: Cipriano1976 (CC BY-SA 4.0), Commons. Slide para salvar: 6 (encontro marcado em 5 passos).
 - HighLevel ligada à subconta JUFszABBnjTP0anoLpKD: imagens e legenda mandadas ao Ighor (project-files/instagram-ighor/viral-2026-12-22/).
+
+## 2026-12-23 · Natal: as lojas que a IA recomenda (NÃO agendado)
+- Tipo: notícia/útil (GEO). Molde: cav3 normal, capa com foto da 25 de Março + "Arrasta →".
+- Fontes: estudo "O que as IAs recomendam no Natal", Murmur Marketing, via Exame e Mercado&Consumo (22/12/2026): 1.200 perguntas x5; ChatGPT Amazon 39%, ML 31%, Magalu 23%; Google AIO fonte Instagram 46%; 32% primeira loja diferente; 5% mesmo conjunto.
+- Foto: Otávio Nogueira (CC BY 2.0), Commons. Slide para salvar: 6 (checklist de 5 itens).
+- HighLevel ligada à subconta JUFszABBnjTP0anoLpKD: imagens e legenda mandadas ao Ighor (project-files/instagram-ighor/viral-2026-12-23/).
