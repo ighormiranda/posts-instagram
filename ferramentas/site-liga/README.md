@@ -3,7 +3,7 @@
 - `index.html`: fonte de ligadomarketing.com (home, serviços e heróis numa página só).
 - `superagentes.html`: fonte de superagentes.ligadomarketing.com.
 - `og.html`: molde das imagens de compartilhamento (1200x630) em `liga-site/img/og-*.jpg`.
-- Perfil Pronto: página pronta na branch `claude/perfil-pronto`, fora do ar até confirmar a entrega.
+- `../../liga-site/perfil-pronto/index.html`: página do Perfil Pronto, editada direto no arquivo.
 
 - `imagens.py`: cria as versões leves das artes (rodar só quando entrar arte nova).
 - `liga-site/404.html` e `liga-site/privacidade/`: páginas editadas direto.
