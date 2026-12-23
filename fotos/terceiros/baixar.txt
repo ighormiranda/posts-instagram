@@ -27,3 +27,6 @@ altman-vg.jpg https://commons.wikimedia.org/wiki/Special:FilePath/%E2%80%9CSam_A
 openai-lupa.jpg https://commons.wikimedia.org/wiki/Special:FilePath/OpenAI_logo_with_magnifying_glass_(52916339167).jpg?width=2000
 mosseri.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Head_of_Instagram_Adam_Mosseri_META_(52321290009)_(cropped).jpg?width=1600
 instagram-celular.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Instagram_app_on_smartphone.jpg?width=2000
+busca-natal1.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:Christmas_shopping&gcmtype=file&gcmlimit=80&prop=imageinfo&iiprop=extmetadata|size&iiextmetadatafilter=LicenseShortName|Artist
+busca-natal2.json https://commons.wikimedia.org/w/api.php?action=query&format=json&list=allcategories&acprefix=Christmas_in_S%C3%A3o_Paulo&aclimit=30
+busca-natal3.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:Rua_25_de_Mar%C3%A7o&gcmtype=file&gcmlimit=80&prop=imageinfo&iiprop=extmetadata|size&iiextmetadatafilter=LicenseShortName|Artist
