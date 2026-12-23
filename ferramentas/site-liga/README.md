@@ -5,6 +5,7 @@
 - `og.html`: molde das imagens de compartilhamento (1200x630) em `liga-site/img/og-*.jpg`.
 - Perfil Pronto: página pronta na branch `claude/perfil-pronto`, fora do ar até confirmar a entrega.
 
+- `liga-site/fonts/` e `superagentes-site/fonts/`: Barlow servida por nós (só caracteres do português). O Pixel entra no primeiro toque ou 8 s depois (ver `PIXEL` no build.py).
 - `imagens.py`: cria as versões leves das artes (rodar só quando entrar arte nova).
 - `liga-site/404.html` e `liga-site/privacidade/`: páginas editadas direto.
 - Formulário do diagnóstico: só aparece quando o Worker tem `GHL_TOKEN` e `GHL_LOCATION` (ver `cloudflare/liga-home-worker.js`). Teste do Worker: `node cloudflare/teste-worker.js`.
