@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Superagentes de IA para o Instagram da sua empresa | Liga do Marketing</title>
 <meta name="description" content="Cinco superagentes de IA para o Instagram da sua empresa sair todo dia: Maré Alta, Supercopy, Grafite, Olho Vivo e Doutor Registro. R$ 997 o time todo.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#07050B;--bg2:#100A1A;--ink:#F3EEF9;--mute:#B9AECB;--y:#E3E62A;--line:#2A2138}
@@ -57,7 +57,14 @@ section{padding:84px 0}
 .hc img{width:96px;height:96px;border-radius:50%;border:3px solid var(--c);margin-bottom:12px}
 .hc b{font:800 24px "Barlow Condensed"}.hc span{font-size:15px;color:var(--mute);margin:4px 0 14px}
 .hc .pr{margin-top:auto;font:800 26px "Barlow Condensed"}
-.hc a{margin-top:10px;font-size:15px;font-weight:600;color:var(--c)}
+.hc .esc{margin-top:10px;min-height:44px;width:100%;border-radius:99px;border:2px solid var(--c);background:none;color:var(--ink);font:600 16px Barlow,sans-serif;cursor:pointer}
+.hc .esc[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#111}.hc .esc:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.hc.sel{background:color-mix(in srgb,var(--c) 22%,var(--bg2));border-color:var(--c)}
+.mt{position:sticky;bottom:12px;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:18px;padding:16px 20px;border-radius:20px;background:#1a1129f5;border:1px solid var(--y);font-size:18px}.mt p{margin:0}.mt .btn{flex:none}.mt s{color:var(--mute);font-weight:500}
+.eg{margin-top:18px;padding:16px 18px;border-radius:16px;background:#fff;color:#17121f;max-width:430px;font-size:16px}.eg small{display:block;color:#5d556b;font-size:14px;margin-bottom:6px}.eg p{margin:0 0 6px}.eg p:last-child{margin:0}
+.arte{position:relative;width:190px;aspect-ratio:4/5;border-radius:10px;overflow:hidden;background:#F6C9B4;color:#5A1E2C;padding:16px;display:flex;flex-direction:column}.arte b{font:800 32px/1 "Barlow Condensed",sans-serif}.arte i{font:600 19px/1.2 "Barlow Condensed",sans-serif;margin-top:6px}
+.arte span{position:absolute;left:18%;right:18%;bottom:14%;height:26%;border-radius:10px 10px 4px 4px;background:linear-gradient(#fff 34%,#8E2F45 34% 46%,#fff 46% 62%,#8E2F45 62% 74%,#fff 74%);box-shadow:0 10px 0 -3px #5A1E2C}.arte span:before{content:"";position:absolute;left:50%;top:-24px;width:6px;height:24px;margin-left:-3px;background:#8E2F45;border-radius:3px}
+.st .ck{list-style:none;padding:0}.ck li:before{content:"✓";font-weight:700;color:#0E7A4D;margin-right:8px}.ck li.no{color:#A3182C}.ck li.no:before{content:"✕";color:#A3182C}
 .big{background:var(--y);color:#111}
 .big .w{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
 .big ul{padding-left:20px;margin:16px 0 0}.big li{margin-bottom:6px}
@@ -103,6 +110,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
 .fx .cast figure{animation:up .9s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--k)*110ms)}
 @keyframes up{from{opacity:0;transform:translateY(80px)}}
 
+@media(max-width:620px){.mt{flex-direction:column;align-items:stretch;text-align:center;gap:10px;padding:14px;font-size:17px}}
 @media(max-width:980px){.team{grid-template-columns:repeat(2,minmax(0,1fr))}.team .hc:last-child{grid-column:1/-1}}
 @media(max-width:820px){
  section{padding:56px 0}
@@ -136,7 +144,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
     <p class="s">Cinco superagentes de IA para instalar no seu Claude. Um decide o que postar, outro escreve, outro cria a arte e edita o vídeo, outro confere tudo antes de sair, e outro guarda tudo o que você já disse. É o mesmo time que trabalha na Liga do Marketing todo dia. Você aprova, eles fazem.</p>
     <div class="row"><a class="btn" href="#time">Quero o time por R$ 997</a><a class="btn o" href="#linha">Ver como eles trabalham</a></div>
   </div>
-  <div class="cast" id="cast"><figure style="--c:#9B4DFF;--o:30;--k:0"><img src="img/mare-alta.webp" alt="Maré Alta, A estrategista"><figcaption>Maré Alta</figcaption></figure><figure style="--c:#12C6B0;--o:0;--k:1"><img src="img/supercopy.webp" alt="Supercopy, O redator"><figcaption>Supercopy</figcaption></figure><figure style="--c:#9AA3AD;--o:40;--k:2"><img src="img/grafite.webp" alt="Grafite, O designer e editor"><figcaption>Grafite</figcaption></figure><figure style="--c:#FF6B5B;--o:10;--k:3"><img src="img/olho-vivo.webp" alt="Olho Vivo, O revisor"><figcaption>Olho Vivo</figcaption></figure><figure style="--c:#4E6BFF;--o:-20;--k:4"><img src="img/doutor-registro.webp" alt="Doutor Registro, A memória do time"><figcaption>Doutor Registro</figcaption></figure></div>
+  <div class="cast" id="cast"><figure style="--c:#9B4DFF;--o:30;--k:0"><picture><source media="(max-width:820px)" srcset="img/mare-alta-m.webp"><img src="img/mare-alta.webp" alt="Maré Alta, A estrategista"></picture><figcaption>Maré Alta</figcaption></figure><figure style="--c:#12C6B0;--o:0;--k:1"><picture><source media="(max-width:820px)" srcset="img/supercopy-m.webp"><img src="img/supercopy.webp" alt="Supercopy, O redator"></picture><figcaption>Supercopy</figcaption></figure><figure style="--c:#9AA3AD;--o:40;--k:2"><picture><source media="(max-width:820px)" srcset="img/grafite-m.webp"><img src="img/grafite.webp" alt="Grafite, O designer e editor"></picture><figcaption>Grafite</figcaption></figure><figure style="--c:#FF6B5B;--o:10;--k:3"><picture><source media="(max-width:820px)" srcset="img/olho-vivo-m.webp"><img src="img/olho-vivo.webp" alt="Olho Vivo, O revisor"></picture><figcaption>Olho Vivo</figcaption></figure><figure style="--c:#4E6BFF;--o:-20;--k:4"><picture><source media="(max-width:820px)" srcset="img/doutor-registro-m.webp"><img src="img/doutor-registro.webp" alt="Doutor Registro, A memória do time"></picture><figcaption>Doutor Registro</figcaption></figure></div>
 </div></header>
 
 <div class="w line-h" id="linha">
@@ -145,30 +153,31 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
   <p class="mute" style="max-width:40em;margin-top:12px">É por isso que funciona: quem decide não é quem escreve, quem escreve não é quem desenha, e quem revisa não fez o post. Role a página e acompanhe um post do começo ao fim.</p>
 </div>
 <section class="line"><div class="w">
-  <div class="stage"><div class="fr" id="fr"><img src="img/doutor-registro.webp" alt="" data-i="0" class="on"><img src="img/mare-alta.webp" alt="" data-i="1" loading="lazy"><img src="img/supercopy.webp" alt="" data-i="2" loading="lazy"><img src="img/grafite.webp" alt="" data-i="3" loading="lazy"><img src="img/olho-vivo.webp" alt="" data-i="4" loading="lazy"></div></div>
+  <div class="stage"><div class="fr" id="fr"><img src="img/doutor-registro.webp" alt="" data-i="0" loading="lazy" class="on"><img src="img/mare-alta.webp" alt="" data-i="1" loading="lazy"><img src="img/supercopy.webp" alt="" data-i="2" loading="lazy"><img src="img/grafite.webp" alt="" data-i="3" loading="lazy"><img src="img/olho-vivo.webp" alt="" data-i="4" loading="lazy"></div></div>
   <div class="steps" id="steps"><div class="st" style="--c:#4E6BFF" data-i="0">
 <img class="mob" src="img/doutor-registro.webp" alt="" loading="lazy">
 <span class="n">Passo 1 de 5 · Doutor Registro</span><h3>Tudo começa com o que você já disse</h3><div class="rl">A memória do time</div>
-<ul><li>Pega a reunião de pauta, um áudio seu ou uma ideia solta e transforma em decisões e ideias de post</li><li>Anota o que deu certo, o que o cliente pediu e o que mudou</li><li>Entrega tudo organizado para a Maré Alta decidir</li></ul><p class="not">Ele não decide o que postar. Ele garante que nenhuma ideia sua se perca.</p></div><div class="st" style="--c:#9B4DFF" data-i="1">
+<ul><li>Pega a reunião de pauta, um áudio seu ou uma ideia solta e transforma em decisões e ideias de post</li><li>Anota o que deu certo, o que o cliente pediu e o que mudou</li><li>Entrega tudo organizado para a Maré Alta decidir</li></ul><p class="not">Ele não decide o que postar. Ele garante que nenhuma ideia sua se perca.</p><div class="eg"><small>Exemplo: uma confeitaria</small><p>“Todo dia alguém pergunta se dá para encomendar bolo para hoje mesmo.”</p><p>Anotado: <b>dúvida que mais chega no balcão.</b></p></div></div><div class="st" style="--c:#9B4DFF" data-i="1">
 <img class="mob" src="img/mare-alta.webp" alt="" loading="lazy">
 <span class="n">Passo 2 de 5 · Maré Alta</span><h3>A Maré Alta decide o que vai para o ar</h3><div class="rl">A estrategista</div>
-<ul><li>Faz o radar do que está viralizando no seu nicho</li><li>Monta o plano do mês: o que postar, quando e por quê</li><li>Todo mês lê os números, mostra o que funcionou e o que muda</li></ul><p class="not">Ela não escreve nem desenha. Ela dá a direção e cobra o resultado.</p></div><div class="st" style="--c:#12C6B0" data-i="2">
+<ul><li>Faz o radar do que está viralizando no seu nicho</li><li>Monta o plano do mês: o que postar, quando e por quê</li><li>Todo mês lê os números, mostra o que funcionou e o que muda</li></ul><p class="not">Ela não escreve nem desenha. Ela dá a direção e cobra o resultado.</p><div class="eg"><small>Exemplo: uma confeitaria</small><p><b>Terça, 18h. Carrossel de 4 telas.</b></p><p>Tema: bolo para hoje mesmo. Motivo: é a dúvida que mais chega, e quem pergunta está pronto para comprar.</p></div></div><div class="st" style="--c:#12C6B0" data-i="2">
 <img class="mob" src="img/supercopy.webp" alt="" loading="lazy">
 <span class="n">Passo 3 de 5 · Supercopy</span><h3>O Supercopy escreve cada palavra</h3><div class="rl">O redator</div>
-<ul><li>Gancho, legenda, texto dos slides, roteiro de Reels e stories</li><li>Palavra simples, que o seu cliente entende de primeira</li><li>Sempre com um pedido claro no fim</li></ul><p class="not">Ele escreve a partir do plano da Maré, no tom da sua empresa.</p></div><div class="st" style="--c:#9AA3AD" data-i="3">
+<ul><li>Gancho, legenda, texto dos slides, roteiro de Reels e stories</li><li>Palavra simples, que o seu cliente entende de primeira</li><li>Sempre com um pedido claro no fim</li></ul><p class="not">Ele escreve a partir do plano da Maré, no tom da sua empresa.</p><div class="eg"><small>Exemplo: uma confeitaria</small><p>Capa: <b>Esqueceu o bolo? Ainda dá tempo.</b></p><p>Última tela: Peça no WhatsApp até as 14h e busque hoje.</p></div></div><div class="st" style="--c:#9AA3AD" data-i="3">
 <img class="mob" src="img/grafite.webp" alt="" loading="lazy">
 <span class="n">Passo 4 de 5 · Grafite</span><h3>O Grafite dá cara ao post</h3><div class="rl">O designer e editor</div>
-<ul><li>Cria imagens, capas e carrosséis com a identidade da sua marca</li><li>Edita os seus vídeos para Reels, ou te passa o passo a passo da edição quando o vídeo é grande demais</li><li>Pensa tudo para a tela do celular</li></ul><p class="not">Se a sua empresa tem manual de marca, ele segue o manual.</p></div><div class="st" style="--c:#FF6B5B" data-i="4">
+<ul><li>Cria imagens, capas e carrosséis com a identidade da sua marca</li><li>Edita os seus vídeos para Reels, ou te passa o passo a passo da edição quando o vídeo é grande demais</li><li>Pensa tudo para a tela do celular</li></ul><p class="not">Se a sua empresa tem manual de marca, ele segue o manual.</p><div class="eg"><small>Exemplo: uma confeitaria</small><div class="arte" role="img" aria-label="Capa do post: Esqueceu o bolo? Ainda dá tempo."><b>Esqueceu o bolo?</b><i>Ainda dá tempo.</i><span></span></div></div></div><div class="st" style="--c:#FF6B5B" data-i="4">
 <img class="mob" src="img/olho-vivo.webp" alt="" loading="lazy">
 <span class="n">Passo 5 de 5 · Olho Vivo</span><h3>O Olho Vivo confere tudo antes de sair</h3><div class="rl">O revisor</div>
-<ul><li>Erro de português, post repetido, regra do seu conselho profissional, cor errada</li><li>Quando reprova, explica o porquê para quem errou</li><li>Só depois disso o post chega para você aprovar</li></ul><p class="not">Errou aqui dentro. Nunca lá fora.</p></div><div class="st" style="--c:#E3E62A" data-i="1"><span class="n">E o ciclo recomeça</span><h3>Você aprova e agenda. A Maré mede.</h3><p class="mute" style="margin-top:8px">Com o post aprovado, a Maré Alta diz o melhor horário, e no fim do mês mostra o que trouxe gente nova. O Doutor Registro anota, e o próximo plano já nasce melhor.</p></div></div>
+<ul><li>Erro de português, post repetido, regra do seu conselho profissional, cor errada</li><li>Quando reprova, explica o porquê para quem errou</li><li>Só depois disso o post chega para você aprovar</li></ul><p class="not">Errou aqui dentro. Nunca lá fora.</p><div class="eg"><small>Exemplo: uma confeitaria</small><ul class="ck"><li>Português</li><li>Horário igual ao da loja</li><li>Cores da marca</li><li class="no">Faltou o endereço na última tela. Volta para o Supercopy.</li></ul></div></div><div class="st" style="--c:#E3E62A" data-i="1"><span class="n">E o ciclo recomeça</span><h3>Você aprova e agenda. A Maré mede.</h3><p class="mute" style="margin-top:8px">Com o post aprovado, a Maré Alta diz o melhor horário, e no fim do mês mostra o que trouxe gente nova. O Doutor Registro anota, e o próximo plano já nasce melhor.</p></div></div>
 </div></section>
 
 <section id="time"><div class="w">
   <span class="lm">O time de mídia social</span>
   <h2>Leve um herói ou o time inteiro</h2>
   <p class="mute" style="margin-top:12px;max-width:40em">Cada superagente vem com o manual que faz o seu Claude te guiar passo a passo. Pagamento único. Funciona no Claude, inclusive no plano gratuito.</p>
-  <div class="team" id="team"><div class="hc rv" style="--c:#9B4DFF"><img src="img/mare-alta-ret.webp" alt="" loading="lazy"><b>Maré Alta</b><span>A estrategista</span><div class="pr">R$ 397</div><a data-buy="" href="https://wa.me/5521998867022?text=Oi%2C%20Ighor.%20Quero%20o%20superagente%20Mar%C3%A9%20Alta%20(R%24%20397)." target="_blank" rel="noopener">Quero só este</a></div><div class="hc rv" style="--c:#12C6B0"><img src="img/supercopy-ret.webp" alt="" loading="lazy"><b>Supercopy</b><span>O redator</span><div class="pr">R$ 397</div><a data-buy="" href="https://wa.me/5521998867022?text=Oi%2C%20Ighor.%20Quero%20o%20superagente%20Supercopy%20(R%24%20397)." target="_blank" rel="noopener">Quero só este</a></div><div class="hc rv" style="--c:#9AA3AD"><img src="img/grafite-ret.webp" alt="" loading="lazy"><b>Grafite</b><span>O designer e editor</span><div class="pr">R$ 397</div><a data-buy="" href="https://wa.me/5521998867022?text=Oi%2C%20Ighor.%20Quero%20o%20superagente%20Grafite%20(R%24%20397)." target="_blank" rel="noopener">Quero só este</a></div><div class="hc rv" style="--c:#FF6B5B"><img src="img/olho-vivo-ret.webp" alt="" loading="lazy"><b>Olho Vivo</b><span>O revisor</span><div class="pr">R$ 397</div><a data-buy="" href="https://wa.me/5521998867022?text=Oi%2C%20Ighor.%20Quero%20o%20superagente%20Olho%20Vivo%20(R%24%20397)." target="_blank" rel="noopener">Quero só este</a></div><div class="hc rv" style="--c:#4E6BFF"><img src="img/doutor-registro-ret.webp" alt="" loading="lazy"><b>Doutor Registro</b><span>A memória do time</span><div class="pr">R$ 397</div><a data-buy="" href="https://wa.me/5521998867022?text=Oi%2C%20Ighor.%20Quero%20o%20superagente%20Doutor%20Registro%20(R%24%20397)." target="_blank" rel="noopener">Quero só este</a></div></div>
+  <div class="team" id="team"><div class="hc rv" style="--c:#9B4DFF"><img src="img/mare-alta-av.webp" alt="" loading="lazy"><b>Maré Alta</b><span>A estrategista</span><div class="pr">R$ 397</div><button type="button" class="esc" data-id="mare-alta" aria-pressed="false" aria-label="Escolher Maré Alta">Escolher</button></div><div class="hc rv" style="--c:#12C6B0"><img src="img/supercopy-av.webp" alt="" loading="lazy"><b>Supercopy</b><span>O redator</span><div class="pr">R$ 397</div><button type="button" class="esc" data-id="supercopy" aria-pressed="false" aria-label="Escolher Supercopy">Escolher</button></div><div class="hc rv" style="--c:#9AA3AD"><img src="img/grafite-av.webp" alt="" loading="lazy"><b>Grafite</b><span>O designer e editor</span><div class="pr">R$ 397</div><button type="button" class="esc" data-id="grafite" aria-pressed="false" aria-label="Escolher Grafite">Escolher</button></div><div class="hc rv" style="--c:#FF6B5B"><img src="img/olho-vivo-av.webp" alt="" loading="lazy"><b>Olho Vivo</b><span>O revisor</span><div class="pr">R$ 397</div><button type="button" class="esc" data-id="olho-vivo" aria-pressed="false" aria-label="Escolher Olho Vivo">Escolher</button></div><div class="hc rv" style="--c:#4E6BFF"><img src="img/doutor-registro-av.webp" alt="" loading="lazy"><b>Doutor Registro</b><span>A memória do time</span><div class="pr">R$ 397</div><button type="button" class="esc" data-id="doutor-registro" aria-pressed="false" aria-label="Escolher Doutor Registro">Escolher</button></div></div>
+  <div class="mt" id="mt"><p id="mtx" aria-live="polite">Toque em <b>Escolher</b> nos heróis que você quer. A conta aparece aqui.</p><a class="btn" id="mtb" data-buy href="https://wa.me/5521998867022?text=Oi%2C%20Ighor.%20Quero%20o%20time%20de%20m%C3%ADdia%20social%20com%20os%205%20superagentes%20%28R%24%20997%29." target="_blank" rel="noopener">Quero o time por R$ 997</a></div>
 </div></section>
 
 <section class="big"><div class="w">
@@ -182,7 +191,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
     </ul>
   </div>
   <div class="box">
-    <div class="av" id="av"><img src="img/mare-alta-ret.webp" alt=""><img src="img/supercopy-ret.webp" alt=""><img src="img/grafite-ret.webp" alt=""><img src="img/olho-vivo-ret.webp" alt=""><img src="img/doutor-registro-ret.webp" alt=""></div>
+    <div class="av" id="av"><img src="img/mare-alta-av.webp" alt="" loading="lazy"><img src="img/supercopy-av.webp" alt="" loading="lazy"><img src="img/grafite-av.webp" alt="" loading="lazy"><img src="img/olho-vivo-av.webp" alt="" loading="lazy"><img src="img/doutor-registro-av.webp" alt="" loading="lazy"></div>
     <s>Separados: R$ 1.985</s>
     <div class="price">R$ <span id="cnt">997</span></div>
     <p class="mute">pagamento único</p>
@@ -218,7 +227,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
   <div style="margin-top:20px" id="faq"><details class="rv"><summary>O que é um superagente?</summary><p>É um agente de IA da Liga que você instala no seu Claude, o assistente de IA da Anthropic. Ele ensina o Claude a fazer uma função do jeito certo, sempre igual. Você instala uma vez e ele passa a trabalhar quando você pede.</p></details><details class="rv"><summary>Eles postam sozinhos no meu Instagram?</summary><p>Não. Eles planejam, escrevem, criam, revisam e organizam. Nada vai para o ar sem você aprovar, e quem publica ou agenda é você, no Instagram ou na ferramenta que você já usa.</p></details><details class="rv"><summary>Por que cinco heróis e não um só?</summary><p>Porque um agente que faz tudo faz tudo mais ou menos. Separando quem decide, quem escreve, quem cria e quem revisa, cada um fica bom no que faz, e um confere o trabalho do outro.</p></details><details class="rv"><summary>Preciso pagar o Claude?</summary><p>Não. Os superagentes funcionam também no plano gratuito do Claude. Nos planos pagos você consegue usar por mais tempo no dia. Antes de instalar, é preciso ligar nas configurações do Claude a opção de criar arquivos e executar código. O manual mostra onde.</p></details><details class="rv"><summary>Preciso saber programar?</summary><p>Não. O manual mostra cada clique, e o seu Claude te acompanha em cada etapa: você escreve “Começar” e ele conduz.</p></details><details class="rv"><summary>Posso comprar um herói só?</summary><p>Pode. Cada um custa R$ 397. O time completo, com os cinco, sai por R$ 997.</p></details><details class="rv"><summary>Qual a diferença entre os superagentes e a Presença 365?</summary><p>Com os superagentes, você mesmo faz, com o seu Claude e o passo a passo dos manuais. Na Presença 365, o time da Liga faz por você e você só aprova.</p></details><details class="rv"><summary>Como recebo?</summary><p>Você chama no WhatsApp, a gente combina o pagamento e envia os superagentes com os manuais. Se travar na instalação, é só responder na mesma conversa.</p></details></div>
 </div></section>
 
-<footer><div class="w">Liga do Marketing · Os heróis são personagens criados pela Liga para representar as funções do time. Dúvidas: WhatsApp <a href="https://wa.me/5521998867022">(21) 99886-7022</a> · <a href="https://ligadomarketing.com/">Conhecer a Liga do Marketing</a>.</div></footer>
+<footer><div class="w">Liga do Marketing · Os heróis são personagens criados pela Liga para representar as funções do time. Dúvidas: WhatsApp <a href="https://wa.me/5521998867022">(21) 99886-7022</a> · <a href="https://ligadomarketing.com/">Conhecer a Liga do Marketing</a> · <a href="https://ligadomarketing.com/privacidade/">Privacidade</a>.</div></footer>
 
 <script>
 {
@@ -226,23 +235,28 @@ const H=[
  {id:'doutor-registro',n:'Doutor Registro',c:'#4E6BFF',rl:'A memória do time',o:-20,
   t:'Tudo começa com o que você já disse',
   b:['Pega a reunião de pauta, um áudio seu ou uma ideia solta e transforma em decisões e ideias de post','Anota o que deu certo, o que o cliente pediu e o que mudou','Entrega tudo organizado para a Maré Alta decidir'],
-  x:'Ele não decide o que postar. Ele garante que nenhuma ideia sua se perca.'},
+  x:'Ele não decide o que postar. Ele garante que nenhuma ideia sua se perca.',
+  e:'<p>“Todo dia alguém pergunta se dá para encomendar bolo para hoje mesmo.”</p><p>Anotado: <b>dúvida que mais chega no balcão.</b></p>'},
  {id:'mare-alta',n:'Maré Alta',c:'#9B4DFF',rl:'A estrategista',o:30,
   t:'A Maré Alta decide o que vai para o ar',
   b:['Faz o radar do que está viralizando no seu nicho','Monta o plano do mês: o que postar, quando e por quê','Todo mês lê os números, mostra o que funcionou e o que muda'],
-  x:'Ela não escreve nem desenha. Ela dá a direção e cobra o resultado.'},
+  x:'Ela não escreve nem desenha. Ela dá a direção e cobra o resultado.',
+  e:'<p><b>Terça, 18h. Carrossel de 4 telas.</b></p><p>Tema: bolo para hoje mesmo. Motivo: é a dúvida que mais chega, e quem pergunta está pronto para comprar.</p>'},
  {id:'supercopy',n:'Supercopy',c:'#12C6B0',rl:'O redator',o:0,
   t:'O Supercopy escreve cada palavra',
   b:['Gancho, legenda, texto dos slides, roteiro de Reels e stories','Palavra simples, que o seu cliente entende de primeira','Sempre com um pedido claro no fim'],
-  x:'Ele escreve a partir do plano da Maré, no tom da sua empresa.'},
+  x:'Ele escreve a partir do plano da Maré, no tom da sua empresa.',
+  e:'<p>Capa: <b>Esqueceu o bolo? Ainda dá tempo.</b></p><p>Última tela: Peça no WhatsApp até as 14h e busque hoje.</p>'},
  {id:'grafite',n:'Grafite',c:'#9AA3AD',rl:'O designer e editor',o:40,
   t:'O Grafite dá cara ao post',
   b:['Cria imagens, capas e carrosséis com a identidade da sua marca','Edita os seus vídeos para Reels, ou te passa o passo a passo da edição quando o vídeo é grande demais','Pensa tudo para a tela do celular'],
-  x:'Se a sua empresa tem manual de marca, ele segue o manual.'},
+  x:'Se a sua empresa tem manual de marca, ele segue o manual.',
+  e:'<div class="arte" role="img" aria-label="Capa do post: Esqueceu o bolo? Ainda dá tempo."><b>Esqueceu o bolo?</b><i>Ainda dá tempo.</i><span></span></div>'},
  {id:'olho-vivo',n:'Olho Vivo',c:'#FF6B5B',rl:'O revisor',o:10,
   t:'O Olho Vivo confere tudo antes de sair',
   b:['Erro de português, post repetido, regra do seu conselho profissional, cor errada','Quando reprova, explica o porquê para quem errou','Só depois disso o post chega para você aprovar'],
-  x:'Errou aqui dentro. Nunca lá fora.'},
+  x:'Errou aqui dentro. Nunca lá fora.',
+  e:'<ul class="ck"><li>Português</li><li>Horário igual ao da loja</li><li>Cores da marca</li><li class="no">Faltou o endereço na última tela. Volta para o Supercopy.</li></ul>'},
 ];
 const X=[
  {id:'lady-foco',n:'Lady Foco',c:'#FF7A1A',tg:'Atendimento',pr:'R$ 397',
@@ -257,17 +271,17 @@ const order=['mare-alta','supercopy','grafite','olho-vivo','doutor-registro'];
 const box=id=>{const e=document.getElementById(id);return e.firstElementChild?{}:e};
 const byId=Object.fromEntries(H.map(h=>[h.id,h]));
 
-box('cast').innerHTML=order.map((id,k)=>{const h=byId[id];return `<figure style="--c:${h.c};--o:${h.o};--k:${k}"><img src="img/${id}.webp" alt="${esc(h.n)}, ${esc(h.rl)}"><figcaption>${esc(h.n)}</figcaption></figure>`}).join('');
+box('cast').innerHTML=order.map((id,k)=>{const h=byId[id];return `<figure style="--c:${h.c};--o:${h.o};--k:${k}"><picture><source media="(max-width:820px)" srcset="img/${id}-m.webp"><img src="img/${id}.webp" alt="${esc(h.n)}, ${esc(h.rl)}"></picture><figcaption>${esc(h.n)}</figcaption></figure>`}).join('');
 
-box('fr').innerHTML=H.map((h,i)=>`<img src="img/${h.id}.webp" alt="" data-i="${i}"${i?' loading="lazy"':''}>`).join('');
+box('fr').innerHTML=H.map((h,i)=>`<img src="img/${h.id}.webp" alt="" data-i="${i}" loading="lazy">`).join('');
 box('steps').innerHTML=H.map((h,i)=>`<div class="st" style="--c:${h.c}" data-i="${i}">
 <img class="mob" src="img/${h.id}.webp" alt="" loading="lazy">
 <span class="n">Passo ${i+1} de ${H.length} · ${esc(h.n)}</span><h3>${esc(h.t)}</h3><div class="rl">${esc(h.rl)}</div>
-<ul>${h.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p class="not">${esc(h.x)}</p></div>`).join('')
+<ul>${h.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p class="not">${esc(h.x)}</p><div class="eg"><small>Exemplo: uma confeitaria</small>${h.e}</div></div>`).join('')
  +`<div class="st" style="--c:#E3E62A" data-i="1"><span class="n">E o ciclo recomeça</span><h3>Você aprova e agenda. A Maré mede.</h3><p class="mute" style="margin-top:8px">Com o post aprovado, a Maré Alta diz o melhor horário, e no fim do mês mostra o que trouxe gente nova. O Doutor Registro anota, e o próximo plano já nasce melhor.</p></div>`;
 
-box('team').innerHTML=order.map(id=>{const h=byId[id];return `<div class="hc rv" style="--c:${h.c}"><img src="img/${id}-ret.webp" alt="" loading="lazy"><b>${esc(h.n)}</b><span>${esc(h.rl)}</span><div class="pr">R$ 397</div><a data-buy href="${wa('Oi, Ighor. Quero o superagente '+h.n+' (R$ 397).')}" target="_blank" rel="noopener">Quero só este</a></div>`}).join('');
-box('av').innerHTML=order.map(id=>`<img src="img/${id}-ret.webp" alt="">`).join('');
+box('team').innerHTML=order.map(id=>{const h=byId[id];return `<div class="hc rv" style="--c:${h.c}"><img src="img/${id}-av.webp" alt="" loading="lazy"><b>${esc(h.n)}</b><span>${esc(h.rl)}</span><div class="pr">R$ 397</div><button type="button" class="esc" data-id="${id}" aria-pressed="false" aria-label="Escolher ${esc(h.n)}">Escolher</button></div>`}).join('');
+box('av').innerHTML=order.map(id=>`<img src="img/${id}-av.webp" alt="" loading="lazy">`).join('');
 
 box('ex').innerHTML=X.map(x=>`<article class="xc rv" style="--c:${x.c}"><img src="img/${x.id}.webp" alt="${esc(x.n)}" loading="lazy"><div>
 <span class="tg">${esc(x.tg)}</span><h3>${esc(x.n)}</h3><p class="mute">${esc(x.d)}</p><p style="font-weight:600">“${esc(x.bd)}”</p>
@@ -290,6 +304,18 @@ const F=[
  ['Como recebo?','Você chama no WhatsApp, a gente combina o pagamento e envia os superagentes com os manuais. Se travar na instalação, é só responder na mesma conversa.'],
 ];
 box('faq').innerHTML=F.map(f=>`<details class="rv"><summary>${esc(f[0])}</summary><p>${esc(f[1])}</p></details>`).join('');
+
+/* monte o seu time: soma o preço e mostra quando o time inteiro sai mais barato */
+const brl=n=>'R$ '+n.toLocaleString('pt-BR'),mtx=document.getElementById('mtx'),mtb=document.getElementById('mtb'),MT0=mtx.innerHTML,sel=new Set();
+const TIME=['Quero o time por R$ 997','Oi, Ighor. Quero o time de mídia social com os 5 superagentes (R$ 997).'];
+document.getElementById('team').addEventListener('click',e=>{const b=e.target.closest('.esc');if(!b)return;const id=b.dataset.id;sel.has(id)?sel.delete(id):sel.add(id);
+ const on=sel.has(id);b.setAttribute('aria-pressed',on);b.textContent=on?'No seu time':'Escolher';b.closest('.hc').classList.toggle('sel',on);
+ const n=sel.size,t=n*397,nomes=order.filter(i=>sel.has(i)).map(i=>byId[i].n),lista=nomes.length>1?nomes.slice(0,-1).join(', ')+' e '+nomes.at(-1):nomes[0]||'';
+ let l=TIME;
+ if(!n)mtx.innerHTML=MT0;
+ else if(t<997){mtx.innerHTML=`<b>${lista}: ${brl(t)}.</b> ${n===2?'Com mais '+brl(997-t)+' você leva os cinco.':'O time com os cinco sai por R$ 997.'}`;l=[n===1?'Quero o '+lista:'Quero estes dois',`Oi, Ighor. Quero ${n===1?'o superagente':'os superagentes'} ${lista} (${brl(t)}).`];if(nomes[0]==='Maré Alta'&&n===1)l[0]='Quero a Maré Alta'}
+ else mtx.innerHTML=n===5?'<b>Os cinco separados: <s>R$ 1.985</s>. O time sai por R$ 997.</b>':`<b>${n===3?'Três':'Quatro'} separados: <s>${brl(t)}</s>. O time com os cinco sai por R$ 997.</b> Mais barato, e com ${n===3?'dois heróis':'um herói'} a mais.`;
+ mtb.textContent=l[0];mtb.href=wa(l[1])});
 
 document.addEventListener('click',e=>{const a=e.target.closest('a[href*="wa.me/"]');if(a&&window.fbq)fbq('track','Contact',{content_name:'superagentes: '+a.textContent.trim().slice(0,60)})});
 if(window.__TESTE)window.__FAQ=F;

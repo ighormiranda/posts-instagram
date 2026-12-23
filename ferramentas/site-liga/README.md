@@ -5,6 +5,10 @@
 - `og.html`: molde das imagens de compartilhamento (1200x630) em `liga-site/img/og-*.jpg`.
 - Perfil Pronto: página pronta na branch `claude/perfil-pronto`, fora do ar até confirmar a entrega.
 
+- `imagens.py`: cria as versões leves das artes (rodar só quando entrar arte nova).
+- `liga-site/404.html` e `liga-site/privacidade/`: páginas editadas direto.
+- Formulário do diagnóstico: só aparece quando o Worker tem `GHL_TOKEN` e `GHL_LOCATION` (ver `cloudflare/liga-home-worker.js`). Teste do Worker: `node cloudflare/teste-worker.js`.
+
 Gerar os arquivos publicados:
 
     NODE_PATH=/opt/node22/lib/node_modules python3 ferramentas/site-liga/build.py
