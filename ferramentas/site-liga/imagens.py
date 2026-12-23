@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Cria as versões leves das artes em liga-site/img (celular, cards e avatares).
 
-  <id>-m.webp   720 px: abertura e história no celular (vem de -lpm)
+  <id>-m.webp   640 px: abertura e história no celular (vem de -lpm)
   <id>-s.webp   440 px: cards (vem de -lpm)
   <id>-av.webp  200 px: avatares redondos (vem de -ret)
 Em superagentes-site/img: <id>-m.webp (400 px) e <id>-av.webp (200 px).
@@ -23,7 +23,7 @@ def leve(origem, sufixo, largura, q):
     return destino.stat().st_size
 
 
-jobs = [(p, '-m', 720, 70) for p in IMG.glob('*-lpm.webp')] + [(p, '-s', 440, 68) for p in IMG.glob('*-lpm.webp')] + [(p, '-av', 200, 74) for p in IMG.glob('*-ret.webp')]
+jobs = [(p, '-m', 640, 60) for p in IMG.glob('*-lpm.webp')] + [(p, '-s', 440, 68) for p in IMG.glob('*-lpm.webp')] + [(p, '-av', 200, 74) for p in IMG.glob('*-ret.webp')]
 SUP = IMG.parents[1] / 'superagentes-site' / 'img'
 jobs += [(p, '-av', 200, 74) for p in SUP.glob('*-ret.webp')]
 jobs += [(p, '-m', 400, 72) for p in SUP.glob('*.webp') if Image.open(p).size[0] == 640]

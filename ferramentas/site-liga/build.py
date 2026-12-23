@@ -13,7 +13,9 @@ import argparse, datetime, functools, html, http.server, json, pathlib, re, subp
 AQUI = pathlib.Path(__file__).resolve().parent
 SITE = AQUI.parent.parent / 'liga-site'
 BASE = 'https://ligadomarketing.com'
-PIXEL = "<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','366192342438521');fbq('track','PageView');</script>"
+# O Pixel entra no primeiro toque, rolagem ou movimento, ou 8 s depois de a página abrir, para não pesar na abertura.
+# Os eventos ficam na fila até lá. Quem sai antes disso ainda conta: a visita vai por um pedido leve no pagehide.
+PIXEL = """<script>!function(w,d,id){if(w.fbq)return;var n=w.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!w._fbq)w._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];n('init',id);n('track','PageView');var ok=0,ev=['pointerdown','touchstart','keydown','wheel','mousemove'];function vai(){if(ok)return;ok=1;var s=d.createElement('script');s.async=!0;s.src='https://connect.facebook.net/en_US/fbevents.js';d.head.appendChild(s)}ev.forEach(function(e){w.addEventListener(e,vai,{passive:!0,once:!0})});w.addEventListener('scroll',function(){if(w.scrollY>80)vai()},{passive:!0});w.addEventListener('load',function(){setTimeout(vai,8000)});w.addEventListener('pagehide',function(){if(ok)return;ok=1;fetch('https://www.facebook.com/tr/?id='+id+'&ev=PageView&noscript=1&dl='+encodeURIComponent(location.href)+'&rl='+encodeURIComponent(d.referrer),{mode:'no-cors',keepalive:!0,credentials:'include'}).catch(function(){})})}(window,document,'366192342438521')</script>"""
 SERVICO = {
     'mare-alta': ('Presença 365: posts no Instagram todo dia', 'Gestão de mídia social', [('Marola', 1200), ('Pororoca', 1800), ('Tsunami', 2400)]),
     'barao-do-roi': ('Gestão de tráfego pago', 'Tráfego pago (Meta Ads e Google Ads)', [('Gestão mensal', 3000)]),
@@ -41,9 +43,9 @@ const out=await Promise.all(slugs.map(async s=>{const c=await b.newContext({view
  const er=[];p.on('pageerror',e=>er.push(e.message));
  await p.route(u=>!u.href.startsWith(base),r=>r.abort());
  await p.addInitScript(()=>{window.__PATHMODE=1;window.__PRERENDER=1;window.__TESTE=1});
- await p.goto(base+'/'+(s?s+'/':''),{waitUntil:'load'});
+ await p.goto(base+'/'+(s?s+'/':''),{waitUntil:'load'});await p.waitForTimeout(150);
  const d=await p.evaluate(()=>{const a=document.getElementById('app').cloneNode(true);a.querySelectorAll('canvas').forEach(c=>{c.removeAttribute('width');c.removeAttribute('height')});
-  return {app:a.innerHTML,title:document.title,desc:document.querySelector('meta[name=description]').content,svc:window.__SVC}});
+  return {html:document.documentElement.getAttribute('style')||'',corpo:document.body.className,app:a.innerHTML,title:document.title,desc:document.querySelector('meta[name=description]').content,svc:window.__SVC}});
  if(er.length)throw new Error(s+': '+er.join('|'));return [s,d]}));
 await b.close();process.stdout.write(JSON.stringify(out))})().catch(e=>{console.error(e);process.exit(1)});
 """
@@ -92,7 +94,7 @@ def superagentes():
     head = f'''<link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Liga do Marketing"><meta property="og:locale" content="pt_BR"><meta property="og:url" content="{url}"><meta property="og:title" content="{t}"><meta property="og:description" content="{ds}">
 <meta property="og:image" content="{BASE}/img/og-superagentes.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="{BASE}/logo-liga.svg" type="image/svg+xml">
+<link rel="icon" href="/logo-liga.svg" type="image/svg+xml">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace('</', '<\\/')}</script>
 {PIXEL}
 </head>'''
@@ -148,6 +150,7 @@ def main():
         p = re.sub(r'<title>.*?</title>\n<meta name="description"[^>]*>\n', '', fonte, count=1, flags=re.S)
         p = p.replace('</style>\n</head>', '</style>\n' + head + '\n</head>', 1)
         p, n = re.subn(r'(<main id="app"[^>]*>).*?</main>', lambda m: m.group(1) + d['app'] + '</main>', p, count=1, flags=re.S)
+        p = p.replace('<html lang="pt-BR">', f'<html lang="pt-BR" style="{html.escape(d["html"])}">', 1).replace('<body>', f'<body class="{d["corpo"]}">', 1)
         assert n == 1 and 'rel="canonical"' in p, s
         dest = SITE / s / 'index.html'
         dest.parent.mkdir(exist_ok=True); dest.write_text(p)

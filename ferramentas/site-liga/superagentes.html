@@ -5,9 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Superagentes de IA para o Instagram da sua empresa | Liga do Marketing</title>
 <meta name="description" content="Cinco superagentes de IA para o Instagram da sua empresa sair todo dia: Maré Alta, Supercopy, Grafite, Olho Vivo e Doutor Registro. R$ 997 o time todo.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/condensed-800.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="/fonts/barlow-400.woff2" crossorigin>
 <style>
+@font-face{font-family:"Barlow";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/barlow-400.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/barlow-500.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/barlow-600.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/condensed-600.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/condensed-800.woff2) format("woff2")}
+
 :root{color-scheme:dark;--bg:#07050B;--bg2:#100A1A;--ink:#F3EEF9;--mute:#B9AECB;--y:#E3E62A;--line:#2A2138}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
@@ -41,11 +46,12 @@ section{padding:84px 0}
 .stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .6s,transform .9s}
 .stage img.on{opacity:1;transform:none}
 .steps{padding:30vh 0}
-.st{min-height:70vh;display:flex;flex-direction:column;justify-content:center;opacity:.28;transition:opacity .5s}
-.st.on{opacity:1}
-.st .n{font:800 18px "Barlow Condensed";color:var(--c)}
+.st{min-height:70vh;display:flex;flex-direction:column;justify-content:center;color:var(--mute);transition:color .5s}
+.st.on{color:var(--ink)}
+.st h3{transition:color .5s}
+.st .n{font:800 18px "Barlow Condensed";color:color-mix(in srgb,var(--c) 72%,#fff)}
 .st h3{font-size:clamp(34px,4vw,48px);margin:6px 0 4px}
-.st .rl{font:600 19px Barlow;color:var(--c);margin-bottom:12px}
+.st .rl{font:600 19px Barlow;color:color-mix(in srgb,var(--c) 72%,#fff);margin-bottom:12px}
 .st ul{margin:0;padding-left:20px}.st li{margin-bottom:6px}
 .st .not{margin-top:14px;font-size:15px;color:var(--mute);border-left:3px solid var(--c);padding-left:12px}
 .line-h{padding:84px 0 0}
@@ -117,7 +123,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
  .hero .w,.big .w{grid-template-columns:minmax(0,1fr)}
  .cast{height:40vh;order:-1}.cast figure{transform:none}
  .line .w{grid-template-columns:minmax(0,1fr)}.stage{display:none}.steps{padding:0 0 40px}
- .st{min-height:0;opacity:1;padding:26px 0;border-bottom:1px solid var(--line)}
+ .st{min-height:0;color:var(--ink);padding:26px 0;border-bottom:1px solid var(--line)}
  .st .mob{display:block;width:100%;max-width:360px;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:16px;border:2px solid var(--c);margin-bottom:16px}
  .line-h{padding:56px 20px 0}
  .ex,.pth{grid-template-columns:minmax(0,1fr)}
@@ -131,6 +137,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
 <div id="bar"></div>
 <div class="top"><div class="w"><a href="https://ligadomarketing.com/">Liga do Marketing</a><a class="btn" href="#time">Ver preços</a></div></div>
 
+<main>
 <header class="hero"><div class="w">
   <div>
     <span class="lm">Liga do Marketing · Superagentes</span>
@@ -202,6 +209,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
   <div style="margin-top:20px" id="faq"></div>
 </div></section>
 
+</main>
 <footer><div class="w">Liga do Marketing · Os heróis são personagens criados pela Liga para representar as funções do time. Dúvidas: WhatsApp <a href="https://wa.me/5521998867022">(21) 99886-7022</a> · <a href="https://ligadomarketing.com/">Conhecer a Liga do Marketing</a> · <a href="https://ligadomarketing.com/privacidade/">Privacidade</a>.</div></footer>
 
 <script>
