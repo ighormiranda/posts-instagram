@@ -16,9 +16,13 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0B3D2E">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 150'%3E%3Cpath d='M60 6 104 22v40c0 22-12 38-28 48H44C28 100 16 84 16 62V22Z' fill='%23F7F5EF' stroke='%230B3D2E' stroke-width='12'/%3E%3Ctext x='61' y='88' text-anchor='middle' font-family='Georgia,serif' font-size='74' fill='%23B08A3C'%3E3%3C/text%3E%3Cpath d='M8 114c20-6 38-4 52 8 14-12 32-14 52-8v14c-20-6-38-4-52 8-14-12-32-14-52-8Z' fill='%230B3D2E'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="https://raw.githubusercontent.com/ighormiranda/posts-instagram/main/armor3-fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="https://raw.githubusercontent.com/ighormiranda/posts-instagram/main/armor3-fonts/sourcesans3.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500 700;font-display:optional;src:url(https://raw.githubusercontent.com/ighormiranda/posts-instagram/main/armor3-fonts/cormorant.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:500 600;font-display:optional;src:url(https://raw.githubusercontent.com/ighormiranda/posts-instagram/main/armor3-fonts/cormorant-italic.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400 700;font-display:optional;src:url(https://raw.githubusercontent.com/ighormiranda/posts-instagram/main/armor3-fonts/sourcesans3.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+</style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"Organization","@id":"https://www.armor3academy.org/#org","name":"Armor 3 Academy","url":"https://www.armor3academy.org/","slogan":"Knowledge protects. Opportunity transforms.","description":"A financial education and professional development initiative for immigrant and American families, in English, Spanish and Portuguese. Educational content only. The Academy does not sell insurance.","knowsLanguage":["en","es","pt"]},
@@ -79,8 +83,9 @@ h1{font-size:clamp(40px,6vw,74px);letter-spacing:-.01em}
 .stage .ring{position:absolute;inset:6%;border-radius:50%;border:1px solid var(--line)}
 .stage .cap{position:absolute;left:0;right:0;bottom:-6px;text-align:center;font:700 12px var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--brass-d)}
 .steps{order:1;padding:0 0 18vh}
-.step{min-height:70svh;display:flex;flex-direction:column;justify-content:center;padding:4vh 0;opacity:.28;transition:opacity .5s}
-.step.on{opacity:1}
+.step{min-height:70svh;display:flex;flex-direction:column;justify-content:center;padding:4vh 0;position:relative}
+.step:before{content:"";position:absolute;left:-22px;top:26%;bottom:26%;width:3px;border-radius:2px;background:var(--brass);transform:scaleY(0);transition:transform .5s}
+.step.on:before{transform:scaleY(1)}
 .step h2{font-size:clamp(32px,3.6vw,48px);margin-bottom:16px}
 .step p{max-width:56ch;margin-bottom:12px}
 .step ul{list-style:none;margin:8px 0 14px;display:grid;gap:10px}
@@ -89,13 +94,13 @@ h1{font-size:clamp(40px,6vw,74px);letter-spacing:-.01em}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:999px;font:700 16px var(--sans);text-decoration:none;min-height:48px;border:0;cursor:pointer}
 .btn.primary{background:var(--green);color:#fff}
-.btn.brass{background:var(--brass);color:#fff}
+.btn.brass{background:var(--brass-d);color:#fff}
 .btn.ghost{border:1.5px solid var(--green);color:var(--green);background:transparent}
-.slogan{font-family:var(--serif);font-style:italic;color:var(--brass)}
+.slogan{font-family:var(--serif);font-style:italic;color:var(--brass-d)}
 
 /* hero (home) */
 .hero-title{font-size:clamp(46px,6.4vw,86px);line-height:1;letter-spacing:-.015em}
-.hero-title em{display:block;font-style:italic;color:var(--brass);font-weight:600}
+.hero-title em{display:block;font-style:italic;color:var(--brass-d);font-weight:600}
 .lead{font-size:clamp(19px,1.9vw,23px);color:var(--ink);max-width:40ch;margin-top:22px}
 .support{max-width:46ch;margin-top:10px}
 
@@ -117,6 +122,31 @@ details p{padding-bottom:14px}
 .notice{border-left:3px solid var(--brass);background:#fff;padding:14px 18px;border-radius:0 12px 12px 0;font-size:16px;margin:12px 0}
 .draft{display:inline-block;background:#FFF4DA;color:#6B4E12;font:700 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;border-radius:6px;padding:4px 10px;margin-bottom:10px}
 
+.blogwrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,6vw,80px) 30px}
+.q{width:100%;max-width:560px;font:400 17px var(--sans);border:1.5px solid rgba(11,61,46,.25);border-radius:999px;padding:12px 18px;background:#fff;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px}
+.chip{font:600 14px var(--sans);border:1.5px solid var(--line);background:#fff;color:var(--green);border-radius:999px;padding:9px 14px;cursor:pointer;min-height:44px}
+.chip.on{background:var(--green);color:#fff;border-color:var(--green)}
+.alist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.acard{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;text-decoration:none;color:var(--ink);transition:transform .2s,box-shadow .2s}
+.acard:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(11,61,46,.1)}
+.acard h2{font-size:27px;margin:2px 0 8px}
+.acard p{font-size:16px;flex:1}
+.acard small{font:700 14px var(--sans);color:var(--green);margin-top:12px}
+.art{max-width:720px;margin:0 auto;padding:clamp(36px,6vw,70px) 20px 70px}
+.art .backl{font:600 15px var(--sans);text-decoration:none;display:inline-block;margin-bottom:22px}
+.art .tag{margin-bottom:12px}
+.art h1{font-size:clamp(38px,5.4vw,58px)}
+.art .sum{font-size:clamp(19px,2vw,22px);margin:16px 0}
+.art .meta{font-size:15px;color:#55606B;margin-bottom:26px}
+.art h2{font-size:clamp(28px,3vw,36px);margin:34px 0 10px}
+.exbox{background:var(--green);color:#F7F5EF;border-radius:18px;padding:22px 24px;margin:30px 0}
+.exbox h3{color:var(--brass-l);font-size:24px;margin-bottom:6px}
+.chk{list-style:none;display:grid;gap:10px}
+.chk li{padding-left:34px;position:relative}
+.chk li:before{content:"";position:absolute;left:0;top:.2em;width:20px;height:20px;border:2px solid var(--brass-d);border-radius:5px}
+.srcs{font-size:14.5px;margin:18px 0}
+.rel{padding-left:20px;display:grid;gap:8px}
 /* forms */
 form.f{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:14px;max-width:560px}
 .f label{display:grid;gap:6px;font:600 15px var(--sans);color:var(--green)}
@@ -151,7 +181,7 @@ footer{background:var(--green);color:rgba(247,245,239,.86);padding:56px clamp(20
 footer .wm b{color:#fff}
 footer .wm i{color:#fff}
 footer .slogan{color:var(--brass-l);font-size:20px;margin-top:12px}
-footer h4{font:700 12px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--brass-l);margin-bottom:10px}
+footer .fh{font:700 12px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--brass-l);margin-bottom:10px}
 footer ul{list-style:none;display:grid;gap:6px}
 footer a{color:#fff;text-decoration:none;font-size:16px}
 footer a:hover{text-decoration:underline}
@@ -164,7 +194,8 @@ footer a:hover{text-decoration:underline}
   .stage-in{width:auto;height:92%;aspect-ratio:1/1.05}
   .stage .cap{display:none}
   .steps{padding-top:0;padding-bottom:4vh}
-  .step{min-height:auto;padding:6vh 0;opacity:1}
+  .step{min-height:auto;padding:6vh 0}
+  .step:before{display:none}
   .f .row{grid-template-columns:1fr}
   .fgrid{grid-template-columns:1fr}
   .hint{right:auto;left:50%;transform:translateX(-50%)}
@@ -439,6 +470,98 @@ pt:{
 }};
 var YT='https://www.youtube.com/@Armor3Academy', IG='https://www.instagram.com/armor3academy/';
 
+/* ---------- blog (Learn) ---------- */
+var UPD='2026-12-23';
+var BL={
+ en:{search:'Search the library',all:'All topics',read:'Read',upd:'Updated',draft:'Draft for review. Not published yet.',ex:'In practice',check:'Checklist',rel:'Keep learning',share:'Copy link',copied:'Link copied',back:'Back to the library',none:'No article found for this search.',min:'min read',src:'Where this comes from'},
+ es:{search:'Busca en la biblioteca',all:'Todos los temas',read:'Leer',upd:'Actualizado',draft:'Borrador para revisión. Aún no publicado.',ex:'En la práctica',check:'Lista de verificación',rel:'Sigue aprendiendo',share:'Copiar enlace',copied:'Enlace copiado',back:'Volver a la biblioteca',none:'Ningún artículo encontrado para esta búsqueda.',min:'min de lectura',src:'De dónde viene esta información'},
+ pt:{search:'Busque na biblioteca',all:'Todos os temas',read:'Ler',upd:'Atualizado em',draft:'Rascunho para revisão. Ainda não publicado.',ex:'Na prática',check:'Checklist',rel:'Continue aprendendo',share:'Copiar link',copied:'Link copiado',back:'Voltar para a biblioteca',none:'Nenhum artigo encontrado nesta busca.',min:'min de leitura',src:'De onde vem esta informação'}
+};
+var ART=[
+{id:'credit',topic:0,i:'card',slug:{en:'how-credit-works',es:'como-funciona-el-credito',pt:'como-funciona-o-credito'},
+ src:[['myFICO: what is in your credit score','https://www.myfico.com/credit-education/whats-in-your-credit-score'],['AnnualCreditReport.com','https://www.annualcreditreport.com/']],
+ en:{t:'How does credit work in the United States?',s:'Your credit history follows you to rent a home, buy a car and even get some jobs. Here is how it is measured and how to start from zero.',
+  b:[['The credit score','It is a number, usually from 300 to 850 in the FICO model, that tells lenders how you have handled credit. The higher it is, the easier and cheaper it tends to be to borrow.'],
+     ['What weighs the most','According to FICO, paying on time is about 35% of the score and how much of your limit you use is about 30%. Then come the age of your history, new credit and the mix of accounts.'],
+     ['Starting with no history','Many newcomers begin with a secured card: you leave a deposit and it becomes your limit. Use a small part of it and pay the full bill every month.'],
+     ['Check your report','Three bureaus keep your history: Equifax, Experian and TransUnion. You can see your reports for free at AnnualCreditReport.com, the official site.']],
+  x:'Maria opened a secured card with a 500 dollar limit. She uses it only for groceries, keeps the balance under 150 dollars and pays it in full every month. In a few months she has a history to show.',
+  c:['Set up automatic payment so you never miss a due date.','Use a small part of your limit.','Check your three reports at least once a year.','Never share card numbers by phone or message.']},
+ es:{t:'¿Cómo funciona el crédito en Estados Unidos?',s:'Tu historial de crédito te acompaña para alquilar una casa, comprar un auto e incluso conseguir algunos empleos. Así se mide y así se empieza desde cero.',
+  b:[['El puntaje de crédito','Es un número, normalmente de 300 a 850 en el modelo FICO, que muestra a los prestamistas cómo has manejado el crédito. Cuanto más alto, más fácil y barato suele ser pedir prestado.'],
+     ['Lo que más pesa','Según FICO, pagar a tiempo es cerca del 35% del puntaje y cuánto usas de tu límite es cerca del 30%. Después vienen la antigüedad del historial, el crédito nuevo y la mezcla de cuentas.'],
+     ['Empezar sin historial','Muchos recién llegados empiezan con una tarjeta asegurada: dejas un depósito y ese depósito es tu límite. Usa una parte pequeña y paga la factura completa cada mes.'],
+     ['Revisa tu reporte','Tres agencias guardan tu historial: Equifax, Experian y TransUnion. Puedes ver tus reportes gratis en AnnualCreditReport.com, el sitio oficial.']],
+  x:'María abrió una tarjeta asegurada con un límite de 500 dólares. La usa solo para el supermercado, mantiene el saldo por debajo de 150 dólares y paga todo cada mes. En pocos meses ya tiene historial para mostrar.',
+  c:['Activa el pago automático para no perder ninguna fecha.','Usa una parte pequeña de tu límite.','Revisa tus tres reportes al menos una vez al año.','Nunca compartas números de tarjeta por teléfono o mensaje.']},
+ pt:{t:'Como funciona o crédito nos Estados Unidos?',s:'Seu histórico de crédito acompanha você para alugar casa, comprar carro e até conseguir alguns empregos. Veja como ele é medido e como começar do zero.',
+  b:[['O credit score','É uma nota, normalmente de 300 a 850 no modelo FICO, que mostra aos credores como você usou o crédito até hoje. Quanto mais alta, mais fácil e mais barato costuma ser pegar dinheiro emprestado.'],
+     ['O que mais pesa','Segundo a FICO, pagar em dia é cerca de 35% da nota, e quanto você usa do seu limite é cerca de 30%. Depois vêm o tempo de histórico, o crédito novo e a mistura de contas.'],
+     ['Começar sem histórico','Muita gente que acabou de chegar começa com um cartão garantido (secured card): você deixa um depósito, e ele vira o seu limite. Use uma parte pequena e pague a fatura inteira todo mês.'],
+     ['Confira seu relatório','Três agências guardam o seu histórico: Equifax, Experian e TransUnion. Você vê os seus relatórios de graça no AnnualCreditReport.com, o site oficial.']],
+  x:'A Maria abriu um cartão garantido com limite de 500 dólares. Ela usa só no mercado, deixa o saldo abaixo de 150 dólares e paga a fatura inteira todo mês. Em poucos meses, já tem histórico para mostrar.',
+  c:['Ative o pagamento automático para não perder nenhum vencimento.','Use uma parte pequena do seu limite.','Confira os seus três relatórios pelo menos uma vez por ano.','Nunca passe número de cartão por telefone ou mensagem.']}},
+{id:'emergency',topic:1,i:'house',slug:{en:'emergency-fund',es:'fondo-de-emergencia',pt:'reserva-de-emergencia'},
+ src:[['FDIC: deposit insurance','https://www.fdic.gov/resources/deposit-insurance']],
+ en:{t:'Emergency fund: where do I start?',s:'A car repair or a month without work should not turn into debt. An emergency fund is money set aside only for that.',
+  b:[['What it is for','It covers what you did not plan: a medical bill, a broken car, a gap between jobs. It is not for trips or shopping.'],
+     ['How much to save','A common guide is three to six months of essential expenses: rent, food, transportation and bills. If that sounds far away, start with one month. A first goal you can reach is worth more than a big one you give up on.'],
+     ['Where to keep it','In a separate savings account, easy to reach but out of your daily card. In banks insured by the FDIC, deposits are protected up to 250,000 dollars per depositor, per bank, per ownership category.']],
+  x:'A family spends 3,000 dollars a month on essentials. Their first goal is one month: 3,000 dollars. Saving 150 dollars every paycheck, every two weeks, they get there in about 10 months.',
+  c:['Add up your essential monthly expenses.','Choose a first goal of one month.','Open a separate savings account.','Set an automatic transfer on payday.','Use it only for real emergencies, then refill it.']},
+ es:{t:'Fondo de emergencia: ¿por dónde empiezo?',s:'Un arreglo del auto o un mes sin trabajo no debería convertirse en deuda. El fondo de emergencia es dinero guardado solo para eso.',
+  b:[['Para qué sirve','Cubre lo que no planeaste: una cuenta médica, un auto averiado, un tiempo entre empleos. No es para viajes ni compras.'],
+     ['Cuánto ahorrar','Una guía común es de tres a seis meses de gastos esenciales: alquiler, comida, transporte y cuentas. Si te parece lejos, empieza con un mes. Una primera meta alcanzable vale más que una meta grande que abandonas.'],
+     ['Dónde guardarlo','En una cuenta de ahorros separada, fácil de usar pero fuera de tu tarjeta del día a día. En bancos asegurados por la FDIC, los depósitos están protegidos hasta 250,000 dólares por depositante, por banco y por categoría de titularidad.']],
+  x:'Una familia gasta 3,000 dólares al mes en lo esencial. Su primera meta es un mes: 3,000 dólares. Ahorrando 150 dólares en cada pago, cada dos semanas, llegan en unos 10 meses.',
+  c:['Suma tus gastos esenciales del mes.','Elige una primera meta de un mes.','Abre una cuenta de ahorros separada.','Programa una transferencia automática el día de pago.','Úsalo solo en emergencias reales y después vuelve a llenarlo.']},
+ pt:{t:'Reserva de emergência: por onde começar?',s:'Um conserto no carro ou um mês sem trabalho não deveria virar dívida. A reserva de emergência é um dinheiro guardado só para isso.',
+  b:[['Para que serve','Ela cobre o que você não planejou: uma conta médica, o carro quebrado, um tempo entre um emprego e outro. Não é para viagem nem para compras.'],
+     ['Quanto guardar','Uma referência comum é de três a seis meses dos gastos essenciais: aluguel, comida, transporte e contas. Se parecer longe, comece com um mês. Uma primeira meta que dá para alcançar vale mais que uma meta grande que você abandona.'],
+     ['Onde guardar','Numa conta poupança separada (savings account), fácil de acessar, mas fora do cartão do dia a dia. Em bancos segurados pelo FDIC, os depósitos ficam protegidos até 250 mil dólares por depositante, por banco e por categoria de titularidade.']],
+  x:'Uma família gasta 3 mil dólares por mês com o essencial. A primeira meta é um mês: 3 mil dólares. Guardando 150 dólares a cada pagamento, de duas em duas semanas, ela chega lá em cerca de 10 meses.',
+  c:['Some os gastos essenciais do mês.','Escolha uma primeira meta de um mês.','Abra uma conta poupança separada.','Programe uma transferência automática no dia do pagamento.','Use só em emergência de verdade, e depois reponha.']}},
+{id:'scams',topic:0,i:'shield',slug:{en:'recognize-financial-scams',es:'reconocer-fraudes-financieros',pt:'como-reconhecer-golpes'},
+ src:[['FTC: ReportFraud.ftc.gov','https://reportfraud.ftc.gov/'],['IRS: recognize tax scams','https://www.irs.gov/newsroom/tax-scams-consumer-alerts'],['USCIS: avoid scams','https://www.uscis.gov/scams-fraud-and-misconduct/avoid-scams']],
+ en:{t:'How to recognize a financial scam',s:'Scammers use urgency and fear, and they often target people who are still learning how things work in a new country. A few signs give them away.',
+  b:[['The signs','They rush you, ask you to pay with gift cards, wire transfers or cryptocurrency, ask for your Social Security number or bank details, or threaten arrest or deportation.'],
+     ['Government does not work like that','The IRS usually contacts people first by mail and does not demand payment with gift cards. Immigration agencies do not call asking for money over the phone.'],
+     ['The notario trap','In the United States, a notary public is not a lawyer. Only attorneys and accredited representatives can give immigration legal advice. USCIS warns about this scam.'],
+     ['If it happened','Stop paying, write down everything, call your bank and report it at ReportFraud.ftc.gov.']],
+  x:'José got a call from someone who said he was from immigration. He said José owed a fine and had to pay today with gift cards. José hung up, called the official number on the agency website and confirmed it was a scam.',
+  c:['Hang up and call back using the official number.','Never pay with gift cards.','Never share your Social Security number by phone.','Talk to someone you trust before paying anything urgent.','Report it at ReportFraud.ftc.gov.']},
+ es:{t:'Cómo reconocer un fraude financiero',s:'Los estafadores usan la prisa y el miedo, y muchas veces buscan a personas que todavía están aprendiendo cómo funciona un país nuevo. Algunas señales los delatan.',
+  b:[['Las señales','Te apuran, piden pago con tarjetas de regalo, transferencias o criptomonedas, piden tu número de Seguro Social o datos bancarios, o amenazan con arresto o deportación.'],
+     ['El gobierno no funciona así','El IRS normalmente se comunica primero por correo y no exige pagos con tarjetas de regalo. Las agencias de inmigración no llaman para pedir dinero por teléfono.'],
+     ['La trampa del notario','En Estados Unidos, un notario público no es abogado. Solo los abogados y los representantes acreditados pueden dar asesoría legal de inmigración. USCIS advierte sobre este fraude.'],
+     ['Si ya pasó','Deja de pagar, anota todo, llama a tu banco y repórtalo en ReportFraud.ftc.gov.']],
+  x:'José recibió una llamada de alguien que decía ser de inmigración. Le dijo que debía una multa y que tenía que pagar hoy con tarjetas de regalo. José colgó, llamó al número oficial del sitio de la agencia y confirmó que era un fraude.',
+  c:['Cuelga y vuelve a llamar al número oficial.','Nunca pagues con tarjetas de regalo.','Nunca compartas tu número de Seguro Social por teléfono.','Habla con alguien de confianza antes de pagar algo urgente.','Repórtalo en ReportFraud.ftc.gov.']},
+ pt:{t:'Como reconhecer um golpe financeiro',s:'O golpista usa pressa e medo, e muitas vezes procura quem ainda está aprendendo como as coisas funcionam num país novo. Alguns sinais entregam o golpe.',
+  b:[['Os sinais','Ele apressa você, pede pagamento em gift card, transferência ou criptomoeda, pede o seu Social Security ou dados do banco, ou ameaça com prisão ou deportação.'],
+     ['O governo não age assim','O IRS costuma fazer o primeiro contato por carta e não cobra pagamento em gift card. Órgãos de imigração não ligam pedindo dinheiro por telefone.'],
+     ['A armadilha do notário','Nos Estados Unidos, o notary public não é advogado. Só advogados e representantes credenciados podem dar orientação jurídica de imigração. O USCIS alerta para esse golpe.'],
+     ['Se já aconteceu','Pare de pagar, anote tudo, ligue para o seu banco e denuncie em ReportFraud.ftc.gov.']],
+  x:'O José recebeu uma ligação de alguém que dizia ser da imigração. A pessoa disse que ele devia uma multa e precisava pagar hoje, em gift card. O José desligou, ligou para o número oficial do site do órgão e confirmou que era golpe.',
+  c:['Desligue e ligue de volta para o número oficial.','Nunca pague com gift card.','Nunca passe o seu Social Security por telefone.','Converse com alguém de confiança antes de pagar algo urgente.','Denuncie em ReportFraud.ftc.gov.']}}
+];
+function artBySlug(l,s){return ART.filter(function(a){return a.slug[l]===s})[0]}
+function artHref(a,l){return href('learn',l)+a.slug[l]+'/'}
+function mins(a,l){var w=[a[l].s].concat(a[l].b.map(function(x){return x[1]})).concat([a[l].x]).concat(a[l].c).join(' ').split(/\s+/).length;return Math.max(2,Math.round(w/200))}
+function fmtDate(l){var d=new Date(UPD+'T12:00:00');return d.toLocaleDateString(l==='en'?'en-US':l==='es'?'es-US':'pt-BR',{day:'numeric',month:'long',year:'numeric'})}
+function blogList(l){var b=BL[l],t=C[l].learn.topics;
+ return '<div class="blog"><label class="sr" for="q">'+esc(b.search)+'</label><input id="q" class="q" type="search" placeholder="'+esc(b.search)+'"><div class="chips" role="group"><button type="button" class="chip on" data-t="-1">'+esc(b.all)+'</button>'+t.map(function(x,k){return '<button type="button" class="chip" data-t="'+k+'">'+esc(x.h)+'</button>'}).join('')+'</div><div class="alist">'+ART.map(function(a){var x=a[l];return '<a class="acard" data-topic="'+a.topic+'" data-text="'+esc((x.t+' '+x.s).toLowerCase())+'" href="'+artHref(a,l)+'"><span class="tag">'+esc(t[a.topic].h)+'</span><h2>'+esc(x.t)+'</h2><p>'+esc(x.s)+'</p><small>'+mins(a,l)+' '+esc(b.min)+' · '+esc(b.read)+' &rarr;</small></a>'}).join('')+'</div><p class="none" hidden>'+esc(b.none)+'</p></div>'}
+function article(l,a){var x=a[l],b=BL[l];
+ var rel=ART.filter(function(o){return o!==a}).map(function(o){return '<li><a href="'+artHref(o,l)+'">'+esc(o[l].t)+'</a></li>'}).join('');
+ return '<article class="art"><a class="backl" href="'+href('learn',l)+'">&larr; '+esc(b.back)+'</a><span class="tag">'+esc(C[l].learn.topics[a.topic].h)+'</span><h1>'+esc(x.t)+'</h1><p class="sum">'+esc(x.s)+'</p><p class="meta"><span class="draft">'+esc(b.draft)+'</span><br>'+esc(b.upd)+' '+fmtDate(l)+' · '+mins(a,l)+' '+esc(b.min)+'</p>'
+ +x.b.map(function(s){return '<h2>'+esc(s[0])+'</h2><p>'+esc(s[1])+'</p>'}).join('')
+ +'<div class="exbox"><h3>'+esc(b.ex)+'</h3><p>'+esc(x.x)+'</p></div><h2>'+esc(b.check)+'</h2><ul class="chk">'+x.c.map(function(c){return '<li>'+esc(c)+'</li>'}).join('')+'</ul>'
+ +fixed(l)+'<p class="srcs"><b>'+esc(b.src)+':</b> '+a.src.map(function(s){return '<a href="'+s[1]+'" target="_blank" rel="noopener">'+esc(s[0])+'</a>'}).join(' · ')+'</p>'
+ +'<div class="btns"><button type="button" class="btn ghost" id="share">'+esc(b.share)+'</button></div><h2>'+esc(b.rel)+'</h2><ul class="rel">'+rel+'</ul></article>'}
+function bindBlog(l){var q=document.getElementById('q');if(q){var t=-1;function f(){var v=q.value.trim().toLowerCase(),n=0;document.querySelectorAll('.acard').forEach(function(c){var ok=(t<0||+c.dataset.topic===t)&&(!v||c.dataset.text.indexOf(v)>=0);c.hidden=!ok;if(ok)n++});document.querySelector('.none').hidden=n>0}
+  q.addEventListener('input',f);document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){t=+c.dataset.t;document.querySelectorAll('.chip').forEach(function(o){o.classList.toggle('on',o===c)});f()})})}
+ var sh=document.getElementById('share');if(sh)sh.addEventListener('click',function(){var u=location.href;function done(){sh.textContent=BL[l].copied}try{navigator.clipboard.writeText(u).then(done,done)}catch(e){done()}})}
+
 /* ---------- builders ---------- */
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
 function ul(a){return '<ul>'+a.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'}
@@ -469,7 +592,7 @@ var PAGES={
   ],'')},
  about:function(l){var a=C[l].about;return head('Armor 3 Academy',a.h,a.intro)+story(a.s.map(function(s){return step({i:s.i,html:'<h2>'+esc(s.h)+'</h2>'+(s.p?'<p>'+esc(s.p)+'</p>':'')+(s.l?ul(s.l):'')})}).concat([step({i:'hands',html:'<h2>'+esc(C[l].nav.partners)+'</h2><p>'+esc(C[l].home.pa)+'</p><div class="btns"><a class="btn brass" href="'+href('partners',l)+'">'+esc(a.cta)+'</a></div>'})]))},
  programs:function(l){var a=C[l].programs;return head('Armor 3 Academy',a.h,a.intro)+story(a.s.map(function(s){return step({i:s.i,html:'<h2>'+esc(s.h)+'</h2><p>'+esc(s.p)+'</p><div class="btns"><a class="btn ghost" href="'+href(s.to,l)+'">'+esc(s.c)+'</a></div>'})}))},
- learn:function(l){var a=C[l].learn;return head('Armor 3 Academy',a.h,a.intro)+story([step({i:'library',html:'<div class="empty"><strong>'+esc(a.state)+'</strong><p>'+esc(a.stateP)+'</p></div>'})].concat(a.topics.map(function(s){return step({i:s.i,html:'<span class="tag">'+esc(a.soon)+'</span><h2>'+esc(s.h)+'</h2><p>'+esc(s.p)+'</p>'})})).concat([step({i:'play',html:'<h2>'+esc(a.vid_h)+'</h2><div class="video"><div>'+icon('play').replace('stroke="#0B3D2E"','stroke="#D2B46E"')+'<p>'+esc(a.vid)+'</p><p><a href="'+YT+'" target="_blank" rel="noopener">'+esc(a.vid_c)+' @Armor3Academy</a></p></div></div>'+fixed(l)})]))},
+ learn:function(l){var a=C[l].learn;return head('Armor 3 Academy',a.h,a.intro)+'<div class="blogwrap">'+blogList(l)+'</div>'+story(a.topics.map(function(s,k){var n=ART.filter(function(x){return x.topic===k});return step({i:s.i,html:(n.length?'':'<span class="tag">'+esc(a.soon)+'</span>')+'<h2>'+esc(s.h)+'</h2><p>'+esc(s.p)+'</p>'+(n.length?'<ul>'+n.map(function(x){return '<li><a href="'+artHref(x,l)+'">'+esc(x[l].t)+'</a></li>'}).join('')+'</ul>':'')})}).concat([step({i:'play',html:'<h2>'+esc(a.vid_h)+'</h2><div class="video"><div>'+icon('play').replace('stroke="#0B3D2E"','stroke="#D2B46E"')+'<p>'+esc(a.vid)+'</p><p><a href="'+YT+'" target="_blank" rel="noopener">'+esc(a.vid_c)+' @Armor3Academy</a></p></div></div>'+fixed(l)})]))},
  workshops:function(l){var a=C[l].workshops;return head('Armor 3 Academy',a.h,a.intro)+story([step({i:'calendar',html:'<div class="empty"><strong>'+esc(a.empty_h)+'</strong><p>'+esc(a.empty)+'</p></div>'}),step({i:'people',html:'<h2>'+esc(a.fmt_h)+'</h2>'+ul(a.fmt)}),step({i:'mail',html:'<h2>'+esc(a.notify_h)+'</h2>'+form('notify',l)})])},
  careers:function(l){var a=C[l].careers;return head('Armor 3 Academy',a.h,a.intro)+story(a.s.map(function(s){return step({i:s.i,html:'<h2>'+esc(s.h)+'</h2>'+(s.l?ul(s.l):'')+(s.form?form(s.form,l):'')})}))},
  partners:function(l){var a=C[l].partners;return head('Armor 3 Academy',a.h,a.intro)+story(a.s.map(function(s){return step({i:s.i,html:'<h2>'+esc(s.h)+'</h2>'+(s.l?ul(s.l):'')+(s.form?form(s.form,l):'')})}))},
@@ -481,29 +604,29 @@ function legal(l,k){var a=C[l][k];return head('Armor 3 Academy',a.h,'')+story([s
 
 /* ---------- render ---------- */
 var app=document.getElementById('app'),cur={l:'en',id:'home'};
-function parse(){var m=(location.hash||'').match(/^#\/(en|es|pt)\/?([^\/]*)/);var l=m?m[1]:null;
+function parse(){var m=(location.hash||'').match(/^#\/(en|es|pt)\/?([^\/]*)\/?([^\/]*)/);var l=m?m[1]:null;
  if(!l){var n=(navigator.language||'en').slice(0,2);l='en';if(!location.hash&&(n==='es'||n==='pt'))l=n}
- var s=m?m[2]:'';var r=R.filter(function(x){return x.s[l]===s})[0]||R[0];return {l:l,id:r.id}}
+ var s=m?m[2]:'';var r=R.filter(function(x){return x.s[l]===s})[0]||R[0];var sub=m?m[3]:'';var art=(r.id==='learn'&&sub)?artBySlug(l,sub):null;return {l:l,id:r.id,art:art}}
 function render(){
  cur=parse();var l=cur.l,t=C[l];document.documentElement.lang=l;
- app.innerHTML=PAGES[cur.id](l)+nextLink(l);
+ app.innerHTML=cur.art?article(l,cur.art):PAGES[cur.id](l)+nextLink(l);
  document.getElementById('nav').innerHTML=NAV.map(function(id){return '<a href="'+href(id,l)+'"'+(id===cur.id?' aria-current="page"':'')+'>'+esc(t.nav[id])+'</a>'}).join('');
- var langs=['en','es','pt'].map(function(x){return '<a href="'+href(cur.id,x)+'" lang="'+x+'" hreflang="'+x+'"'+(x===l?' aria-current="true"':'')+'>'+x.toUpperCase()+'</a>'}).join('');
+ var langs=['en','es','pt'].map(function(x){return '<a href="'+(cur.art?artHref(cur.art,x):href(cur.id,x))+'" lang="'+x+'" hreflang="'+x+'"'+(x===l?' aria-current="true"':'')+'>'+x.toUpperCase()+'</a>'}).join('');
  document.getElementById('langs').innerHTML=langs;
  document.getElementById('drawer').innerHTML=['home'].concat(NAV).concat(['faq']).map(function(id){return '<a href="'+href(id,l)+'">'+esc(t.nav[id])+'</a>'}).join('')+'<div class="langs">'+langs+'</div>';
  var ct=document.getElementById('ctaTop');ct.textContent=t.start;ct.href=href('learn',l);
  document.querySelector('[data-home]').href=href('home',l);
  document.getElementById('menuBtn').textContent=t.menu;document.getElementById('skip').textContent=t.skip;document.getElementById('hintTxt').textContent=t.scroll;
  document.getElementById('footer').innerHTML=footer(l);
- document.title=(cur.id==='home'?'Armor 3 Academy | '+t.line.replace(/\.$/,''):t.nav[cur.id]+' | Armor 3 Academy');
+ document.title=cur.art?cur.art[l].t+' | Armor 3 Academy':(cur.id==='home'?'Armor 3 Academy | '+t.line.replace(/\.$/,''):t.nav[cur.id]+' | Armor 3 Academy');
  closeDrawer();document.body.classList.remove('scrolled');window.scrollTo(0,0);
- bindForms();setupStory();onScroll();
+ bindForms();bindBlog(l);setupStory();onScroll();
 }
 function nextLink(l){var i=ORDER.indexOf(cur.id);if(i<0)return '';var n=ORDER[(i+1)%ORDER.length];return '<div class="next"><a href="'+href(n,l)+'"><span><small>'+esc(C[l].next)+'</small><br><b>'+esc(C[l].nav[n])+'</b></span><span aria-hidden="true" style="font:600 40px var(--serif);color:var(--brass)">&rarr;</span></a></div>'}
 function footer(l){var t=C[l];var li=function(ids){return '<ul>'+ids.map(function(id){return '<li><a href="'+href(id,l)+'">'+esc(t.nav[id])+'</a></li>'}).join('')+'</ul>'};
  return '<div class="fgrid"><div><div class="brand" style="gap:12px;display:flex;align-items:center"><svg class="mark" style="width:46px;height:58px;background:#F7F5EF;border-radius:10px;padding:4px" aria-hidden="true"><use href="#emblem"/></svg><span class="wm"><b>ARMOR <span>3</span></b><i>ACADEMY</i></span></div><p class="slogan" lang="en">Knowledge protects. Opportunity transforms.</p><p style="margin-top:8px;font-size:16px">'+esc(t.line)+'</p></div>'
- +'<div><h4>'+esc(t.foot.explore)+'</h4>'+li(['about','programs','learn','workshops','careers','partners','faq','contact'])+'</div>'
- +'<div><h4>'+esc(t.foot.legal)+'</h4>'+li(['privacy','terms','disclaimer'])+'<h4 style="margin-top:22px">'+esc(t.foot.follow)+'</h4><ul><li><a href="'+IG+'" target="_blank" rel="noopener">Instagram @armor3academy</a></li><li><a href="'+YT+'" target="_blank" rel="noopener">YouTube @Armor3Academy</a></li></ul></div></div>'
+ +'<div><h2 class="fh">'+esc(t.foot.explore)+'</h2>'+li(['about','programs','learn','workshops','careers','partners','faq','contact'])+'</div>'
+ +'<div><h2 class="fh">'+esc(t.foot.legal)+'</h2>'+li(['privacy','terms','disclaimer'])+'<h2 class="fh" style="margin-top:22px">'+esc(t.foot.follow)+'</h2><ul><li><a href="'+IG+'" target="_blank" rel="noopener">Instagram @armor3academy</a></li><li><a href="'+YT+'" target="_blank" rel="noopener">YouTube @Armor3Academy</a></li></ul></div></div>'
  +'<p class="fline">'+esc(t.inst)+'</p>'}
 function bindForms(){document.querySelectorAll('form.f').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();if(f.website&&f.website.value)return;if(!f.reportValidity())return;f.classList.add('sent')})})}
 
