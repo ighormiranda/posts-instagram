@@ -132,8 +132,8 @@ def main():
         grafo.append({'@type': 'WebPage', 'url': url, 'name': d['title'], 'description': d['desc'], 'inLanguage': 'pt-BR',
                       'dateModified': data, 'isPartOf': {'@id': BASE + '/#site'}, 'about': {'@id': BASE + '/#org'}})
         t, ds = html.escape(d['title']), html.escape(d['desc'])
-        lcp = (hid or 'ighor') + '-lpm'
-        larga = lcp if hid in ('', 'ighor') else hid + '-lp'
+        lcp = (hid or 'ighor') + '-m'
+        larga = 'ighor-lpm' if hid in ('', 'ighor') else hid + '-lp'
         head = f'''<title>{t}</title>
 <meta name="description" content="{ds}">
 <link rel="canonical" href="{url}">
@@ -147,7 +147,7 @@ def main():
 {PIXEL}'''
         p = re.sub(r'<title>.*?</title>\n<meta name="description"[^>]*>\n', '', fonte, count=1, flags=re.S)
         p = p.replace('</style>\n</head>', '</style>\n' + head + '\n</head>', 1)
-        p, n = re.subn(r'<main id="app">.*?</main>', lambda m: '<main id="app">' + d['app'] + '</main>', p, count=1, flags=re.S)
+        p, n = re.subn(r'(<main id="app"[^>]*>).*?</main>', lambda m: m.group(1) + d['app'] + '</main>', p, count=1, flags=re.S)
         assert n == 1 and 'rel="canonical"' in p, s
         dest = SITE / s / 'index.html'
         dest.parent.mkdir(exist_ok=True); dest.write_text(p)
