@@ -16,9 +16,13 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0A1F3C">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 6 88 20v30c0 22-16 38-38 46C28 88 12 72 12 50V20z' fill='%230A1F3C'/%3E%3Ctext x='50' y='66' text-anchor='middle' font-family='Georgia,serif' font-size='52' fill='%239A742A'%3E3%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="https://raw.githubusercontent.com/ighormiranda/posts-instagram/main/armor3-fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="https://raw.githubusercontent.com/ighormiranda/posts-instagram/main/armor3-fonts/sourcesans3.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500 700;font-display:optional;src:url(https://raw.githubusercontent.com/ighormiranda/posts-instagram/main/armor3-fonts/cormorant.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:500 600;font-display:optional;src:url(https://raw.githubusercontent.com/ighormiranda/posts-instagram/main/armor3-fonts/cormorant-italic.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400 700;font-display:optional;src:url(https://raw.githubusercontent.com/ighormiranda/posts-instagram/main/armor3-fonts/sourcesans3.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+</style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Armor 3 Risk & Insurance Partners LLC","alternateName":"Armor 3 Risk & Insurance","url":"https://armor3usa.com/","slogan":"Protection, trust, legacy.","description":"A life insurance agency being structured and licensed in Florida. It does not sell insurance yet. Current content is educational."}
 </script>
@@ -60,7 +64,7 @@ header{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;align-items:cente
 .eyebrow{font:600 12px var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--brass-d);margin-bottom:14px}
 h1{font-family:var(--serif);font-weight:600;color:var(--navy);font-size:clamp(40px,7vw,78px);line-height:1.02;letter-spacing:-.01em}
 .sub{font-family:var(--serif);font-size:clamp(21px,2.6vw,28px);color:var(--navy);margin-top:16px}
-.slogan{font-family:var(--serif);font-style:italic;font-size:clamp(20px,2.4vw,26px);color:var(--brass);margin-top:22px}
+.slogan{font-family:var(--serif);font-style:italic;font-size:clamp(20px,2.4vw,26px);color:var(--brass-d);margin-top:22px}
 .scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;font:600 11px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--navy);opacity:.75;transition:opacity .4s}
 .scroll-hint .mouse{width:22px;height:34px;border:2px solid var(--navy);border-radius:12px;position:relative}
 .scroll-hint .mouse:after{content:"";position:absolute;left:50%;top:6px;width:3px;height:7px;margin-left:-1.5px;background:var(--brass);border-radius:2px;animation:wheel 1.6s infinite}
@@ -74,7 +78,7 @@ body.scrolled .scroll-hint{opacity:0}
 .layer{transition:opacity .6s,transform .8s cubic-bezier(.2,.7,.2,1)}
 .words{display:flex;flex-direction:column;gap:clamp(16px,3vh,30px)}
 @media (max-width:820px){.story .pin{align-content:center}}
-.word{opacity:.22;transition:opacity .5s}
+.word{opacity:.45;transition:opacity .5s}
 .word.on{opacity:1}
 .word h2{font-family:var(--serif);font-weight:600;font-size:clamp(38px,5.6vw,72px);line-height:1;color:#fff}
 .word h2 span{color:#C9A55A}
