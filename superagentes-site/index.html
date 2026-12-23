@@ -5,9 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Superagentes de IA para o Instagram da sua empresa | Liga do Marketing</title>
 <meta name="description" content="Cinco superagentes de IA para o Instagram da sua empresa sair todo dia: Maré Alta, Supercopy, Grafite, Olho Vivo e Doutor Registro. R$ 997 o time todo.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/condensed-800.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="/fonts/barlow-400.woff2" crossorigin>
 <style>
+@font-face{font-family:"Barlow";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/barlow-400.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/barlow-500.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/barlow-600.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/condensed-600.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/condensed-800.woff2) format("woff2")}
+
 :root{color-scheme:dark;--bg:#07050B;--bg2:#100A1A;--ink:#F3EEF9;--mute:#B9AECB;--y:#E3E62A;--line:#2A2138}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
@@ -41,11 +46,12 @@ section{padding:84px 0}
 .stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .6s,transform .9s}
 .stage img.on{opacity:1;transform:none}
 .steps{padding:30vh 0}
-.st{min-height:70vh;display:flex;flex-direction:column;justify-content:center;opacity:.28;transition:opacity .5s}
-.st.on{opacity:1}
-.st .n{font:800 18px "Barlow Condensed";color:var(--c)}
+.st{min-height:70vh;display:flex;flex-direction:column;justify-content:center;color:var(--mute);transition:color .5s}
+.st.on{color:var(--ink)}
+.st h3{transition:color .5s}
+.st .n{font:800 18px "Barlow Condensed";color:color-mix(in srgb,var(--c) 72%,#fff)}
 .st h3{font-size:clamp(34px,4vw,48px);margin:6px 0 4px}
-.st .rl{font:600 19px Barlow;color:var(--c);margin-bottom:12px}
+.st .rl{font:600 19px Barlow;color:color-mix(in srgb,var(--c) 72%,#fff);margin-bottom:12px}
 .st ul{margin:0;padding-left:20px}.st li{margin-bottom:6px}
 .st .not{margin-top:14px;font-size:15px;color:var(--mute);border-left:3px solid var(--c);padding-left:12px}
 .line-h{padding:84px 0 0}
@@ -117,7 +123,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
  .hero .w,.big .w{grid-template-columns:minmax(0,1fr)}
  .cast{height:40vh;order:-1}.cast figure{transform:none}
  .line .w{grid-template-columns:minmax(0,1fr)}.stage{display:none}.steps{padding:0 0 40px}
- .st{min-height:0;opacity:1;padding:26px 0;border-bottom:1px solid var(--line)}
+ .st{min-height:0;color:var(--ink);padding:26px 0;border-bottom:1px solid var(--line)}
  .st .mob{display:block;width:100%;max-width:360px;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:16px;border:2px solid var(--c);margin-bottom:16px}
  .line-h{padding:56px 20px 0}
  .ex,.pth{grid-template-columns:minmax(0,1fr)}
@@ -129,14 +135,15 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
 <link rel="canonical" href="https://superagentes.ligadomarketing.com/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Liga do Marketing"><meta property="og:locale" content="pt_BR"><meta property="og:url" content="https://superagentes.ligadomarketing.com/"><meta property="og:title" content="Superagentes de IA para o Instagram da sua empresa | Liga do Marketing"><meta property="og:description" content="Cinco superagentes de IA para o Instagram da sua empresa sair todo dia: Maré Alta, Supercopy, Grafite, Olho Vivo e Doutor Registro. R$ 997 o time todo.">
 <meta property="og:image" content="https://ligadomarketing.com/img/og-superagentes.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="https://ligadomarketing.com/logo-liga.svg" type="image/svg+xml">
+<link rel="icon" href="/logo-liga.svg" type="image/svg+xml">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Product", "name": "Superagentes da Liga do Marketing", "description": "Cinco superagentes de IA para o Instagram da sua empresa sair todo dia: Maré Alta, Supercopy, Grafite, Olho Vivo e Doutor Registro. R$ 997 o time todo.", "image": "https://ligadomarketing.com/img/og-superagentes.jpg", "brand": {"@type": "Brand", "name": "Liga do Marketing"}, "offers": [{"@type": "Offer", "name": "Time de mídia social, 5 superagentes", "price": "997", "priceCurrency": "BRL", "url": "https://superagentes.ligadomarketing.com/"}, {"@type": "Offer", "name": "Maré Alta", "price": "397", "priceCurrency": "BRL", "url": "https://superagentes.ligadomarketing.com/"}, {"@type": "Offer", "name": "Supercopy", "price": "397", "priceCurrency": "BRL", "url": "https://superagentes.ligadomarketing.com/"}, {"@type": "Offer", "name": "Grafite", "price": "397", "priceCurrency": "BRL", "url": "https://superagentes.ligadomarketing.com/"}, {"@type": "Offer", "name": "Olho Vivo", "price": "397", "priceCurrency": "BRL", "url": "https://superagentes.ligadomarketing.com/"}, {"@type": "Offer", "name": "Doutor Registro", "price": "397", "priceCurrency": "BRL", "url": "https://superagentes.ligadomarketing.com/"}, {"@type": "Offer", "name": "Lady Foco", "price": "397", "priceCurrency": "BRL", "url": "https://superagentes.ligadomarketing.com/"}, {"@type": "Offer", "name": "Shine e Shadow", "price": "397", "priceCurrency": "BRL", "url": "https://superagentes.ligadomarketing.com/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "O que é um superagente?", "acceptedAnswer": {"@type": "Answer", "text": "É um agente de IA da Liga que você instala no seu Claude, o assistente de IA da Anthropic. Ele ensina o Claude a fazer uma função do jeito certo, sempre igual. Você instala uma vez e ele passa a trabalhar quando você pede."}}, {"@type": "Question", "name": "Eles postam sozinhos no meu Instagram?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Eles planejam, escrevem, criam, revisam e organizam. Nada vai para o ar sem você aprovar, e quem publica ou agenda é você, no Instagram ou na ferramenta que você já usa."}}, {"@type": "Question", "name": "Por que cinco heróis e não um só?", "acceptedAnswer": {"@type": "Answer", "text": "Porque um agente que faz tudo faz tudo mais ou menos. Separando quem decide, quem escreve, quem cria e quem revisa, cada um fica bom no que faz, e um confere o trabalho do outro."}}, {"@type": "Question", "name": "Preciso pagar o Claude?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Os superagentes funcionam também no plano gratuito do Claude. Nos planos pagos você consegue usar por mais tempo no dia. Antes de instalar, é preciso ligar nas configurações do Claude a opção de criar arquivos e executar código. O manual mostra onde."}}, {"@type": "Question", "name": "Preciso saber programar?", "acceptedAnswer": {"@type": "Answer", "text": "Não. O manual mostra cada clique, e o seu Claude te acompanha em cada etapa: você escreve “Começar” e ele conduz."}}, {"@type": "Question", "name": "Posso comprar um herói só?", "acceptedAnswer": {"@type": "Answer", "text": "Pode. Cada um custa R$ 397. O time completo, com os cinco, sai por R$ 997."}}, {"@type": "Question", "name": "Qual a diferença entre os superagentes e a Presença 365?", "acceptedAnswer": {"@type": "Answer", "text": "Com os superagentes, você mesmo faz, com o seu Claude e o passo a passo dos manuais. Na Presença 365, o time da Liga faz por você e você só aprova."}}, {"@type": "Question", "name": "Como recebo?", "acceptedAnswer": {"@type": "Answer", "text": "Você chama no WhatsApp, a gente combina o pagamento e envia os superagentes com os manuais. Se travar na instalação, é só responder na mesma conversa."}}]}, {"@type": "ProfessionalService", "@id": "https://ligadomarketing.com/#org", "name": "Liga do Marketing", "url": "https://ligadomarketing.com/", "logo": "https://ligadomarketing.com/logo-liga.svg", "image": "https://ligadomarketing.com/img/og-liga.jpg", "email": "adm@ligadomarketing.com", "telephone": "+55 21 99886-7022", "priceRange": "R$ 297 a R$ 5.000", "address": {"@type": "PostalAddress", "addressLocality": "Niterói", "addressRegion": "RJ", "addressCountry": "BR"}, "areaServed": [{"@type": "Country", "name": "Brasil"}, {"@type": "Country", "name": "Estados Unidos"}], "sameAs": ["https://instagram.com/o.ighormiranda"], "founder": {"@id": "https://ligadomarketing.com/ighor-miranda/#ighor"}, "knowsLanguage": "pt-BR", "description": "Agência de marketing com superagentes de IA: Instagram todo dia (Presença 365), tráfego pago, SEO e GEO."}]}</script>
-<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','366192342438521');fbq('track','PageView');</script>
+<script>!function(w,d,id){if(w.fbq)return;var n=w.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!w._fbq)w._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];n('init',id);n('track','PageView');var ok=0,ev=['pointerdown','touchstart','keydown','wheel','mousemove'];function vai(){if(ok)return;ok=1;var s=d.createElement('script');s.async=!0;s.src='https://connect.facebook.net/en_US/fbevents.js';d.head.appendChild(s)}ev.forEach(function(e){w.addEventListener(e,vai,{passive:!0,once:!0})});w.addEventListener('scroll',function(){if(w.scrollY>80)vai()},{passive:!0});w.addEventListener('load',function(){setTimeout(vai,8000)});w.addEventListener('pagehide',function(){if(ok)return;ok=1;fetch('https://www.facebook.com/tr/?id='+id+'&ev=PageView&noscript=1&dl='+encodeURIComponent(location.href)+'&rl='+encodeURIComponent(d.referrer),{mode:'no-cors',keepalive:!0,credentials:'include'}).catch(function(){})})}(window,document,'366192342438521')</script>
 </head>
 <body>
 <div id="bar"></div>
 <div class="top"><div class="w"><a href="https://ligadomarketing.com/">Liga do Marketing</a><a class="btn" href="#time">Ver preços</a></div></div>
 
+<main>
 <header class="hero"><div class="w">
   <div>
     <span class="lm">Liga do Marketing · Superagentes</span>
@@ -227,6 +234,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
   <div style="margin-top:20px" id="faq"><details class="rv"><summary>O que é um superagente?</summary><p>É um agente de IA da Liga que você instala no seu Claude, o assistente de IA da Anthropic. Ele ensina o Claude a fazer uma função do jeito certo, sempre igual. Você instala uma vez e ele passa a trabalhar quando você pede.</p></details><details class="rv"><summary>Eles postam sozinhos no meu Instagram?</summary><p>Não. Eles planejam, escrevem, criam, revisam e organizam. Nada vai para o ar sem você aprovar, e quem publica ou agenda é você, no Instagram ou na ferramenta que você já usa.</p></details><details class="rv"><summary>Por que cinco heróis e não um só?</summary><p>Porque um agente que faz tudo faz tudo mais ou menos. Separando quem decide, quem escreve, quem cria e quem revisa, cada um fica bom no que faz, e um confere o trabalho do outro.</p></details><details class="rv"><summary>Preciso pagar o Claude?</summary><p>Não. Os superagentes funcionam também no plano gratuito do Claude. Nos planos pagos você consegue usar por mais tempo no dia. Antes de instalar, é preciso ligar nas configurações do Claude a opção de criar arquivos e executar código. O manual mostra onde.</p></details><details class="rv"><summary>Preciso saber programar?</summary><p>Não. O manual mostra cada clique, e o seu Claude te acompanha em cada etapa: você escreve “Começar” e ele conduz.</p></details><details class="rv"><summary>Posso comprar um herói só?</summary><p>Pode. Cada um custa R$ 397. O time completo, com os cinco, sai por R$ 997.</p></details><details class="rv"><summary>Qual a diferença entre os superagentes e a Presença 365?</summary><p>Com os superagentes, você mesmo faz, com o seu Claude e o passo a passo dos manuais. Na Presença 365, o time da Liga faz por você e você só aprova.</p></details><details class="rv"><summary>Como recebo?</summary><p>Você chama no WhatsApp, a gente combina o pagamento e envia os superagentes com os manuais. Se travar na instalação, é só responder na mesma conversa.</p></details></div>
 </div></section>
 
+</main>
 <footer><div class="w">Liga do Marketing · Os heróis são personagens criados pela Liga para representar as funções do time. Dúvidas: WhatsApp <a href="https://wa.me/5521998867022">(21) 99886-7022</a> · <a href="https://ligadomarketing.com/">Conhecer a Liga do Marketing</a> · <a href="https://ligadomarketing.com/privacidade/">Privacidade</a>.</div></footer>
 
 <script>
