@@ -1,0 +1,13 @@
+Até na semana do Natal a IA não parou. E o Claude dobrou o limite de uso até 3 de janeiro.
+
+1. Claude: saíram o Opus 5.6 e o Sonnet 5.6, com limite em dobro nos planos pagos
+2. Claude: cria peça em 3D a partir de foto ou desenho
+3. ChatGPT: anota sua reunião no Mac sem entrar na chamada (Business e Enterprise)
+4. ChatGPT: cria efeito sonoro, trilha e locução por texto
+5. Google Analytics: compara suas vendas com o Google Trends (ainda só em inglês)
+
+Arrasta pro lado que em cada slide tem o que isso muda no seu negócio.
+
+Toda sexta tem. Segue @o.ighormiranda pra não perder.
+
+Fontes: Anthropic (claude.com/changelog), VKTR, Daily AI, Crypto Briefing, OpenAI (notas de versão do ChatGPT), Neowin, MLQ.ai, Google (blog.google), Search Engine Journal.

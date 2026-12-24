@@ -1,0 +1,43 @@
+{
+ "id": "ia-2026-12-25",
+ "semana": "SEMANA DE 21 A 25/12",
+ "titulo": "O que saiu de IA essa semana\n*e o que muda pro seu negócio.*",
+ "foto": "escritorio/em-pe-escritorio-janela.jpg",
+ "itens": [
+  {
+   "empresa": "Anthropic",
+   "titulo": "Claude ganhou modelos novos: Opus 5.6 e Sonnet 5.6",
+   "texto": "Saiu na segunda (21/12), pelo mesmo preço. O Sonnet 5.6 está até no plano grátis. E nos planos pagos o limite de uso dobrou até 3 de janeiro.",
+   "pratica": "Aproveite o limite em dobro pra adiantar janeiro.",
+   "fonte": "Anthropic (claude.com/changelog, 21/12), VKTR e Daily AI"
+  },
+  {
+   "empresa": "Anthropic",
+   "titulo": "Claude agora cria peça em 3D a partir de foto ou desenho",
+   "texto": "Lançado na segunda (21/12), em beta: você descreve, manda foto ou rascunho e o Claude monta o modelo 3D, pronto pra imprimir. Nos planos Pro, Max e Ultra.",
+   "pratica": "Teste o protótipo do produto antes de pagar a fábrica.",
+   "fonte": "Anthropic (claude.com/changelog, 21/12) e Crypto Briefing"
+  },
+  {
+   "empresa": "OpenAI",
+   "titulo": "ChatGPT anota sua reunião sem entrar na chamada",
+   "texto": "Desde terça (22/12), no app de Mac: com o ok de todos, ele transcreve, responde dúvida na hora e já começa as tarefas combinadas. Só nos planos Business e Enterprise.",
+   "pratica": "Saia da reunião com ata e proposta já rascunhadas.",
+   "fonte": "OpenAI (notas de versão do ChatGPT, 22/12) e Neowin"
+  },
+  {
+   "empresa": "OpenAI",
+   "titulo": "ChatGPT agora cria efeito sonoro e trilha",
+   "texto": "Desde quarta (23/12), em todos os planos pagos: efeitos, ambiente, música instrumental e locução, tudo por texto, no modo Work. Não canta nem clona voz.",
+   "pratica": "Faça a trilha do seu Reels sem pagar banco de áudio.",
+   "fonte": "OpenAI (notas de versão do ChatGPT, 23/12) e MLQ.ai"
+  },
+  {
+   "empresa": "Google",
+   "titulo": "Google Analytics compara suas vendas com o Google Trends",
+   "texto": "Anunciado na segunda (21/12), em beta: a IA do Analytics diz se a queda é do mercado ou só sua. Por enquanto só em contas em inglês; português vem depois.",
+   "pratica": "Descubra se a queda é do mercado ou do seu site.",
+   "fonte": "Google (blog.google, 21/12) e Search Engine Journal"
+  }
+ ]
+}
