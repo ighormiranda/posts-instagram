@@ -27,7 +27,3 @@ altman-vg.jpg https://commons.wikimedia.org/wiki/Special:FilePath/%E2%80%9CSam_A
 openai-lupa.jpg https://commons.wikimedia.org/wiki/Special:FilePath/OpenAI_logo_with_magnifying_glass_(52916339167).jpg?width=2000
 mosseri.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Head_of_Instagram_Adam_Mosseri_META_(52321290009)_(cropped).jpg?width=1600
 instagram-celular.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Instagram_app_on_smartphone.jpg?width=2000
-mariah-c1.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Mariah_Carey_performing_at_Mariah_Carey's_Christmastime_2026_(1).jpg?width=1600
-mariah-c3.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Mariah_Carey_performing_at_Mariah_Carey's_Christmastime_2026_(3).jpg?width=1600
-mariah-c5.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Mariah_Carey_performing_at_Mariah_Carey's_Christmastime_2026_(5).jpg?width=1600
-mariah-r13.jpg https://commons.wikimedia.org/wiki/Special:FilePath/MariahRAH270519-13_(49620853143)_(cropped).jpg?width=1600

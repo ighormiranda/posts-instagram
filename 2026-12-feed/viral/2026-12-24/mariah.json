@@ -1,0 +1,64 @@
+{
+ "id": "mariah",
+ "telas": [
+  {
+   "cima": "Essa música saiu em 1994 *e só chegou ao 1º lugar em 2019.*",
+   "baixo": "E o seu melhor conteúdo, *está parado na gaveta?* Arrasta →",
+   "foto_cima": "terceiros/mariah.jpg",
+   "cy_cima": 0.15,
+   "credito": "Mariah Carey. Foto: Raph_PH (CC BY 2.0)"
+  },
+  {
+   "cima": "All I Want for Christmas Is You *saiu em 1994.*",
+   "baixo": "Só entrou no top 10 da Billboard *em 2017.*"
+  },
+  {
+   "cima": "Em 2019, *25 anos depois,* chegou ao 1º lugar.",
+   "baixo": "E voltou ao topo *todo fim de ano desde então.*"
+  },
+  {
+   "cima": "Em 2025, bateu o recorde de *mais semanas em 1º lugar:* 20.",
+   "baixo": "Neste dezembro, *voltou ao topo de novo.*"
+  }
+ ],
+ "quebra": {
+  "blocos": [
+   "A música *é a mesma.* O jeito de ouvir mudou.",
+   "A faixa é a mesma de 1994. Segundo a imprensa, o que pesou foi o streaming: as playlists de Natal passaram a recomendar a música todo dezembro. *Conteúdo bom, na época certa, continua rendendo.*"
+  ],
+  "foto": "terceiros/mariah-2.jpg",
+  "cy": 0.15
+ },
+ "dev": [
+  {
+   "chapeu": "Salva esse passo a passo",
+   "blocos": [
+    "Como achar o *seu hit escondido:*",
+    "Leva uns 20 minutos no Instagram."
+   ],
+   "itens": [
+    "*1.* Abra os Insights e veja os posts dos últimos 12 meses.",
+    "*2.* Ordene por salvamentos e compartilhamentos.",
+    "*3.* Separe os 3 que mais foram salvos.",
+    "*4.* Atualize o que mudou e publique de novo, com capa nova.",
+    "*5.* Anote a época em que ele foi bem e repita nela."
+   ]
+  },
+  {
+   "chapeu": "Por que repetir funciona",
+   "blocos": [
+    "Quem te segue hoje *não viu o post de um ano atrás.*",
+    "Quem chegou há pouco tempo nunca viu o que você postou no ano passado. E quem viu, esqueceu. A Mariah volta ao topo todo dezembro com a mesma faixa de 1994. *Repetir o que funcionou é estratégia.*"
+   ]
+  }
+ ],
+ "cta": null,
+ "leitura": {
+  "texto": "Muito dono de empresa acha que precisa inventar tudo do zero toda semana. Cansa, e o melhor que ele já fez fica esquecido no feed. *O conteúdo que já provou resultado merece voltar.*",
+  "frase": "Seu melhor post *merece uma segunda chance.*"
+ },
+ "opiniao": "Antes de criar o próximo post do zero, olhe pra trás. *O que já funcionou é o atalho mais barato pro próximo resultado.* Com a ajuda dos nossos superagentes, dá pra achar e atualizar esses posts em minutos.",
+ "convite": {
+  "texto": "Se você quer tirar mais resultado do que já postou, me segue. Aqui eu ensino marketing pra dono de empresa *sem precisar começar do zero toda semana.*"
+ }
+}

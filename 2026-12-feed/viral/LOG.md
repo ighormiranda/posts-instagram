@@ -112,3 +112,9 @@ Conferir antes de escolher: assunto e molde dos últimos 14 dias não se repetem
 - Fontes: estudo "O que as IAs recomendam no Natal", Murmur Marketing, via Exame e Mercado&Consumo (22/12/2026): 1.200 perguntas x5; ChatGPT Amazon 39%, ML 31%, Magalu 23%; Google AIO fonte Instagram 46%; 32% primeira loja diferente; 5% mesmo conjunto.
 - Foto: Otávio Nogueira (CC BY 2.0), Commons. Slide para salvar: 6 (checklist de 5 itens).
 - HighLevel ligada à subconta JUFszABBnjTP0anoLpKD: imagens e legenda mandadas ao Ighor (project-files/instagram-ighor/viral-2026-12-23/).
+
+## 2026-12-24 · Mariah Carey: o hit que levou 25 anos pra chegar ao topo (NÃO agendado)
+- Tipo: história de famoso + lição (reaproveitar o conteúdo que já funcionou). Molde: cav3 normal, capa com rosto + "Arrasta →".
+- Fontes: NPR 18/12/2025 (1994; top 10 só em 2017; 1º lugar em 2019 e em 7 temporadas; recorde de 20 semanas no nº 1); Sports Kyunghyang 09/12/2026 (de volta ao nº 1 no Hot 100 de 12/12/2026; playlists de streaming).
+- Fotos: Raph_PH (CC BY 2.0), Charlielou10 (CC BY 4.0), Commons. Slide para salvar: 6 (achar o hit escondido em 5 passos).
+- HighLevel ligada à subconta JUFszABBnjTP0anoLpKD (3º dia): imagens e legenda mandadas ao Ighor (project-files/instagram-ighor/viral-2026-12-24/).
