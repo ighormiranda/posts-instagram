@@ -1,0 +1,62 @@
+{
+ "id": "meta2027",
+ "telas": [
+  {
+   "cima": "A Meta listou 5 apostas pro *marketing de 2027.*",
+   "baixo": "A sua empresa está pronta *pra pelo menos uma delas?* Arrasta →",
+   "foto_cima": "terceiros/instagram-celular.jpg",
+   "cy_cima": 0.45,
+   "credito": "Foto: Santeri Viinamäki (CC BY-SA 4.0)"
+  },
+  {
+   "cima": "41% dos brasileiros usaram ou queriam usar rede social *pra se inspirar nas compras de fim de ano.*",
+   "baixo": "A vitrine *virou o feed.*"
+  },
+  {
+   "cima": "44,1% dos profissionais de marketing no Brasil querem *investir bem mais em criadores.*",
+   "baixo": "E isso *nos próximos 12 meses.*"
+  },
+  {
+   "cima": "Uma empresa do agro baixou a resposta no WhatsApp de até 45 minutos *pra 3 segundos.*",
+   "baixo": "As conversas por semana *subiram 242%,* sem aumentar a equipe."
+  }
+ ],
+ "quebra": {
+  "blocos": [
+   "Quem comanda a Meta no Brasil *resumiu assim:*",
+   "\"Todos os dias vemos a Inteligência Artificial ajudando mais empresas brasileiras a crescer\", disse Conrado Leister, VP e diretor-geral da Meta no Brasil. *O recado vale pra empresa de qualquer tamanho.*"
+  ]
+ },
+ "dev": [
+  {
+   "chapeu": "Salva essa lista",
+   "blocos": [
+    "As 5 apostas da Meta *pra 2027:*",
+    "Traduzidas pro dono de empresa."
+   ],
+   "itens": [
+    "*1.* IA na campanha inteira: criar, testar e medir mais versões.",
+    "*2.* Criadores de conteúdo como canal de venda.",
+    "*3.* Vídeo nos grandes momentos do ano, como datas e eventos.",
+    "*4.* WhatsApp como balcão, com agente de IA atendendo.",
+    "*5.* Catálogo pronto pra ser achado quando o cliente pergunta pra IA."
+   ]
+  },
+  {
+   "chapeu": "Por onde começar",
+   "blocos": [
+    "Escolha *uma só* e faça bem.",
+    "Não dá pra abraçar as cinco em janeiro. Pra pequena empresa, a mais simples costuma ser a 4: responder rápido no WhatsApp. O caso citado pela Meta mostra o tamanho do ganho quando a resposta para de demorar. *Velocidade de resposta também vende.*"
+   ]
+  }
+ ],
+ "cta": null,
+ "leitura": {
+  "texto": "Todo fim de ano chega lista de tendência, e quase todo dono de empresa lê e deixa pra depois. A diferença está em escolher uma e colocar na agenda de janeiro. *Tendência que não vira rotina fica só na leitura.*",
+  "frase": "Tendência boa *é a que entra na sua agenda.*"
+ },
+ "opiniao": "Se eu tivesse que escolher uma pra você, seria a do WhatsApp com agente de IA. *É onde o seu cliente já está conversando.* Com a ajuda dos nossos superagentes, dá pra montar isso sem aumentar a equipe.",
+ "convite": {
+  "texto": "Se você quer começar 2027 com o marketing da sua empresa rodando, me segue. Aqui eu mostro, *passo a passo,* como colocar cada uma dessas apostas pra trabalhar."
+ }
+}

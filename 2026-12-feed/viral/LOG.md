@@ -118,3 +118,9 @@ Conferir antes de escolher: assunto e molde dos últimos 14 dias não se repetem
 - Fontes: NPR 18/12/2025 (1994; top 10 só em 2017; 1º lugar em 2019 e em 7 temporadas; recorde de 20 semanas no nº 1); Sports Kyunghyang 09/12/2026 (de volta ao nº 1 no Hot 100 de 12/12/2026; playlists de streaming).
 - Fotos: Raph_PH (CC BY 2.0), Charlielou10 (CC BY 4.0), Commons. Slide para salvar: 6 (achar o hit escondido em 5 passos).
 - HighLevel ligada à subconta JUFszABBnjTP0anoLpKD (3º dia): imagens e legenda mandadas ao Ighor (project-files/instagram-ighor/viral-2026-12-24/).
+
+## 2026-12-25 · As 5 apostas da Meta pro marketing de 2027 (NÃO agendado)
+- Tipo: notícia/útil. Molde: cav3 normal, capa com foto de celular com Instagram + "Arrasta →" (sem rosto: não achei foto livre do Conrado Leister nem da sede da Meta).
+- Fontes: newsroom da Meta 14/12/2026 (5 tendências; Ipsos 41%; EMARKETER/Creator Ads 44,1%; Agro Amazônia com Zenvia 15-45 min → 3 s, +242%; frase de Conrado Leister) e Mercado&Consumo 22/12/2026.
+- Foto: Santeri Viinamäki (CC BY-SA 4.0), Commons. Slide para salvar: 6 (as 5 apostas traduzidas).
+- HighLevel ligada à subconta JUFszABBnjTP0anoLpKD (4º dia): imagens e legenda mandadas ao Ighor (project-files/instagram-ighor/viral-2026-12-25/).
