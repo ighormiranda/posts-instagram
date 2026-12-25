@@ -3,6 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+// Vagas: depois de FECHA a página vira lista de espera sozinha. Para reabrir, mude a data. Prévia: ?espera
+(function(){var FECHA='2027-01-01T00:00:00-03:00';if(Date.now()>=Date.parse(FECHA)||/[?&]espera\b/.test(location.search))document.documentElement.className='espera'})();
+</script>
 <title>Perfil Pronto pra Janeiro · Liga do Marketing</title>
 <meta name="description" content="Seu Instagram arrumado pra vender, sem mensalidade pra começar. Poucas vagas, só até 31 de dezembro.">
 <link rel="canonical" href="https://ligadomarketing.com/perfil-pronto/">
@@ -95,6 +99,10 @@ html{scroll-behavior:smooth;scroll-padding-top:16px}
 @media(min-width:729px){.art{-webkit-mask:radial-gradient(closest-side,#000 62%,transparent);mask:radial-gradient(closest-side,#000 62%,transparent)}}
 .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:380px){.pix{padding:18px 8px}.pix .key{font-size:1.1rem}.stats{gap:8px}.stat{padding:16px 9px}.stat .big{font-size:1.55rem}.stat p{font-size:.8rem}.sticky{gap:10px;padding:12px}.sticky .info b{font-size:.86rem}.sticky .info span{font-size:.76rem;white-space:nowrap}.sticky a{padding:13px 12px;font-size:.92rem}}
+html:not(.espera) .se,.espera .sa{display:none!important}
+.campo{display:block;margin-top:14px;font-weight:600}
+.campo input{display:block;width:100%;margin-top:6px;padding:14px;border-radius:12px;border:1px solid #6f64ad;background:rgba(5,3,13,.65);color:#fff;font:400 1rem Archivo,sans-serif}
+.price-card form .btn{margin-top:20px}
 footer a{color:inherit}
 footer{text-align:center;color:#9a94c0;font-size:.85rem;padding:48px 24px 24px}
 .copied{color:var(--yellow)!important}
@@ -108,15 +116,16 @@ footer{text-align:center;color:#9a94c0;font-size:.85rem;padding:48px 24px 24px}
 
   <section>
     <div class="blob"></div>
-    <div class="eyebrow"><img class="avatar" src="img/av-mare-alta.webp" width="52" height="52" alt=""> Poucas vagas · até 31/12</div>
-    <h1>Perfil pronto <span class="y">pra janeiro.</span></h1>
+    <div class="eyebrow"><img class="avatar" src="img/av-mare-alta.webp" width="52" height="52" alt=""> <span class="sa">Poucas vagas · até 31/12</span><span class="se">Vagas pausadas</span></div>
+    <h1>Perfil pronto <span class="y"><span class="sa">pra janeiro.</span><span class="se">pra vender.</span></span></h1>
     <img class="art" src="img/mare-alta.webp" width="800" height="986" fetchpriority="high" alt="Maré Alta, heroína da Liga do Marketing, com um gráfico subindo dentro de uma onda de luz roxa">
     <p>Seu Instagram <strong>arrumado pra vender</strong>, sem mensalidade pra começar.</p>
-    <p>Você fecha até <strong>31 de dezembro</strong> e recebe tudo em <strong>até 10 dias depois do briefing</strong>, em janeiro. E você começa o ano com o perfil dizendo <span class="hl">o que você faz, pra quem e como te contratar</span>.</p>
+    <p class="se">As vagas estão <strong>pausadas</strong> enquanto a gente finaliza as entregas de quem já fechou. Entre na lista de espera e <span class="hl">a Marina te chama no WhatsApp assim que reabrir</span>.</p>
+    <p class="sa">Você fecha até <strong>31 de dezembro</strong> e recebe tudo em <strong>até 10 dias depois do briefing</strong>, em janeiro. E você começa o ano com o perfil dizendo <span class="hl">o que você faz, pra quem e como te contratar</span>.</p>
     <p>Sem fidelidade. E o valor é <span class="hl">abatível da 1ª mensalidade do Presença 365</span> se você continuar com a gente.</p>
     <div class="wave-band">
       <p>Role e veja o que entra.</p>
-      <p class="sub">O preço e o Pix estão no fim da página.</p>
+      <p class="sub sa">O preço e o Pix estão no fim da página.</p><p class="sub se">A lista de espera está no fim da página.</p>
     </div>
   </section>
 
@@ -153,11 +162,11 @@ footer{text-align:center;color:#9a94c0;font-size:.85rem;padding:48px 24px 24px}
   <section>
     <div class="blob"></div>
     <div class="eyebrow"><img class="avatar" src="img/av-doutor-registro.webp" width="52" height="52" alt=""> Como funciona</div>
-    <h2>Fecha em dezembro. <span class="y">Pronto em janeiro.</span></h2>
+    <h2 class="sa">Fecha em dezembro. <span class="y">Pronto em janeiro.</span></h2><h2 class="se">Do briefing ao perfil pronto <span class="y">em até 10 dias.</span></h2>
     <div class="numlist">
-      <div class="numrow"><div class="n">1</div><div><h3>Você garante sua vaga</h3><p>Paga via Pix aqui na página até 31 de dezembro e cai direto no nosso WhatsApp pra marcar o seu briefing.</p></div></div>
-      <div class="numrow"><div class="n">2</div><div><h3>A gente faz o briefing online</h3><p>Uma conversa em janeiro, na ordem das vagas, pra entender seu negócio a fundo. Em até 10 dias depois dela, seu perfil está pronto. E você vê tudo antes de publicar.</p></div></div>
-      <div class="numrow"><div class="n">3</div><div><h3>Você começa o ano pronto</h3><p>E se quiser manter o perfil postando todo dia com o Presença 365, os R$ 297 são abatidos da primeira mensalidade.</p></div></div>
+      <div class="numrow"><div class="n">1</div><div><h3><span class="sa">Você garante sua vaga</span><span class="se">Você entra na lista</span></h3><p class="se">Entra na lista de espera e a Marina te chama no WhatsApp quando as vagas reabrirem.</p><p class="sa">Paga via Pix aqui na página até 31 de dezembro e cai direto no nosso WhatsApp pra marcar o seu briefing.</p></div></div>
+      <div class="numrow"><div class="n">2</div><div><h3>A gente faz o briefing online</h3><p>Uma conversa<span class="sa"> em janeiro</span>, na ordem das vagas, pra entender seu negócio a fundo. Em até 10 dias depois dela, seu perfil está pronto. E você vê tudo antes de publicar.</p></div></div>
+      <div class="numrow"><div class="n">3</div><div><h3><span class="sa">Você começa o ano pronto</span><span class="se">Seu perfil começa a vender por você</span></h3><p>E se quiser manter o perfil postando todo dia com o Presença 365, os R$ 297 são abatidos da primeira mensalidade.</p></div></div>
     </div>
   </section>
 
@@ -177,7 +186,19 @@ footer{text-align:center;color:#9a94c0;font-size:.85rem;padding:48px 24px 24px}
     <div class="blob"></div>
     <div class="eyebrow"><img class="avatar" src="img/av-capita-marina.webp" width="52" height="52" alt=""> O investimento</div>
     <h2>Sem mensalidade <span class="y">pra começar.</span></h2>
-    <div class="price-card">
+    <div class="price-card se">
+      <span class="pill">Vagas pausadas</span>
+      <p style="margin:0">Perfil Pronto</p>
+      <div class="price">R$ 297 <small>único</small></div>
+      <p>Coloque seu nome e seu Instagram. O botão abre o WhatsApp da Marina com a mensagem pronta: é só enviar, e você entra na lista.</p>
+      <form id="lista">
+        <label class="campo">Seu nome<input name="nome" autocomplete="name" maxlength="60" required></label>
+        <label class="campo">Seu @ do Instagram<input name="insta" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="40" placeholder="@suaempresa" required></label>
+        <button class="btn" type="submit">Entrar na lista de espera</button>
+      </form>
+      <p class="micro">Sem pagar nada agora. Quem está na lista é avisado primeiro.</p>
+    </div>
+    <div class="price-card sa">
       <span class="pill">Poucas vagas</span>
       <p style="margin:0">Perfil Pronto pra Janeiro</p>
       <div class="price">R$ 297 <small>único</small></div>
@@ -202,7 +223,7 @@ footer{text-align:center;color:#9a94c0;font-size:.85rem;padding:48px 24px 24px}
     <div class="card"><ul class="checks">
       <li>Você vende serviço <strong>online ou pelo WhatsApp</strong> e não tem tempo de postar</li>
       <li>Seu cliente chega por indicação e <strong>confere seu perfil</strong> antes de chamar</li>
-      <li>Você quer começar janeiro com o perfil profissional, <strong>sem contratar mensalidade agora</strong></li>
+      <li>Você quer <span class="sa">começar janeiro com</span><span class="se">ter</span> o perfil profissional, <strong>sem contratar mensalidade agora</strong></li>
     </ul></div>
     <p>Não é pra quem ainda não tem serviço pra vender, nem pra quem procura promessa de seguidores. A gente entrega perfil arrumado e caminho de contato claro. <span class="hl">Não milagre.</span></p>
   </section>
@@ -212,28 +233,36 @@ footer{text-align:center;color:#9a94c0;font-size:.85rem;padding:48px 24px 24px}
     <div class="eyebrow"><img class="avatar" src="img/av-supercopy.webp" width="52" height="52" alt=""> Ainda ficou dúvida?</div>
     <h2>As perguntas de quem está <span class="y">quase fechando.</span></h2>
     <details><summary>Preciso passar minha senha?</summary><p>Não. A implementação é feita com você acompanhando, sem você entregar sua senha pra ninguém.</p></details>
-    <details><summary>Quando recebo?</summary><p>Em até 10 dias depois do seu briefing online. As vagas fecham em 31 de dezembro e os briefings acontecem em janeiro, na ordem de fechamento.</p></details>
+    <details><summary>Quando recebo?</summary><p class="se">Em até 10 dias depois do seu briefing online. As vagas estão pausadas agora: entre na lista de espera e a Marina te avisa quando reabrirem.</p><p class="sa">Em até 10 dias depois do seu briefing online. As vagas fecham em 31 de dezembro e os briefings acontecem em janeiro, na ordem de fechamento.</p></details>
     <details><summary>E se eu quiser postar todo dia depois?</summary><p>Você pode entrar no Presença 365 e abater os R$ 297 da primeira mensalidade. Sem obrigação: a arrumação é sua de qualquer jeito.</p></details>
-    <details><summary>E se eu quiser posts prontos também?</summary><p>Marque “Quero também 12 posts prontos” antes de pagar. São mais R$ 99, e o total no Pix fica R$ 396. O abatimento na primeira mensalidade do Presença 365 continua sendo o dos R$ 297 da arrumação.</p></details>
+    <details class="sa"><summary>E se eu quiser posts prontos também?</summary><p>Marque “Quero também 12 posts prontos” antes de pagar. São mais R$ 99, e o total no Pix fica R$ 396. O abatimento na primeira mensalidade do Presença 365 continua sendo o dos R$ 297 da arrumação.</p></details>
     <details><summary>Serve pro meu ramo?</summary><p>Serve pra quem vende serviço e depende de confiança: corretor, consultor, mentor, contador, prestador B2B e pequenas empresas que vendem online.</p></details>
-    <details><summary>Como pago?</summary><p>Via Pix pra chave CNPJ 46.135.649/0001-10 (Liga do Marketing Ltda). Depois é só clicar em “Já paguei, quero começar” e enviar o comprovante no WhatsApp.</p></details>
+    <details class="sa"><summary>Como pago?</summary><p>Via Pix pra chave CNPJ 46.135.649/0001-10 (Liga do Marketing Ltda). Depois é só clicar em “Já paguei, quero começar” e enviar o comprovante no WhatsApp.</p></details>
   </section>
 
   <section>
     <img class="art fim" src="img/capita-marina.webp" width="800" height="1192" loading="lazy" alt="Capitã Marina, heroína da Liga do Marketing, montando uma estrutura de blocos de luz">
-    <div class="eyebrow"><img class="avatar" src="img/av-mare-alta.webp" width="52" height="52" alt=""> Perfil Pronto pra Janeiro</div>
-    <h2>Quem decide contratar em janeiro <span class="y">já te conhecia antes.</span></h2>
-    <p>Dezembro é quando você planta isso. <strong>São poucas vagas, só até 31 de dezembro.</strong> Garanta a sua e comece o ano com o perfil pronto pra vender.</p>
-    <a class="btn" href="#preco">Quero meu perfil pronto pra janeiro</a>
-    <p class="micro">R$ 297 no Pix · Pronto em até 10 dias após o briefing · Abatível do Presença 365</p>
+    <div class="eyebrow"><img class="avatar" src="img/av-mare-alta.webp" width="52" height="52" alt=""> <span class="sa">Perfil Pronto pra Janeiro</span><span class="se">Lista de espera</span></div>
+    <h2 class="sa">Quem decide contratar em janeiro <span class="y">já te conhecia antes.</span></h2>
+    <p class="sa">Dezembro é quando você planta isso. <strong>São poucas vagas, só até 31 de dezembro.</strong> Garanta a sua e comece o ano com o perfil pronto pra vender.</p>
+    <a class="btn sa" href="#preco">Quero meu perfil pronto pra janeiro</a>
+    <p class="micro sa">R$ 297 no Pix · Pronto em até 10 dias após o briefing · Abatível do Presença 365</p>
+    <h2 class="se">A próxima vaga <span class="y">pode ser sua.</span></h2>
+    <p class="se">Deixe seu nome na lista. Assim que as vagas voltarem, <strong>a Marina fala com você</strong>.</p>
+    <a class="btn se" href="#preco">Entrar na lista de espera</a>
   </section>
 
-  <footer>Perfil Pronto pra Janeiro · Liga do Marketing<br>@liga.domarketing<br><a href="/privacidade/">Privacidade</a></footer>
+  <footer>Perfil Pronto<span class="sa"> pra Janeiro</span> · Liga do Marketing<br>@liga.domarketing<br><a href="/privacidade/">Privacidade</a></footer>
 </div>
 
-<div class="sticky">
+<div class="sticky sa">
   <div class="info"><b>Perfil Pronto pra Janeiro</b><span>Poucas vagas · <span id="barra">R$ 297</span> no Pix</span></div>
   <a href="#preco">Garantir vaga</a>
+</div>
+
+<div class="sticky se">
+  <div class="info"><b>Vagas pausadas</b><span>Avisamos quando reabrir</span></div>
+  <a href="#preco">Entrar na lista</a>
 </div>
 
 <script>
@@ -250,6 +279,13 @@ $('copyBtn').addEventListener('click',function(){
   function fim(ok){btn.textContent=ok?'Chave copiada ✓':'Não copiou. Segure na chave acima';clearTimeout(volta);volta=setTimeout(function(){btn.textContent='Copiar chave Pix'},2500)}
   function antigo(){var t=document.createElement('textarea'),ok=false;t.value=key;t.style.cssText='position:fixed;opacity:0';document.body.appendChild(t);t.select();try{ok=document.execCommand('copy')}catch(e){}t.remove();fim(ok)}
   if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(key).then(function(){fim(true)}).catch(antigo);else antigo();
+});
+$('lista').addEventListener('submit',function(e){
+  e.preventDefault();
+  var n=this.nome.value.trim(),a=this.insta.value.trim().replace(/^.*instagram\.com\//i,'').replace(/[@\s]/g,'').split(/[/?]/)[0];
+  if(!n){this.nome.focus();return}if(!a){this.insta.focus();return}
+  if(window.fbq)fbq('track','Lead',{content_name:'perfil-pronto: lista de espera'});
+  location.href='https://wa.me/5521982285921?text='+encodeURIComponent('Oi, Marina! Quero entrar na lista de espera do Perfil Pronto. Meu nome é '+n+' e meu Instagram é @'+a+'. Me avisa quando as vagas reabrirem?');
 });
 $('zap').addEventListener('click',function(){if(window.fbq)fbq('track','Contact',{content_name:'perfil-pronto-janeiro'+($('up').checked?' + 12 posts':'')})});
 </script>
