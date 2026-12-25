@@ -100,9 +100,6 @@ html{scroll-behavior:smooth;scroll-padding-top:16px}
 .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:380px){.pix{padding:18px 8px}.pix .key{font-size:1.1rem}.stats{gap:8px}.stat{padding:16px 9px}.stat .big{font-size:1.55rem}.stat p{font-size:.8rem}.sticky{gap:10px;padding:12px}.sticky .info b{font-size:.86rem}.sticky .info span{font-size:.76rem;white-space:nowrap}.sticky a{padding:13px 12px;font-size:.92rem}}
 html:not(.espera) .se,.espera .sa{display:none!important}
-.campo{display:block;margin-top:14px;font-weight:600}
-.campo input{display:block;width:100%;margin-top:6px;padding:14px;border-radius:12px;border:1px solid #6f64ad;background:rgba(5,3,13,.65);color:#fff;font:400 1rem Archivo,sans-serif}
-.price-card form .btn{margin-top:20px}
 footer a{color:inherit}
 footer{text-align:center;color:#9a94c0;font-size:.85rem;padding:48px 24px 24px}
 .copied{color:var(--yellow)!important}
@@ -188,14 +185,10 @@ footer{text-align:center;color:#9a94c0;font-size:.85rem;padding:48px 24px 24px}
     <h2>Sem mensalidade <span class="y">pra começar.</span></h2>
     <div class="price-card se">
       <span class="pill">Vagas pausadas</span>
-      <p style="margin:0">Perfil Pronto</p>
+      <p style="margin:0">Perfil Pronto pra Vender</p>
       <div class="price">R$ 297 <small>único</small></div>
-      <p>Coloque seu nome e seu Instagram. O botão abre o WhatsApp da Marina com a mensagem pronta: é só enviar, e você entra na lista.</p>
-      <form id="lista">
-        <label class="campo">Seu nome<input name="nome" autocomplete="name" maxlength="60" required></label>
-        <label class="campo">Seu @ do Instagram<input name="insta" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="40" placeholder="@suaempresa" required></label>
-        <button class="btn" type="submit">Entrar na lista de espera</button>
-      </form>
+      <p>O botão abre o WhatsApp da Marina com a mensagem pronta. É só enviar, e seu nome entra na lista.</p>
+      <a class="btn espera-zap" href="https://wa.me/5521982285921?text=Oi%2C%20Marina%21%20Quero%20colocar%20meu%20nome%20na%20lista%20de%20espera%20do%20Perfil%20Pronto%20pra%20Vender." target="_blank" rel="noopener">Entrar na lista de espera</a>
       <p class="micro">Sem pagar nada agora. Quem está na lista é avisado primeiro.</p>
     </div>
     <div class="price-card sa">
@@ -248,11 +241,11 @@ footer{text-align:center;color:#9a94c0;font-size:.85rem;padding:48px 24px 24px}
     <a class="btn sa" href="#preco">Quero meu perfil pronto pra janeiro</a>
     <p class="micro sa">R$ 297 no Pix · Pronto em até 10 dias após o briefing · Abatível do Presença 365</p>
     <h2 class="se">A próxima vaga <span class="y">pode ser sua.</span></h2>
-    <p class="se">Deixe seu nome na lista. Assim que as vagas voltarem, <strong>a Marina fala com você</strong>.</p>
-    <a class="btn se" href="#preco">Entrar na lista de espera</a>
+    <p class="se">Coloque seu nome na lista. Assim que as vagas voltarem, <strong>a Marina fala com você</strong>.</p>
+    <a class="btn se espera-zap" href="https://wa.me/5521982285921?text=Oi%2C%20Marina%21%20Quero%20colocar%20meu%20nome%20na%20lista%20de%20espera%20do%20Perfil%20Pronto%20pra%20Vender." target="_blank" rel="noopener">Entrar na lista de espera</a>
   </section>
 
-  <footer>Perfil Pronto<span class="sa"> pra Janeiro</span> · Liga do Marketing<br>@liga.domarketing<br><a href="/privacidade/">Privacidade</a></footer>
+  <footer>Perfil Pronto <span class="sa">pra Janeiro</span><span class="se">pra Vender</span> · Liga do Marketing<br>@liga.domarketing<br><a href="/privacidade/">Privacidade</a></footer>
 </div>
 
 <div class="sticky sa">
@@ -262,7 +255,7 @@ footer{text-align:center;color:#9a94c0;font-size:.85rem;padding:48px 24px 24px}
 
 <div class="sticky se">
   <div class="info"><b>Vagas pausadas</b><span>Avisamos quando reabrir</span></div>
-  <a href="#preco">Entrar na lista</a>
+  <a class="espera-zap" href="https://wa.me/5521982285921?text=Oi%2C%20Marina%21%20Quero%20colocar%20meu%20nome%20na%20lista%20de%20espera%20do%20Perfil%20Pronto%20pra%20Vender." target="_blank" rel="noopener">Entrar na lista</a>
 </div>
 
 <script>
@@ -280,13 +273,7 @@ $('copyBtn').addEventListener('click',function(){
   function antigo(){var t=document.createElement('textarea'),ok=false;t.value=key;t.style.cssText='position:fixed;opacity:0';document.body.appendChild(t);t.select();try{ok=document.execCommand('copy')}catch(e){}t.remove();fim(ok)}
   if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(key).then(function(){fim(true)}).catch(antigo);else antigo();
 });
-$('lista').addEventListener('submit',function(e){
-  e.preventDefault();
-  var n=this.nome.value.trim(),a=this.insta.value.trim().replace(/^.*instagram\.com\//i,'').replace(/[@\s]/g,'').split(/[/?]/)[0];
-  if(!n){this.nome.focus();return}if(!a){this.insta.focus();return}
-  if(window.fbq)fbq('track','Lead',{content_name:'perfil-pronto: lista de espera'});
-  location.href='https://wa.me/5521982285921?text='+encodeURIComponent('Oi, Marina! Quero entrar na lista de espera do Perfil Pronto. Meu nome é '+n+' e meu Instagram é @'+a+'. Me avisa quando as vagas reabrirem?');
-});
+document.querySelectorAll('.espera-zap').forEach(function(a){a.addEventListener('click',function(){if(window.fbq)fbq('track','Lead',{content_name:'perfil-pronto: lista de espera'})})});
 $('zap').addEventListener('click',function(){if(window.fbq)fbq('track','Contact',{content_name:'perfil-pronto-janeiro'+($('up').checked?' + 12 posts':'')})});
 </script>
 </body>
