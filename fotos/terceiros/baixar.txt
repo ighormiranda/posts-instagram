@@ -27,6 +27,5 @@ altman-vg.jpg https://commons.wikimedia.org/wiki/Special:FilePath/%E2%80%9CSam_A
 openai-lupa.jpg https://commons.wikimedia.org/wiki/Special:FilePath/OpenAI_logo_with_magnifying_glass_(52916339167).jpg?width=2000
 mosseri.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Head_of_Instagram_Adam_Mosseri_META_(52321290009)_(cropped).jpg?width=1600
 instagram-celular.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Instagram_app_on_smartphone.jpg?width=2000
-busca-metacat.json https://commons.wikimedia.org/w/api.php?action=query&format=json&list=allcategories&acprefix=Meta_Platforms&aclimit=40
-busca-metahq.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:Meta_Platforms_headquarters&gcmtype=file&gcmlimit=60&prop=imageinfo&iiprop=extmetadata|size&iiextmetadatafilter=LicenseShortName|Artist
-busca-meta.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:Meta_Platforms&gcmtype=file&gcmlimit=80&prop=imageinfo&iiprop=extmetadata|size&iiextmetadatafilter=LicenseShortName|Artist
+busca-hacker.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:1_Hacker_Way&gcmtype=file&gcmlimit=60&prop=imageinfo&iiprop=extmetadata|size&iiextmetadatafilter=LicenseShortName|Artist
+busca-metainc.json https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category:Meta_Platforms,_Inc.&gcmtype=file&gcmlimit=80&prop=imageinfo&iiprop=extmetadata|size&iiextmetadatafilter=LicenseShortName|Artist
