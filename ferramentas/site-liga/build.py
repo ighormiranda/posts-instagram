@@ -91,11 +91,9 @@ def superagentes():
     url = 'https://superagentes.ligadomarketing.com/'
     t = html.escape(re.search(r'<title>(.*?)</title>', p).group(1))
     ds = re.search(r'<meta name="description" content="([^"]*)"', p).group(1)
-    ofertas = [('Time de mídia social, 5 superagentes', 997)] + [(n, 397) for n in ('Maré Alta', 'Supercopy', 'Grafite', 'Olho Vivo', 'Doutor Registro', 'Lady Foco', 'Shine e Shadow')]
     ld = {'@context': 'https://schema.org', '@graph': [
-        {'@type': 'Product', 'name': 'Superagentes da Liga do Marketing', 'description': html.unescape(ds), 'image': BASE + '/img/og-superagentes.jpg',
-         'brand': {'@type': 'Brand', 'name': 'Liga do Marketing'},
-         'offers': [{'@type': 'Offer', 'name': n, 'price': str(v), 'priceCurrency': 'BRL', 'url': url} for n, v in ofertas]},
+        {'@type': 'Service', 'name': 'Mentoria de IA para empresas', 'serviceType': 'Mentoria de agentes de IA para marketing', 'description': html.unescape(ds), 'url': url,
+         'image': BASE + '/img/og-superagentes.jpg', 'provider': PESSOA, 'areaServed': ['Brasil', 'Estados Unidos']},
         faq(d['faq']), ORG]}
     head = f'''<link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Liga do Marketing"><meta property="og:locale" content="pt_BR"><meta property="og:url" content="{url}"><meta property="og:title" content="{t}"><meta property="og:description" content="{ds}">

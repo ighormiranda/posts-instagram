@@ -15,3 +15,6 @@ Gerar os arquivos publicados:
     NODE_PATH=/opt/node22/lib/node_modules python3 ferramentas/site-liga/build.py
 
 O que entra na `main` em `liga-site/` ou `superagentes-site/` vai ao ar em cerca de 5 minutos. Só com o OK do Ighor.
+
+## Páginas de texto
+`paginas.py` tem /sobre/, /resultados/ e /criacao-de-sites/. O build.py gera as três junto com o resto, mantém a data antiga de quem não mudou e põe no sitemap toda pasta de liga-site/ (blog e perfil-pronto incluídos), com a data do último commit. Só entra número público, com a origem ao lado.

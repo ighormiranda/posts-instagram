@@ -69,7 +69,7 @@ TABELA_SERVICOS = '''<div class="tab" tabindex="0" role="region" aria-label="Ser
 <tr><th scope="row"><a href="/trafego-pago/">Gestão de anúncios</a></th><td>Anúncios no Instagram, no Facebook e no Google, com relatório em reais</td><td>R$ 3.000 por mês, mais o valor do anúncio</td></tr>
 <tr><th scope="row"><a href="/seo-e-geo/">SEO e GEO</a></th><td>A sua empresa preparada para ser achada no Google e citada pelas IAs</td><td>R$ 3.000 cada, ou R$ 5.000 os dois</td></tr>
 <tr><th scope="row"><a href="/criacao-de-sites/">Criação de sites</a></th><td>Site ou página de venda, com texto, desenho e publicação</td><td>Valor passado no diagnóstico grátis</td></tr>
-<tr><th scope="row"><a href="https://superagentes.ligadomarketing.com/">Superagentes</a></th><td>Agentes de IA para você mesmo usar na sua empresa</td><td>A partir de R$ 397</td></tr></tbody></table></div>'''
+<tr><th scope="row"><a href="https://superagentes.ligadomarketing.com/">Mentoria do Ighor</a></th><td>Você aprende a usar IA no marketing da sua empresa e recebe os superagentes da Liga</td><td>Valor passado na conversa com o Ighor</td></tr></tbody></table></div>'''
 
 PAGINAS = {
     'sobre': dict(
@@ -113,7 +113,7 @@ PAGINAS = {
 }
 
 MENU = '<header class="t"><a class="logo" href="/"><img src="/logo-liga.svg" alt="" width="30" height="34">Liga do Marketing</a><a class="lk2" href="/#servicos">Serviços</a><a class="lk2" href="/resultados/">Resultados</a><a class="lk2" href="/sobre/">Sobre</a><a href="{d}" target="_blank" rel="noopener">Diagnóstico grátis</a></header>'
-RODAPE = '''<footer><p>{f}</p><p>Serviços: <a href="/midia-social/">Instagram todo dia</a> · <a href="/trafego-pago/">Anúncios</a> · <a href="/seo-e-geo/">SEO e GEO</a> · <a href="/criacao-de-sites/">Criação de sites</a> · <a href="https://superagentes.ligadomarketing.com/">Superagentes</a></p><p>A Liga: <a href="/sobre/">Sobre</a> · <a href="/resultados/">Resultados</a> · <a href="/ighor-miranda/">Ighor Miranda</a> · <a href="/privacidade/">Privacidade</a></p><p>WhatsApp <a href="https://wa.me/5521998867022">(21) 99886-7022</a> · <a href="mailto:adm@ligadomarketing.com">adm@ligadomarketing.com</a> · CNPJ 46.135.649/0001-10</p></footer>'''
+RODAPE = '''<footer><p>{f}</p><p>Serviços: <a href="/midia-social/">Instagram todo dia</a> · <a href="/trafego-pago/">Anúncios</a> · <a href="/seo-e-geo/">SEO e GEO</a> · <a href="/criacao-de-sites/">Criação de sites</a> · <a href="https://superagentes.ligadomarketing.com/">Mentoria e superagentes</a></p><p>A Liga: <a href="/sobre/">Sobre</a> · <a href="/resultados/">Resultados</a> · <a href="/ighor-miranda/">Ighor Miranda</a> · <a href="/privacidade/">Privacidade</a></p><p>WhatsApp <a href="https://wa.me/5521998867022">(21) 99886-7022</a> · <a href="mailto:adm@ligadomarketing.com">adm@ligadomarketing.com</a> · CNPJ 46.135.649/0001-10</p></footer>'''
 MES = 'janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro'.split()
 
 
