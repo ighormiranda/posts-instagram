@@ -15,3 +15,11 @@ Gerar os arquivos publicados:
     NODE_PATH=/opt/node22/lib/node_modules python3 ferramentas/site-liga/build.py
 
 O que entra na `main` em `liga-site/` ou `superagentes-site/` vai ao ar em cerca de 5 minutos. Só com o OK do Ighor.
+
+## Blog (ligadomarketing.com/blog/)
+
+- `blog/artigos/{endereco}.html`: um arquivo por artigo. O comentário JSON do topo traz título, busca, descrição, herói, cor, dúvidas e fontes.
+- `blog/base.css`, `blog/blog.js`: visual e a conta de vendas.
+- Artigo com herói novo: rodar `python3 ferramentas/site-liga/blog/imagens.py` antes.
+- Gerar: `python3 ferramentas/site-liga/blog/build.py`. Prévia numa página só: acrescente `--previa PASTA`.
+- O sitemap é do `build.py` do site; os endereços dos artigos precisam entrar nele.
