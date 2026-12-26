@@ -124,3 +124,8 @@ Conferir antes de escolher: assunto e molde dos últimos 14 dias não se repetem
 - Fontes: newsroom da Meta 14/12/2026 (5 tendências; Ipsos 41%; EMARKETER/Creator Ads 44,1%; Agro Amazônia com Zenvia 15-45 min → 3 s, +242%; frase de Conrado Leister) e Mercado&Consumo 22/12/2026.
 - Foto: Santeri Viinamäki (CC BY-SA 4.0), Commons. Slide para salvar: 6 (as 5 apostas traduzidas).
 - HighLevel ligada à subconta JUFszABBnjTP0anoLpKD (4º dia): imagens e legenda mandadas ao Ighor (project-files/instagram-ighor/viral-2026-12-25/).
+
+## 2026-12-26 · Quanto o chefe usa IA: 1,5 hora por semana (16h07)
+- Tipo: notícia/útil. Molde: cav3 normal, capa tipográfica (sem rosto) + "Arrasta →".
+- Fontes: NBER WP 34836 "Firm Data on AI" (digest mai/2026 e Atlanta Fed jul/2026: ~6 mil executivos de EUA, Reino Unido, Alemanha e Austrália, nov/2025 a jan/2026; média 1,5 h/semana; mais de 2/3 usam; ~1/4 não usa) e StartSe 24/12/2026. Os números da rodada nova citada pela StartSe (2,1 h, 9 mil, 7 países) não foram confirmados na fonte e ficaram de fora.
+- Slide para salvar: 6 (plano de 5 dias).
