@@ -8,7 +8,9 @@ sem JavaScript) e escreve título, descrição, dados estruturados e sitemap.
 Uso: python3 ferramentas/site-liga/build.py [--data AAAA-MM-DD]
 Precisa de: node + playwright e /usr/bin/google-chrome.
 """
-import argparse, datetime, functools, html, http.server, json, pathlib, re, subprocess, threading
+import argparse, datetime, html, http.server, json, pathlib, re, subprocess, threading
+
+import paginas as extra_paginas
 
 AQUI = pathlib.Path(__file__).resolve().parent
 SITE = AQUI.parent.parent / 'liga-site'
@@ -23,15 +25,19 @@ SERVICO = {
 }
 
 ORG = {'@type': 'ProfessionalService', '@id': BASE + '/#org', 'name': 'Liga do Marketing', 'url': BASE + '/',
-       'logo': BASE + '/logo-liga.svg', 'image': BASE + '/img/og-liga.jpg', 'email': 'adm@ligadomarketing.com',
+       'logo': BASE + '/img/logo-liga.png', 'image': BASE + '/img/og-liga.jpg', 'email': 'adm@ligadomarketing.com',
        'telephone': '+55 21 99886-7022', 'priceRange': 'R$ 1.200 a R$ 5.000',
        'address': {'@type': 'PostalAddress', 'addressLocality': 'Niterói', 'addressRegion': 'RJ', 'addressCountry': 'BR'},
        'areaServed': [{'@type': 'Country', 'name': 'Brasil'}, {'@type': 'Country', 'name': 'Estados Unidos'}],
-       'sameAs': ['https://instagram.com/o.ighormiranda'], 'founder': {'@id': BASE + '/ighor-miranda/#ighor'}, 'knowsLanguage': 'pt-BR',
-       'description': 'Agência de marketing com superagentes de IA: Instagram todo dia (Presença 365), tráfego pago, SEO e GEO.'}
+       'legalName': 'Liga do Marketing Ltda', 'taxID': '46.135.649/0001-10',
+       'sameAs': ['https://instagram.com/o.ighormiranda', 'https://www.linkedin.com/company/liga-do-marketing-gestaodetrafego'],
+       'founder': {'@id': BASE + '/ighor-miranda/#ighor'}, 'knowsLanguage': 'pt-BR',
+       'knowsAbout': ['Gestão de Instagram', 'Tráfego pago', 'SEO', 'GEO (Generative Engine Optimization)', 'Criação de sites', 'Agentes de IA para marketing'],
+       'description': extra_paginas.FRASE + ' Cuida do Instagram todo dia (Presença 365), de anúncios, de sites, de SEO e de GEO, com superagentes de IA e revisão humana.'}
 PESSOA = {'@type': 'Person', '@id': BASE + '/ighor-miranda/#ighor', 'name': 'Ighor Miranda',
           'jobTitle': 'Fundador da Liga do Marketing e líder dos superagentes', 'worksFor': {'@id': BASE + '/#org'},
-          'sameAs': ['https://instagram.com/o.ighormiranda'], 'url': BASE + '/ighor-miranda/'}
+          'knowsAbout': ['Postar todo dia no Instagram', 'Agentes de IA para marketing', 'Tráfego pago', 'SEO e GEO'],
+          'sameAs': ['https://instagram.com/o.ighormiranda', 'https://www.linkedin.com/in/ighor-miranda-30789a9b'], 'url': BASE + '/ighor-miranda/'}
 SITEJ = {'@type': 'WebSite', '@id': BASE + '/#site', 'url': BASE + '/', 'name': 'Liga do Marketing', 'inLanguage': 'pt-BR',
          'publisher': {'@id': BASE + '/#org'}}
 
@@ -94,12 +100,26 @@ def superagentes():
     head = f'''<link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Liga do Marketing"><meta property="og:locale" content="pt_BR"><meta property="og:url" content="{url}"><meta property="og:title" content="{t}"><meta property="og:description" content="{ds}">
 <meta property="og:image" content="{BASE}/img/og-superagentes.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/logo-liga.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.png" sizes="96x96" type="image/png"><link rel="apple-touch-icon" href="/favicon-180.png">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace('</', '<\\/')}</script>
 {PIXEL}
 </head>'''
     (SITE.parent / 'superagentes-site' / 'index.html').write_text(p.replace('</head>', head, 1))
     print(url, len(p) // 1024, 'KB')
+
+
+def grava(s, novo, data):
+    """Grava a página e devolve a data dela. Se só a data mudaria, mantém a antiga: o Google confia na data quando ela é verdadeira."""
+    dest = SITE / s / 'index.html'
+    dest.parent.mkdir(exist_ok=True)
+    antes = dest.read_text() if dest.exists() else ''
+    velha = re.search(r'"dateModified": "([\d-]+)"', antes)
+    if velha and novo.replace(data, velha[1]) == antes:
+        data = velha[1]
+    else:
+        dest.write_text(novo)
+    print(f'{BASE}/{s + "/" if s else ""}  {len(novo) // 1024} KB  {data}')
+    return data
 
 
 def main():
@@ -116,6 +136,7 @@ def main():
     paginas = dict(json.loads(r.stdout))
     por_slug = {v: k for k, v in slug.items()}
     svc = paginas['']['svc']
+    datas = {}
     for s, d in paginas.items():
         hid = por_slug.get(s, '')
         url = BASE + '/' + (s + '/' if s else '')
@@ -142,7 +163,7 @@ def main():
 <meta property="og:type" content="website"><meta property="og:site_name" content="Liga do Marketing"><meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="{url}"><meta property="og:title" content="{t}"><meta property="og:description" content="{ds}">
 <meta property="og:image" content="{BASE}/img/og-liga.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/logo-liga.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.png" sizes="96x96" type="image/png"><link rel="apple-touch-icon" href="/favicon-180.png">
 <link rel="preload" as="image" href="/img/{lcp}.webp" media="(max-width:820px)" fetchpriority="high"><link rel="preload" as="image" href="/img/{larga}.webp" media="(min-width:821px)" fetchpriority="high">
 <script type="application/ld+json">{json.dumps({'@context': 'https://schema.org', '@graph': grafo}, ensure_ascii=False).replace('</', '<\\/')}</script>
 <script>window.__PATHMODE=1</script>
@@ -152,13 +173,19 @@ def main():
         p, n = re.subn(r'(<main id="app"[^>]*>).*?</main>', lambda m: m.group(1) + d['app'] + '</main>', p, count=1, flags=re.S)
         p = p.replace('<html lang="pt-BR">', f'<html lang="pt-BR" style="{html.escape(d["html"])}">', 1).replace('<body>', f'<body class="{d["corpo"]}">', 1)
         assert n == 1 and 'rel="canonical"' in p, s
-        dest = SITE / s / 'index.html'
-        dest.parent.mkdir(exist_ok=True); dest.write_text(p)
-        print(f'{url}  {len(p) // 1024} KB')
-    extras = sorted(x.parent.name for x in SITE.glob('*/index.html') if x.parent.name not in paginas)
-    urls = [''] + [s for s in paginas if s] + extras
+        # menu e rodapé ficam fora do #app: no HTML pronto os links já saem com o endereço de verdade
+        p = re.sub(r'(<header class="top">.*?</header>|<footer>.*?</footer>)', lambda m: re.sub(
+            r'href="#([\w-]*)"', lambda h: f'href="/{slug[h[1]]}/"' if h[1] in slug else f'href="/{"#" + h[1] if h[1] else ""}"', m[1]), p, flags=re.S)
+        datas[s] = grava(s, p, data)
+    for s in extra_paginas.PAGINAS:
+        datas[s] = grava(s, extra_paginas.pagina(s, data, BASE, [ORG, PESSOA, SITEJ], faq, PIXEL), data)
+    # o que outras frentes publicam em liga-site/ (blog, perfil-pronto...) entra no sitemap com a data do último commit
+    for x in sorted(SITE.glob('**/index.html')):
+        s = x.parent.relative_to(SITE).as_posix()
+        if s != '.' and s not in datas and 'name="robots" content="noindex' not in x.read_text():
+            datas[s] = subprocess.run(['git', 'log', '-1', '--format=%cs', '--', str(x)], capture_output=True, text=True, cwd=AQUI).stdout.strip() or data
     (SITE / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-        ''.join(f'<url><loc>{BASE}/{u + "/" if u else ""}</loc><lastmod>{data}</lastmod></url>\n' for u in urls) + '</urlset>\n')
+        ''.join(f'<url><loc>{BASE}/{u + "/" if u else ""}</loc><lastmod>{dt}</lastmod></url>\n' for u, dt in datas.items()) + '</urlset>\n')
     superagentes()
 
 

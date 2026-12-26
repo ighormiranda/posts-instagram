@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Superagentes de IA para o Instagram da sua empresa | Liga do Marketing</title>
-<meta name="description" content="Cinco superagentes de IA para o Instagram da sua empresa sair todo dia: Maré Alta, Supercopy, Grafite, Olho Vivo e Doutor Registro. R$ 997 o time todo.">
+<title>Agentes de IA para o Instagram da sua empresa | Superagentes da Liga</title>
+<meta name="description" content="Cinco agentes de IA prontos para instalar no seu Claude: um planeja, um escreve, um desenha, um revisa e um guarda tudo. R$ 397 cada, ou R$ 997 o time.">
 <link rel="preload" as="font" type="font/woff2" href="/fonts/condensed-800.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="/fonts/barlow-400.woff2" crossorigin>
 <style>
 @font-face{font-family:"Barlow";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/barlow-400.woff2) format("woff2")}
@@ -142,7 +142,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
   <div>
     <span class="lm">Liga do Marketing · Superagentes</span>
     <h1>O time que faz o Instagram da sua empresa sair todo dia</h1>
-    <p class="s">Cinco superagentes de IA para instalar no seu Claude. Um decide o que postar, outro escreve, outro cria a arte e edita o vídeo, outro confere tudo antes de sair, e outro guarda tudo o que você já disse. É o mesmo time que trabalha na Liga do Marketing todo dia. Você aprova, eles fazem.</p>
+    <p class="s">Os superagentes são cinco agentes de IA prontos para instalar no seu Claude. Um decide o que postar, outro escreve, outro cria a arte e edita o vídeo, outro confere tudo antes de sair, e outro guarda tudo o que você já disse. É o mesmo time que trabalha na Liga do Marketing todo dia. Você aprova, eles fazem.</p>
     <div class="row"><a class="btn" href="#time">Quero o time por R$ 997</a><a class="btn o" href="#linha">Ver como eles trabalham</a></div>
   </div>
   <div class="cast" id="cast"></div>
@@ -227,12 +227,12 @@ const H=[
   e:'<p><b>Terça, 18h. Carrossel de 4 telas.</b></p><p>Tema: bolo para hoje mesmo. Motivo: é a dúvida que mais chega, e quem pergunta está pronto para comprar.</p>'},
  {id:'supercopy',n:'Supercopy',c:'#12C6B0',rl:'O redator',o:0,
   t:'O Supercopy escreve cada palavra',
-  b:['Gancho, legenda, texto dos slides, roteiro de Reels e stories','Palavra simples, que o seu cliente entende de primeira','Sempre com um pedido claro no fim'],
+  b:['Gancho, legenda, texto dos slides, roteiro de Reels, stories, bio e anúncio','Palavra simples, que o seu cliente entende de primeira','Sempre com um pedido claro no fim'],
   x:'Ele escreve a partir do plano da Maré, no tom da sua empresa.',
   e:'<p>Capa: <b>Esqueceu o bolo? Ainda dá tempo.</b></p><p>Última tela: Peça no WhatsApp até as 14h e busque hoje.</p>'},
  {id:'grafite',n:'Grafite',c:'#9AA3AD',rl:'O designer e editor',o:40,
   t:'O Grafite dá cara ao post',
-  b:['Cria imagens, capas e carrosséis com a identidade da sua marca','Edita os seus vídeos para Reels, ou te passa o passo a passo da edição quando o vídeo é grande demais','Pensa tudo para a tela do celular'],
+  b:['Cria imagens, capas e carrosséis com a identidade da sua marca, variando a capa de um post para o outro','Edita os seus vídeos para Reels, ou te passa o passo a passo da edição quando o vídeo é grande demais','Pensa tudo para a tela do celular'],
   x:'Se a sua empresa tem manual de marca, ele segue o manual.',
   e:'<div class="arte" role="img" aria-label="Capa do post: Esqueceu o bolo? Ainda dá tempo."><b>Esqueceu o bolo?</b><i>Ainda dá tempo.</i><span></span></div>'},
  {id:'olho-vivo',n:'Olho Vivo',c:'#FF6B5B',rl:'O revisor',o:10,
@@ -243,9 +243,9 @@ const H=[
 ];
 const X=[
  {id:'lady-foco',n:'Lady Foco',c:'#FF7A1A',tg:'Atendimento',pr:'R$ 397',
-  d:'Responde o cliente no seu tom, lembra prazos, cobra com educação e avisa quando um cliente está esfriando.',bd:'Firme com o problema. Suave com você.'},
+  d:'Responde o cliente no seu tom, lembra prazos, escreve cobrança educada e avisa quando um cliente está esfriando.',bd:'Firme com o problema. Suave com você.'},
  {id:'shine-e-shadow',n:'Shine e Shadow',c:'#DDDDDD',tg:'Google e IAs · para quem leva o time',pr:'R$ 397',
-  d:'Arrumam o seu site para o Google entender o que você faz e trabalham para o seu nome aparecer nas respostas do ChatGPT e de outras IAs.',bd:'Quem não é achado, não é escolhido.'},
+  d:'Arrumam o seu site para o Google entender o que você faz e trabalham para o seu nome aparecer nas respostas do ChatGPT e de outras IAs. Também mapeiam as listas de “melhores” e os diretórios do seu ramo.',bd:'Quem não é achado, não é escolhido.'},
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const wa=t=>'https://wa.me/5521998867022?text='+encodeURIComponent(t);
@@ -278,6 +278,7 @@ const PL=[
 box('plans').innerHTML=PL.map(p=>`<div class="pl rv${p.hi?' hi':''}"><b>${esc(p.n)}</b><div class="rt">${esc(p.rt)}</div><ul>${p.it.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="pr">${esc(p.p)}<small> por mês</small></div><a class="btn${p.hi?'':' o'}" data-buy href="${wa('Oi, Ighor. Quero a Presença 365, plano '+p.n+'.')}" target="_blank" rel="noopener">Quero o ${esc(p.n)}</a></div>`).join('');
 const F=[
  ['O que é um superagente?','É um agente de IA da Liga que você instala no seu Claude, o assistente de IA da Anthropic. Ele ensina o Claude a fazer uma função do jeito certo, sempre igual. Você instala uma vez e ele passa a trabalhar quando você pede.'],
+ ['Superagente é a mesma coisa que skill do Claude?','Skill é o formato: um pacote de instruções que o Claude aprende a seguir. O superagente é uma skill pronta, com método, regras de revisão e manual em português, feita com o que a Liga usa no próprio trabalho.'],
  ['Eles postam sozinhos no meu Instagram?','Não. Eles planejam, escrevem, criam, revisam e organizam. Nada vai para o ar sem você aprovar, e quem publica ou agenda é você, no Instagram ou na ferramenta que você já usa.'],
  ['Por que cinco heróis e não um só?','Porque um agente que faz tudo faz tudo mais ou menos. Separando quem decide, quem escreve, quem cria e quem revisa, cada um fica bom no que faz, e um confere o trabalho do outro.'],
  ['Preciso pagar o Claude?','Não. Os superagentes funcionam também no plano gratuito do Claude. Nos planos pagos você consegue usar por mais tempo no dia. Antes de instalar, é preciso ligar nas configurações do Claude a opção de criar arquivos e executar código. O manual mostra onde.'],
