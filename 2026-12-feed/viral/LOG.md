@@ -129,3 +129,4 @@ Conferir antes de escolher: assunto e molde dos últimos 14 dias não se repetem
 - Tipo: notícia/útil. Molde: cav3 normal, capa tipográfica (sem rosto) + "Arrasta →".
 - Fontes: NBER WP 34836 "Firm Data on AI" (digest mai/2026 e Atlanta Fed jul/2026: ~6 mil executivos de EUA, Reino Unido, Alemanha e Austrália, nov/2025 a jan/2026; média 1,5 h/semana; mais de 2/3 usam; ~1/4 não usa) e StartSe 24/12/2026. Os números da rodada nova citada pela StartSe (2,1 h, 9 mil, 7 países) não foram confirmados na fonte e ficaram de fora.
 - Slide para salvar: 6 (plano de 5 dias).
+- Agendado: post 6b2fbdf29d4b362e38201f61, 16h07 (HighLevel de volta na Liga).
