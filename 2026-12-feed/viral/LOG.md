@@ -131,8 +131,8 @@ Conferir antes de escolher: assunto e molde dos últimos 14 dias não se repetem
 - Slide para salvar: 6 (plano de 5 dias).
 - Agendado: post 6b2fbdf29d4b362e38201f61, 16h07 (HighLevel de volta na Liga).
 
-## 2026-12-27 · Perfil da empresa no ChatGPT: o Business Hub da OpenAI (NÃO agendado)
+## 2026-12-27 · Perfil da empresa no ChatGPT: o Business Hub da OpenAI (16h07)
 - Tipo: útil/notícia. Molde: cav3 10 slides, capa com rosto (Altman) + "Arrasta →". Slide salvável: passo a passo em 6 itens (slide 6).
 - Fotos: terceiros/altman-vg.jpg (Village Global, CC BY 2.0), terceiros/openai-lupa.jpg (Jernej Furman, CC BY 2.0).
 - Fontes: help.openai.com/en/articles/20001635-business-hub-setup (passos, verificação, insights, "doesn't guarantee increased visibility"); digit.in 11/11/2026 (anúncio da OpenAI em 10/11/2026); Gazeta de Alagoas 26/12/2026 (gratuito). Não confirmado e fora: troca de logo (a OpenAI diz que ainda não dá), disponibilidade exata no Brasil.
-- HighLevel em JUFszABBnjTP0anoLpKD (outra subconta): não agendado; imagens e legenda mandadas ao Ighor (project-files/instagram-ighor/viral-2026-12-27/).
+- HighLevel em JUFszABBnjTP0anoLpKD de manhã (imagens mandadas ao Ighor); às 13h50 o Ighor reconectou na Liga e o post foi agendado pras 16h07 (6b3142002b98e65db90123e1).
