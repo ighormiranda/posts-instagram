@@ -12,7 +12,7 @@ def rows(im,d,y,ops):
     for e,a,b in ops:
         d.rounded_rectangle((M,y,W-M,y+140),26,fill=(18,28,20),outline=(50,80,50),width=3)
         im.alpha_composite(emoji(e,90),(M+36,y+25))
-        d.text((M+170,y+22),a,font=fnt('pjs800',48),fill=BR)
+        d.text((M+170,y+22 if b else y+70),a,font=fnt('pjs800',48),fill=BR,anchor=None if b else 'lm')
         if b: d.text((M+172,y+82),b,font=fnt('pjs500',32),fill=(190,200,190))
         y+=165
     return y
