@@ -1,0 +1,250 @@
+[
+ {
+  "id": "e01",
+  "data": "2027-01-01 20:07:00",
+  "molde": "faixa",
+  "foto": "estudio-branco-camisa-preta/sorrindo-bracos-cruzados.jpg",
+  "arquivo": "e01.jpg",
+  "legenda": "@o.ighormiranda\n2027 não precisa de 10 metas. Precisa de constância.\nUma coisa por vez, toda semana, o ano inteiro.\nSalva pra lembrar em março."
+ },
+ {
+  "id": "e02",
+  "data": "2027-01-02 20:07:00",
+  "molde": "split",
+  "foto": "reais-triagem/selfie-campo.jpg",
+  "arquivo": "e02.jpg",
+  "legenda": "@o.ighormiranda\nQuem descansa com sistema volta na frente.\nFérias de verdade são as que a empresa não para junto.\nManda pra quem ainda não tirou férias."
+ },
+ {
+  "id": "e03",
+  "data": "2027-01-03 20:07:00",
+  "molde": "polaroid",
+  "foto": "estudio-branco-camisa-preta/caneca.jpg",
+  "arquivo": "e03.jpg",
+  "legenda": "@o.ighormiranda\nCliente não some. Ele esfria.\nE conversa fria esquenta de novo com a mensagem certa.\nComenta \"esfriou\" se já aconteceu com você."
+ },
+ {
+  "id": "e04",
+  "data": "2027-01-04 20:07:00",
+  "molde": "meia",
+  "foto": "reais-triagem/evento-camisa-rosa.jpg",
+  "arquivo": "e04.jpg",
+  "legenda": "@o.ighormiranda\nEmpresa grande também quebra quando para de ouvir o cliente.\nTamanho não protege ninguém de ficar pra trás.\nSalva e lê de novo daqui a um ano."
+ },
+ {
+  "id": "e05",
+  "data": "2027-01-05 20:07:00",
+  "molde": "faixa",
+  "foto": "estudio-branco-camisa-preta/serio-frente.jpg",
+  "arquivo": "e05.jpg",
+  "legenda": "@o.ighormiranda\nAvaliação ruim bem respondida também vende.\nQuem lê a reclamação lê a sua resposta também.\nManda pra quem cuida do Google da empresa."
+ },
+ {
+  "id": "e06",
+  "data": "2027-01-06 20:07:00",
+  "molde": "split",
+  "foto": "estudio-camisa-roxa/apontando-cima.jpg",
+  "arquivo": "e06.jpg",
+  "legenda": "@o.ighormiranda\nIA não substitui o dono. Substitui a tarefa chata.\nComeça pela tarefa que você repete toda semana.\nComenta qual tarefa você tiraria da sua mesa."
+ },
+ {
+  "id": "e07",
+  "data": "2027-01-07 20:07:00",
+  "molde": "polaroid",
+  "foto": "evento-a-vida-e-hoje/selfie-2.jpg",
+  "arquivo": "e07.jpg",
+  "legenda": "@o.ighormiranda\nQuem aparece todo dia é lembrado primeiro.\nNão precisa ser perfeito. Precisa estar lá.\nSalva pra segunda-feira."
+ },
+ {
+  "id": "e08",
+  "data": "2027-01-08 20:07:00",
+  "molde": "meia",
+  "foto": "estudio-camiseta-roxa/1748.jpg",
+  "arquivo": "e08.jpg",
+  "legenda": "@o.ighormiranda\nO cliente te procura no Google antes de te ligar.\nO que ele acha lá decide se a ligação acontece.\nPesquisa o nome da sua empresa agora e me conta o que apareceu."
+ },
+ {
+  "id": "e09",
+  "data": "2027-01-09 20:07:00",
+  "molde": "faixa",
+  "foto": "club-med/ski-orelha.jpg",
+  "arquivo": "e09.jpg",
+  "legenda": "@o.ighormiranda\nFeito é melhor que perfeito. Agendado é melhor que feito.\nO post agendado sai mesmo no dia em que você não pode.\nManda pra quem posta só quando sobra tempo."
+ },
+ {
+  "id": "e10",
+  "data": "2027-01-10 20:07:00",
+  "molde": "tipo",
+  "foto": "estudio-camisa-roxa/sorrindo.jpg",
+  "arquivo": "e10.jpg",
+  "legenda": "@o.ighormiranda\nPreço sem valor vira pechincha.\nAntes do número, mostra o que está incluído.\nSalva pra próxima vez que alguém pedir o preço."
+ },
+ {
+  "id": "e11",
+  "data": "2027-01-11 20:07:00",
+  "molde": "split",
+  "foto": "estudio-branco-camisa-preta/mao-no-queixo.jpg",
+  "arquivo": "e11.jpg",
+  "legenda": "@o.ighormiranda\nToda empresa tem um iPhone chegando. Qual é o seu?\nA mudança que vai mexer no seu mercado já começou em algum lugar.\nComenta qual é a do seu ramo."
+ },
+ {
+  "id": "e12",
+  "data": "2027-01-12 20:07:00",
+  "molde": "polaroid",
+  "foto": "reais-triagem/webcam-2.jpg",
+  "arquivo": "e12.jpg",
+  "legenda": "@o.ighormiranda\nÁudio de 5 minutos vira lista de 5 linhas.\nCola a transcrição na IA e pede a lista do que o cliente pediu.\nSalva e testa no próximo áudio longo."
+ },
+ {
+  "id": "e13",
+  "data": "2027-01-13 20:07:00",
+  "molde": "meia",
+  "foto": "estudio-branco-camisa-preta/olhando-cima-celular.jpg",
+  "arquivo": "e13.jpg",
+  "legenda": "@o.ighormiranda\nA sua bio é a primeira venda do dia.\nDiz o que você faz, pra quem, e o próximo passo.\nMe manda a sua bio nos comentários que eu dou uma olhada."
+ },
+ {
+  "id": "e14",
+  "data": "2027-01-14 20:07:00",
+  "molde": "faixa",
+  "foto": "estudio-camisa-roxa/dedo-na-testa.jpg",
+  "arquivo": "e14.jpg",
+  "legenda": "@o.ighormiranda\nNinguém publica sem revisar. Nem eu.\nErro de digitação no post custa mais do que 2 minutos de revisão.\nManda pra quem posta direto, sem ler de novo."
+ },
+ {
+  "id": "e15",
+  "data": "2027-01-15 20:07:00",
+  "molde": "split",
+  "foto": "reais-triagem/evento-sentado-jaqueta.jpg",
+  "arquivo": "e15.jpg",
+  "legenda": "@o.ighormiranda\nAgência boa não é barata. E agência barata sai cara.\nPergunta o que está incluído antes de comparar preço.\nSalva pra próxima reunião com agência."
+ },
+ {
+  "id": "e16",
+  "data": "2027-01-16 20:07:00",
+  "molde": "tipo",
+  "foto": "evento-a-vida-e-hoje/apontando-baixo.jpg",
+  "arquivo": "e16.jpg",
+  "legenda": "@o.ighormiranda\nQuem some do feed some da cabeça do cliente.\nConstância ganha de post bonito uma vez por mês.\nComenta há quantos dias você não posta."
+ },
+ {
+  "id": "e17",
+  "data": "2027-01-17 20:07:00",
+  "molde": "polaroid",
+  "foto": "reais-triagem/selfie-rua-2.jpg",
+  "arquivo": "e17.jpg",
+  "legenda": "@o.ighormiranda\nVídeo bom é o que foi postado.\nCelular, janela e 3 frases. O resto você aprende postando.\nSalva e grava o seu hoje."
+ },
+ {
+  "id": "e18",
+  "data": "2027-01-18 20:07:00",
+  "molde": "meia",
+  "foto": "estudio-moletom-verde/1744.jpg",
+  "arquivo": "e18.jpg",
+  "legenda": "@o.ighormiranda\nQuem não vende na internet vende pra quem vende.\nDeixar outro ser a sua vitrine tem preço.\nManda pro seu sócio."
+ },
+ {
+  "id": "e19",
+  "data": "2027-01-19 20:07:00",
+  "molde": "faixa",
+  "foto": "estudio-branco-camisa-preta/sentado-banco.jpg",
+  "arquivo": "e19.jpg",
+  "legenda": "@o.ighormiranda\nProposta que demora esfria o cliente.\nMonta uma base pronta e ajusta pra cada um. Manda no mesmo dia.\nSalva pra próxima proposta."
+ },
+ {
+  "id": "e20",
+  "data": "2027-01-20 20:07:00",
+  "molde": "split",
+  "foto": "reais-triagem/palco-premio.jpg",
+  "arquivo": "e20.jpg",
+  "legenda": "@o.ighormiranda\nSeguidor não paga boleto. Cliente paga.\nMelhor 500 seguidores certos do que 50 mil que nunca compram.\nComenta se concorda."
+ },
+ {
+  "id": "e21",
+  "data": "2027-01-21 20:07:00",
+  "molde": "polaroid",
+  "foto": "estudio-camiseta-roxa/1751.jpg",
+  "arquivo": "e21.jpg",
+  "legenda": "@o.ighormiranda\nVenda perdida tem motivo. Descobre qual.\nPergunta, com educação, por que ele não fechou. A resposta vale ouro.\nSalva pra próxima venda que não fechar."
+ },
+ {
+  "id": "e22",
+  "data": "2027-01-22 20:07:00",
+  "molde": "tipo",
+  "foto": null,
+  "arquivo": "e22.jpg",
+  "legenda": "@o.ighormiranda\nPerfil bonito não é perfil que vende.\nBonito chama atenção. Claro e constante vende.\nQuer que a Liga arrume o seu? O link tá na bio."
+ },
+ {
+  "id": "e23",
+  "data": "2027-01-23 20:07:00",
+  "molde": "meia",
+  "foto": "viagem/praca.jpg",
+  "arquivo": "e23.jpg",
+  "legenda": "@o.ighormiranda\nComeçar pequeno ainda é começar.\nUm post por semana já é mais do que nada.\nManda pra quem está esperando a hora certa."
+ },
+ {
+  "id": "e24",
+  "data": "2027-01-24 20:07:00",
+  "molde": "faixa",
+  "foto": "estudio-moletom-makers/serio-1.jpg",
+  "arquivo": "e24.jpg",
+  "legenda": "@o.ighormiranda\nDesconto sem motivo ensina o cliente a pedir.\nSe for dar desconto, troca por alguma coisa: prazo, volume ou pagamento à vista.\nSalva pra próxima negociação."
+ },
+ {
+  "id": "e25",
+  "data": "2027-01-25 20:07:00",
+  "molde": "split",
+  "foto": "estudio-branco-camisa-preta/sentado-maos.jpg",
+  "arquivo": "e25.jpg",
+  "legenda": "@o.ighormiranda\nDizer não pra oferta certa custa caro.\nNem toda oportunidade volta. Às vezes ela vai pro concorrente.\nComenta se você já se arrependeu de um não."
+ },
+ {
+  "id": "e26",
+  "data": "2027-01-26 20:07:00",
+  "molde": "tipo",
+  "foto": "reais-triagem/webcam-3.jpg",
+  "arquivo": "e26.jpg",
+  "legenda": "@o.ighormiranda\nVisualizou e não respondeu? Ainda está decidindo.\nVolta em 2 dias com uma pergunta simples. Sem pressão.\nSalva pra hoje à noite."
+ },
+ {
+  "id": "e27",
+  "data": "2027-01-27 20:07:00",
+  "molde": "polaroid",
+  "foto": "estudio-camisa-roxa/apontando-lado.jpg",
+  "arquivo": "e27.jpg",
+  "legenda": "@o.ighormiranda\n\"Quanto custa?\" é pergunta de quem quer comprar.\nResponde com valor, o que está incluído e o próximo passo.\nManda pra quem atende o WhatsApp da empresa."
+ },
+ {
+  "id": "e28",
+  "data": "2027-01-28 20:07:00",
+  "molde": "meia",
+  "foto": "estudio-moletom-makers/bracos-cruzados.jpg",
+  "arquivo": "e28.jpg",
+  "legenda": "@o.ighormiranda\nSer achado vale mais que ser bonito.\nQuem não aparece no Google não entra na conta do cliente.\nPesquisa o seu ramo e a sua cidade e me conta se você aparece."
+ },
+ {
+  "id": "e29",
+  "data": "2027-01-29 20:07:00",
+  "molde": "faixa",
+  "foto": "estudio-camiseta-roxa/1750.jpg",
+  "arquivo": "e29.jpg",
+  "legenda": "@o.ighormiranda\nHoje o cliente pergunta pra IA quem é o melhor.\nE a IA responde com quem tem avaliação, site e presença.\nPergunta pro ChatGPT sobre o seu ramo e me conta o que ele disse."
+ },
+ {
+  "id": "e30",
+  "data": "2027-01-30 20:07:00",
+  "molde": "split",
+  "foto": "estudio-camisa-roxa/serio.jpg",
+  "arquivo": "e30.jpg",
+  "legenda": "@o.ighormiranda\nAntes de postar, pergunta: isso ajuda quem?\nPost que ajuda alguém é post que alguém salva.\nSalva pra antes do próximo post."
+ },
+ {
+  "id": "e31",
+  "data": "2027-01-31 20:07:00",
+  "molde": "polaroid",
+  "foto": "jantar/brinde-vinho.jpg",
+  "arquivo": "e31.jpg",
+  "legenda": "@o.ighormiranda\nFim de mês é hora de olhar o que funcionou.\nVê os 3 posts que mais trouxeram conversa e faz mais deles.\nComenta qual foi o seu melhor post de janeiro."
+ }
+]
