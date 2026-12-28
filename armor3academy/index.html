@@ -147,6 +147,24 @@ details p{padding-bottom:14px}
 .chk li:before{content:"";position:absolute;left:0;top:.2em;width:20px;height:20px;border:2px solid var(--brass-d);border-radius:5px}
 .srcs{font-size:14.5px;margin:18px 0}
 .rel{padding-left:20px;display:grid;gap:8px}
+.pgrid{display:grid;gap:12px;margin:14px 0}
+.pcard{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid rgba(11,61,46,.12);border-radius:14px;padding:12px 16px;text-decoration:none;color:var(--ink);max-width:460px}
+.pcard img,.byline img,.abox img{border-radius:50%;object-fit:cover;flex:none}
+.pcard b{color:var(--green);font:600 22px var(--serif)}
+.pcard small{color:var(--brass-d);font-weight:700}
+.byline{display:inline-flex;gap:12px;align-items:center;text-decoration:none;color:var(--ink);margin:4px 0 18px;line-height:1.3}
+.byline b{color:var(--green)}
+.byline small{color:#5b646c}
+.abox{display:flex;gap:18px;align-items:flex-start;background:#fff;border-left:3px solid var(--brass);border-radius:0 14px 14px 0;padding:18px 20px;margin:28px 0}
+.abox small{font:700 12px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--brass-d)}
+.abox h3{font-size:26px;margin:2px 0 6px}
+.abox p{margin:0 0 8px}
+.abox a{color:var(--green);font-weight:700}
+.phead{display:grid;grid-template-columns:minmax(0,260px) 1fr;gap:28px;align-items:end;margin:8px 0 24px}
+.phead img{width:100%;height:auto;border-radius:16px;display:block}
+.pbase{color:#5b646c;margin:0}
+.chk.dot li:before{border-radius:50%;width:12px;height:12px;top:.45em;background:var(--brass);border:0}
+@media (max-width:640px){.phead{grid-template-columns:1fr}.phead img{max-width:280px}.abox{flex-direction:column}}
 /* forms */
 form.f{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:14px;max-width:560px}
 .f label{display:grid;gap:6px;font:600 15px var(--sans);color:var(--green)}
@@ -478,6 +496,36 @@ var BL={
  pt:{search:'Busque na biblioteca',all:'Todos os temas',read:'Ler',upd:'Atualizado em',draft:'Rascunho para revisão. Ainda não publicado.',ex:'Na prática',check:'Checklist',rel:'Continue aprendendo',share:'Copiar link',copied:'Link copiado',back:'Voltar para a biblioteca',none:'Nenhum artigo encontrado nesta busca.',min:'min de leitura',src:'De onde vem esta informação'}
 };
 var ART=[
+{id:'trilingual',topic:4,i:'globe',author:'ighor',upd:'2026-12-28',slug:{en:'technology-social-media-insurance-three-languages',es:'tecnologia-redes-sociales-seguros-tres-idiomas',pt:'tecnologia-redes-sociais-seguros-tres-idiomas'},
+ src:[['NAIC: Advertisements of Life Insurance and Annuities Model Regulation','https://content.naic.org/sites/default/files/model-law-570.pdf'],['FTC: Endorsement Guides, what people are asking','https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking'],['FCC: telemarketing and robocalls','https://www.fcc.gov/general/telemarketing-and-robocalls']],
+ en:{t:'Technology, automation and social media for a life insurance business, in three languages',s:'Families decide about protection in the language they think in. Here is how technology can help a life insurance business be present in English, Spanish and Portuguese without losing the human side.',
+  n:'This article is about marketing and technology. It is not legal, compliance or insurance advice.',
+  b:[['Start with the language of the family','Many families talk about money and protection in the language they speak at home. Being present in three languages is not translating word by word. It is explaining the same idea in the way each family understands it, with the same name, the same promise and the same care.'],
+     ['Trust comes before the first call','Before anyone calls, they look you up. A clear website and clear profiles answer the basic questions: who you are, what you do, what you do not do and how to reach you. Use real photos and real names. Never invent numbers, reviews or partners.'],
+     ['Automate the repetitive, keep the conversation human','Technology is great for scheduling, reminders, organizing contacts and writing first drafts of posts and translations. The conversation about a family\'s needs stays with a person. Artificial intelligence can write a draft, but a person who speaks the language reviews it before it goes out.'],
+     ['The rules come before the post','Insurance advertising is regulated by each state, and many states follow the NAIC model regulation on life insurance advertising. Testimonials and endorsements follow the FTC Endorsement Guides. Automated texts and calls need consent, under rules enforced by the FCC. When in doubt, ask whoever handles compliance before publishing.'],
+     ['A weekly routine that fits real life','Choose one educational topic a week. Write it once, adapt it to the other two languages, review it and schedule it. The questions people ask become next week\'s topics. Consistency builds more trust than volume.']],
+  x:'A professional chooses a topic on Monday: what a beneficiary is. She writes it in Portuguese, uses artificial intelligence to draft the Spanish and English versions, asks native speakers to review them, gets compliance approval and schedules the posts for the week. A question from a follower becomes the next topic.',
+  c:['Keep your name and message the same in all three languages.','Make sure your website says who you are, what you do and how to reach you.','Use real photos, real names and only numbers you can prove.','Let technology draft, and let a person review.','Check advertising, testimonial and messaging rules before publishing.','Publish one educational topic a week.']},
+ es:{t:'Tecnología, automatización y redes sociales para un negocio de seguros de vida, en tres idiomas',s:'Las familias deciden sobre su protección en el idioma en que piensan. Así la tecnología puede ayudar a un negocio de seguros de vida a estar presente en inglés, español y portugués sin perder el lado humano.',
+  n:'Este artículo trata de marketing y tecnología. No es asesoría legal, de cumplimiento ni de seguros.',
+  b:[['Empieza por el idioma de la familia','Muchas familias hablan de dinero y protección en el idioma que usan en casa. Estar presente en tres idiomas no es traducir palabra por palabra. Es explicar la misma idea de la forma en que cada familia la entiende, con el mismo nombre, la misma promesa y el mismo cuidado.'],
+     ['La confianza llega antes de la primera llamada','Antes de llamar, las personas te buscan. Un sitio claro y perfiles claros responden lo básico: quién eres, qué haces, qué no haces y cómo contactarte. Usa fotos reales y nombres reales. Nunca inventes números, reseñas ni aliados.'],
+     ['Automatiza lo repetitivo, mantén humana la conversación','La tecnología sirve muy bien para agendar, enviar recordatorios, organizar contactos y escribir los primeros borradores de publicaciones y traducciones. La conversación sobre las necesidades de una familia queda con una persona. La inteligencia artificial puede escribir un borrador, pero alguien que habla el idioma lo revisa antes de publicarlo.'],
+     ['Las reglas vienen antes de la publicación','La publicidad de seguros está regulada por cada estado, y muchos estados siguen el modelo de regulación de la NAIC sobre publicidad de seguros de vida. Los testimonios y recomendaciones siguen las guías de la FTC. Los mensajes y llamadas automáticas necesitan consentimiento, según reglas que aplica la FCC. Si hay dudas, consulta a quien se encarga del cumplimiento antes de publicar.'],
+     ['Una rutina semanal que cabe en la vida real','Elige un tema educativo por semana. Escríbelo una vez, adáptalo a los otros dos idiomas, revísalo y prográmalo. Las preguntas que llegan se convierten en los temas de la semana siguiente. La constancia genera más confianza que la cantidad.']],
+  x:'Una profesional elige un tema el lunes: qué es un beneficiario. Lo escribe en portugués, usa inteligencia artificial para preparar las versiones en español e inglés, pide a hablantes nativos que las revisen, obtiene la aprobación de cumplimiento y programa las publicaciones de la semana. La pregunta de una seguidora se convierte en el próximo tema.',
+  c:['Mantén tu nombre y tu mensaje iguales en los tres idiomas.','Asegúrate de que tu sitio diga quién eres, qué haces y cómo contactarte.','Usa fotos reales, nombres reales y solo números que puedas comprobar.','Deja que la tecnología haga el borrador y que una persona lo revise.','Revisa las reglas de publicidad, testimonios y mensajes antes de publicar.','Publica un tema educativo por semana.']},
+ pt:{t:'Tecnologia, automação e redes sociais para um negócio de seguro de vida, em três idiomas',s:'As famílias decidem sobre proteção no idioma em que pensam. Veja como a tecnologia ajuda um negócio de seguro de vida a estar presente em inglês, espanhol e português sem perder o lado humano.',
+  n:'Este artigo fala de marketing e tecnologia. Não é orientação jurídica, de compliance ou de seguros.',
+  b:[['Comece pelo idioma da família','Muitas famílias falam de dinheiro e proteção no idioma que usam em casa. Estar presente em três idiomas não é traduzir palavra por palavra. É explicar a mesma ideia do jeito que cada família entende, com o mesmo nome, a mesma promessa e o mesmo cuidado.'],
+     ['A confiança vem antes da primeira ligação','Antes de ligar, as pessoas procuram você. Um site claro e perfis claros respondem o básico: quem você é, o que faz, o que não faz e como falar com você. Use fotos reais e nomes reais. Nunca invente números, avaliações ou parceiros.'],
+     ['Automatize o repetitivo, mantenha a conversa humana','A tecnologia é ótima para agendar, mandar lembretes, organizar contatos e escrever os primeiros rascunhos de posts e traduções. A conversa sobre as necessidades de uma família fica com uma pessoa. A inteligência artificial pode escrever o rascunho, mas alguém que fala o idioma revisa antes de publicar.'],
+     ['As regras vêm antes do post','A publicidade de seguros é regulada por cada estado, e muitos estados seguem o modelo de regulamento da NAIC sobre publicidade de seguro de vida. Depoimentos e recomendações seguem os guias da FTC. Mensagens e ligações automáticas precisam de consentimento, por regras que a FCC aplica. Na dúvida, consulte quem cuida do compliance antes de publicar.'],
+     ['Uma rotina semanal que cabe na vida real','Escolha um tema educativo por semana. Escreva uma vez, adapte para os outros dois idiomas, revise e agende. As perguntas que chegam viram os temas da semana seguinte. Constância gera mais confiança que volume.']],
+  x:'Uma profissional escolhe um tema na segunda-feira: o que é um beneficiário. Ela escreve em português, usa inteligência artificial para preparar as versões em espanhol e inglês, pede a falantes nativos que revisem, recebe a aprovação do compliance e agenda os posts da semana. A pergunta de uma seguidora vira o próximo tema.',
+  c:['Mantenha o seu nome e a sua mensagem iguais nos três idiomas.','Garanta que o seu site diga quem você é, o que faz e como falar com você.','Use fotos reais, nomes reais e só números que você consegue provar.','Deixe a tecnologia fazer o rascunho e uma pessoa revisar.','Confira as regras de publicidade, depoimentos e mensagens antes de publicar.','Publique um tema educativo por semana.']}}
+,
 {id:'credit',topic:0,i:'card',slug:{en:'how-credit-works',es:'como-funciona-el-credito',pt:'como-funciona-o-credito'},
  src:[['myFICO: what is in your credit score','https://www.myfico.com/credit-education/whats-in-your-credit-score'],['AnnualCreditReport.com','https://www.annualcreditreport.com/']],
  en:{t:'How does credit work in the United States?',s:'Your credit history follows you to rent a home, buy a car and even get some jobs. Here is how it is measured and how to start from zero.',
@@ -545,18 +593,54 @@ var ART=[
   x:'O José recebeu uma ligação de alguém que dizia ser da imigração. A pessoa disse que ele devia uma multa e precisava pagar hoje, em gift card. O José desligou, ligou para o número oficial do site do órgão e confirmou que era golpe.',
   c:['Desligue e ligue de volta para o número oficial.','Nunca pague com gift card.','Nunca passe o seu Social Security por telefone.','Converse com alguém de confiança antes de pagar algo urgente.','Denuncie em ReportFraud.ftc.gov.']}}
 ];
+var PIMG='https://raw.githubusercontent.com/ighormiranda/posts-instagram/main/armor3academy/people/';
+var PL={
+ en:{h:'People behind the Academy',p:'The people who build Armor 3 Academy, with real names and real photos.',see:'See profile',by:'By',about:'About the author',contrib:'Contribution',spec:'Specialty',ach:'Highlights',base:'Based in',links:'Find me',arts:'Articles',back:'Back to About',draft:'Draft profile for review. Not published yet.'},
+ es:{h:'Las personas detrás de la Academy',p:'Quienes construyen Armor 3 Academy, con nombres reales y fotos reales.',see:'Ver perfil',by:'Por',about:'Sobre el autor',contrib:'Contribución',spec:'Especialidad',ach:'Destacados',base:'Desde',links:'Encuéntrame',arts:'Artículos',back:'Volver a Sobre nosotros',draft:'Perfil en borrador para revisión. Aún no publicado.'},
+ pt:{h:'As pessoas por trás da Academy',p:'Quem constrói a Armor 3 Academy, com nomes reais e fotos reais.',see:'Ver perfil',by:'Por',about:'Sobre o autor',contrib:'Contribuição',spec:'Especialidade',ach:'Destaques',base:'Base',links:'Onde me encontrar',arts:'Artigos',back:'Voltar para Sobre',draft:'Perfil em rascunho para revisão. Ainda não publicado.'}
+};
+var PEOPLE={
+ ighor:{slug:'ighor-miranda',name:'Ighor Miranda',img:PIMG+'ighor-miranda-portrait.jpg',av:PIMG+'ighor-miranda-avatar.jpg',
+  links:[['LinkedIn','https://www.linkedin.com/in/ighor-miranda-30789a9b'],['Instagram @o.ighormiranda','https://www.instagram.com/o.ighormiranda/']],
+  en:{role:'Marketing, visual identity and website',org:'CEO of Liga do Marketing',city:'Niterói, Rio de Janeiro, Brazil',
+   bio:'Ighor has led Liga do Marketing, a marketing company, for more than five years, and has worked with artificial intelligence for three. He takes care of the marketing, the visual identity and the website of Armor 3 Academy.',
+   contrib:'Designs and builds the Academy website and visual identity, and helps the Academy publish clear content in English, Spanish and Portuguese.',
+   spec:'Putting artificial intelligence agents to work on a company\'s marketing, with people in charge.',
+   ach:['Built the artificial intelligence of a company specialized in insurance in Brazil.','Founded Liga do Marketing in 2021.','Designed and built the Armor 3 Academy and Armor 3 Risk & Insurance websites.']},
+  es:{role:'Marketing, identidad visual y sitio web',org:'CEO de Liga do Marketing',city:'Niterói, Río de Janeiro, Brasil',
+   bio:'Ighor dirige Liga do Marketing, una empresa de marketing, desde hace más de cinco años, y trabaja con inteligencia artificial desde hace tres. Se encarga del marketing, la identidad visual y el sitio web de Armor 3 Academy.',
+   contrib:'Diseña y construye el sitio y la identidad visual de la Academy, y la ayuda a publicar contenido claro en inglés, español y portugués.',
+   spec:'Poner agentes de inteligencia artificial a trabajar en el marketing de una empresa, con personas al mando.',
+   ach:['Creó la inteligencia artificial de una empresa especializada en seguros en Brasil.','Fundó Liga do Marketing en 2021.','Diseñó y construyó los sitios de Armor 3 Academy y Armor 3 Risk & Insurance.']},
+  pt:{role:'Marketing, identidade visual e site',org:'CEO da Liga do Marketing',city:'Niterói, Rio de Janeiro, Brasil',
+   bio:'Ighor está à frente da Liga do Marketing, uma empresa de marketing, há mais de cinco anos, e trabalha com inteligência artificial há três. Ele cuida do marketing, da identidade visual e do site da Armor 3 Academy.',
+   contrib:'Desenha e constrói o site e a identidade visual da Academy, e ajuda a Academy a publicar conteúdo claro em inglês, espanhol e português.',
+   spec:'Colocar agentes de inteligência artificial para trabalhar no marketing de uma empresa, com pessoas no comando.',
+   ach:['Criou a inteligência artificial de uma empresa especialista em seguros no Brasil.','Fundou a Liga do Marketing em 2021.','Desenhou e construiu os sites da Armor 3 Academy e da Armor 3 Risk & Insurance.']}}
+};
+function personBySlug(s){for(var k in PEOPLE)if(PEOPLE[k].slug===s)return PEOPLE[k];return null}
+function personHref(p,l){return href('about',l)+p.slug+'/'}
+function peopleBlock(l){var b=PL[l];return '<h2>'+esc(b.h)+'</h2><p>'+esc(b.p)+'</p><div class="pgrid">'+Object.keys(PEOPLE).map(function(k){var p=PEOPLE[k],x=p[l];return '<a class="pcard" href="'+personHref(p,l)+'"><img src="'+p.av+'" alt="" width="72" height="72" loading="lazy"><span><b>'+esc(p.name)+'</b><br>'+esc(x.role)+'<br><small>'+esc(b.see)+' &rarr;</small></span></a>'}).join('')+'</div>'}
+function personPage(l,p){var b=PL[l],x=p[l];var mine=ART.filter(function(a){return a.author&&PEOPLE[a.author]===p});
+ return '<article class="art person"><a class="backl" href="'+href('about',l)+'">&larr; '+esc(b.back)+'</a><p class="meta"><span class="draft">'+esc(b.draft)+'</span></p>'
+ +'<div class="phead"><img src="'+p.img+'" alt="'+esc(p.name)+'" width="600" height="900" fetchpriority="high"><div><h1>'+esc(p.name)+'</h1><p class="sum">'+esc(x.role)+'<br><small>'+esc(x.org)+'</small></p><p class="pbase">'+esc(b.base)+': '+esc(x.city)+'</p></div></div>'
+ +'<p>'+esc(x.bio)+'</p><h2>'+esc(b.contrib)+'</h2><p>'+esc(x.contrib)+'</p><h2>'+esc(b.spec)+'</h2><p>'+esc(x.spec)+'</p><h2>'+esc(b.ach)+'</h2><ul class="chk dot">'+x.ach.map(function(c){return '<li>'+esc(c)+'</li>'}).join('')+'</ul>'
+ +(mine.length?'<h2>'+esc(b.arts)+'</h2><ul class="rel">'+mine.map(function(a){return '<li><a href="'+artHref(a,l)+'">'+esc(a[l].t)+'</a></li>'}).join('')+'</ul>':'')
+ +'<h2>'+esc(b.links)+'</h2><ul class="rel">'+p.links.map(function(k){return '<li><a href="'+k[1]+'" target="_blank" rel="noopener">'+esc(k[0])+'</a></li>'}).join('')+'</ul></article>'}
+function byline(l,a){if(!a.author)return '';var p=PEOPLE[a.author],x=p[l];return '<a class="byline" href="'+personHref(p,l)+'"><img src="'+p.av+'" alt="" width="44" height="44"><span>'+esc(PL[l].by)+' <b>'+esc(p.name)+'</b><br><small>'+esc(x.role)+'</small></span></a>'}
+function authorBox(l,a){if(!a.author)return '';var p=PEOPLE[a.author],x=p[l],b=PL[l];return '<div class="abox"><img src="'+p.av+'" alt="" width="88" height="88" loading="lazy"><div><small>'+esc(b.about)+'</small><h3>'+esc(p.name)+'</h3><p>'+esc(x.bio)+'</p><a href="'+personHref(p,l)+'">'+esc(b.see)+' &rarr;</a></div></div>'}
 function artBySlug(l,s){return ART.filter(function(a){return a.slug[l]===s})[0]}
 function artHref(a,l){return href('learn',l)+a.slug[l]+'/'}
 function mins(a,l){var w=[a[l].s].concat(a[l].b.map(function(x){return x[1]})).concat([a[l].x]).concat(a[l].c).join(' ').split(/\s+/).length;return Math.max(2,Math.round(w/200))}
-function fmtDate(l){var d=new Date(UPD+'T12:00:00');return d.toLocaleDateString(l==='en'?'en-US':l==='es'?'es-US':'pt-BR',{day:'numeric',month:'long',year:'numeric'})}
+function fmtDate(l,u){var d=new Date((u||UPD)+'T12:00:00');return d.toLocaleDateString(l==='en'?'en-US':l==='es'?'es-US':'pt-BR',{day:'numeric',month:'long',year:'numeric'})}
 function blogList(l){var b=BL[l],t=C[l].learn.topics;
  return '<div class="blog"><label class="sr" for="q">'+esc(b.search)+'</label><input id="q" class="q" type="search" placeholder="'+esc(b.search)+'"><div class="chips" role="group"><button type="button" class="chip on" data-t="-1">'+esc(b.all)+'</button>'+t.map(function(x,k){return '<button type="button" class="chip" data-t="'+k+'">'+esc(x.h)+'</button>'}).join('')+'</div><div class="alist">'+ART.map(function(a){var x=a[l];return '<a class="acard" data-topic="'+a.topic+'" data-text="'+esc((x.t+' '+x.s).toLowerCase())+'" href="'+artHref(a,l)+'"><span class="tag">'+esc(t[a.topic].h)+'</span><h2>'+esc(x.t)+'</h2><p>'+esc(x.s)+'</p><small>'+mins(a,l)+' '+esc(b.min)+' · '+esc(b.read)+' &rarr;</small></a>'}).join('')+'</div><p class="none" hidden>'+esc(b.none)+'</p></div>'}
 function article(l,a){var x=a[l],b=BL[l];
  var rel=ART.filter(function(o){return o!==a}).map(function(o){return '<li><a href="'+artHref(o,l)+'">'+esc(o[l].t)+'</a></li>'}).join('');
- return '<article class="art"><a class="backl" href="'+href('learn',l)+'">&larr; '+esc(b.back)+'</a><span class="tag">'+esc(C[l].learn.topics[a.topic].h)+'</span><h1>'+esc(x.t)+'</h1><p class="sum">'+esc(x.s)+'</p><p class="meta"><span class="draft">'+esc(b.draft)+'</span><br>'+esc(b.upd)+' '+fmtDate(l)+' · '+mins(a,l)+' '+esc(b.min)+'</p>'
+ return '<article class="art"><a class="backl" href="'+href('learn',l)+'">&larr; '+esc(b.back)+'</a><span class="tag">'+esc(C[l].learn.topics[a.topic].h)+'</span><h1>'+esc(x.t)+'</h1><p class="sum">'+esc(x.s)+'</p><p class="meta"><span class="draft">'+esc(b.draft)+'</span><br>'+esc(b.upd)+' '+fmtDate(l,a.upd)+' · '+mins(a,l)+' '+esc(b.min)+'</p>'+byline(l,a)
  +x.b.map(function(s){return '<h2>'+esc(s[0])+'</h2><p>'+esc(s[1])+'</p>'}).join('')
  +'<div class="exbox"><h3>'+esc(b.ex)+'</h3><p>'+esc(x.x)+'</p></div><h2>'+esc(b.check)+'</h2><ul class="chk">'+x.c.map(function(c){return '<li>'+esc(c)+'</li>'}).join('')+'</ul>'
- +fixed(l)+'<p class="srcs"><b>'+esc(b.src)+':</b> '+a.src.map(function(s){return '<a href="'+s[1]+'" target="_blank" rel="noopener">'+esc(s[0])+'</a>'}).join(' · ')+'</p>'
+ +authorBox(l,a)+(x.n?'<p class="notice">'+esc(x.n)+'</p>':'')+fixed(l)+'<p class="srcs"><b>'+esc(b.src)+':</b> '+a.src.map(function(s){return '<a href="'+s[1]+'" target="_blank" rel="noopener">'+esc(s[0])+'</a>'}).join(' · ')+'</p>'
  +'<div class="btns"><button type="button" class="btn ghost" id="share">'+esc(b.share)+'</button></div><h2>'+esc(b.rel)+'</h2><ul class="rel">'+rel+'</ul></article>'}
 function bindBlog(l){var q=document.getElementById('q');if(q){var t=-1;function f(){var v=q.value.trim().toLowerCase(),n=0;document.querySelectorAll('.acard').forEach(function(c){var ok=(t<0||+c.dataset.topic===t)&&(!v||c.dataset.text.indexOf(v)>=0);c.hidden=!ok;if(ok)n++});document.querySelector('.none').hidden=n>0}
   q.addEventListener('input',f);document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){t=+c.dataset.t;document.querySelectorAll('.chip').forEach(function(o){o.classList.toggle('on',o===c)});f()})})}
@@ -590,7 +674,7 @@ var PAGES={
    step({i:'question',html:'<h2>'+esc(h.fq_h)+'</h2>'+t.faq.q.slice(0,3).map(function(q){return '<details><summary>'+esc(q[0])+'</summary><p>'+esc(q[1])+'</p></details>'}).join('')+'<div class="btns"><a class="btn ghost" href="'+href('faq',l)+'">'+esc(h.fq_all)+'</a></div>'}),
    step({i:'compass',html:'<h2>'+esc(h.end_h)+'</h2><p>'+esc(h.end)+'</p><div class="btns"><a class="btn primary" href="'+href('learn',l)+'">'+esc(t.start)+'</a></div>'})
   ],'')},
- about:function(l){var a=C[l].about;return head('Armor 3 Academy',a.h,a.intro)+story(a.s.map(function(s){return step({i:s.i,html:'<h2>'+esc(s.h)+'</h2>'+(s.p?'<p>'+esc(s.p)+'</p>':'')+(s.l?ul(s.l):'')})}).concat([step({i:'hands',html:'<h2>'+esc(C[l].nav.partners)+'</h2><p>'+esc(C[l].home.pa)+'</p><div class="btns"><a class="btn brass" href="'+href('partners',l)+'">'+esc(a.cta)+'</a></div>'})]))},
+ about:function(l){var a=C[l].about;return head('Armor 3 Academy',a.h,a.intro)+story(a.s.map(function(s){return step({i:s.i,html:'<h2>'+esc(s.h)+'</h2>'+(s.p?'<p>'+esc(s.p)+'</p>':'')+(s.l?ul(s.l):'')})}).concat([step({i:'people',html:peopleBlock(l)}),step({i:'hands',html:'<h2>'+esc(C[l].nav.partners)+'</h2><p>'+esc(C[l].home.pa)+'</p><div class="btns"><a class="btn brass" href="'+href('partners',l)+'">'+esc(a.cta)+'</a></div>'})]))},
  programs:function(l){var a=C[l].programs;return head('Armor 3 Academy',a.h,a.intro)+story(a.s.map(function(s){return step({i:s.i,html:'<h2>'+esc(s.h)+'</h2><p>'+esc(s.p)+'</p><div class="btns"><a class="btn ghost" href="'+href(s.to,l)+'">'+esc(s.c)+'</a></div>'})}))},
  learn:function(l){var a=C[l].learn;return head('Armor 3 Academy',a.h,a.intro)+'<div class="blogwrap">'+blogList(l)+'</div>'+story(a.topics.map(function(s,k){var n=ART.filter(function(x){return x.topic===k});return step({i:s.i,html:(n.length?'':'<span class="tag">'+esc(a.soon)+'</span>')+'<h2>'+esc(s.h)+'</h2><p>'+esc(s.p)+'</p>'+(n.length?'<ul>'+n.map(function(x){return '<li><a href="'+artHref(x,l)+'">'+esc(x[l].t)+'</a></li>'}).join('')+'</ul>':'')})}).concat([step({i:'play',html:'<h2>'+esc(a.vid_h)+'</h2><div class="video"><div>'+icon('play').replace('stroke="#0B3D2E"','stroke="#D2B46E"')+'<p>'+esc(a.vid)+'</p><p><a href="'+YT+'" target="_blank" rel="noopener">'+esc(a.vid_c)+' @Armor3Academy</a></p></div></div>'+fixed(l)})]))},
  workshops:function(l){var a=C[l].workshops;return head('Armor 3 Academy',a.h,a.intro)+story([step({i:'calendar',html:'<div class="empty"><strong>'+esc(a.empty_h)+'</strong><p>'+esc(a.empty)+'</p></div>'}),step({i:'people',html:'<h2>'+esc(a.fmt_h)+'</h2>'+ul(a.fmt)}),step({i:'mail',html:'<h2>'+esc(a.notify_h)+'</h2>'+form('notify',l)})])},
@@ -606,19 +690,19 @@ function legal(l,k){var a=C[l][k];return head('Armor 3 Academy',a.h,'')+story([s
 var app=document.getElementById('app'),cur={l:'en',id:'home'};
 function parse(){var m=(location.hash||'').match(/^#\/(en|es|pt)\/?([^\/]*)\/?([^\/]*)/);var l=m?m[1]:null;
  if(!l){var n=(navigator.language||'en').slice(0,2);l='en';if(!location.hash&&(n==='es'||n==='pt'))l=n}
- var s=m?m[2]:'';var r=R.filter(function(x){return x.s[l]===s})[0]||R[0];var sub=m?m[3]:'';var art=(r.id==='learn'&&sub)?artBySlug(l,sub):null;return {l:l,id:r.id,art:art}}
+ var s=m?m[2]:'';var r=R.filter(function(x){return x.s[l]===s})[0]||R[0];var sub=m?m[3]:'';var art=(r.id==='learn'&&sub)?artBySlug(l,sub):null;var per=(r.id==='about'&&sub)?personBySlug(sub):null;return {l:l,id:r.id,art:art,per:per}}
 function render(){
  cur=parse();var l=cur.l,t=C[l];document.documentElement.lang=l;
- app.innerHTML=cur.art?article(l,cur.art):PAGES[cur.id](l)+nextLink(l);
+ app.innerHTML=cur.art?article(l,cur.art):cur.per?personPage(l,cur.per):PAGES[cur.id](l)+nextLink(l);
  document.getElementById('nav').innerHTML=NAV.map(function(id){return '<a href="'+href(id,l)+'"'+(id===cur.id?' aria-current="page"':'')+'>'+esc(t.nav[id])+'</a>'}).join('');
- var langs=['en','es','pt'].map(function(x){return '<a href="'+(cur.art?artHref(cur.art,x):href(cur.id,x))+'" lang="'+x+'" hreflang="'+x+'"'+(x===l?' aria-current="true"':'')+'>'+x.toUpperCase()+'</a>'}).join('');
+ var langs=['en','es','pt'].map(function(x){return '<a href="'+(cur.art?artHref(cur.art,x):cur.per?personHref(cur.per,x):href(cur.id,x))+'" lang="'+x+'" hreflang="'+x+'"'+(x===l?' aria-current="true"':'')+'>'+x.toUpperCase()+'</a>'}).join('');
  document.getElementById('langs').innerHTML=langs;
  document.getElementById('drawer').innerHTML=['home'].concat(NAV).concat(['faq']).map(function(id){return '<a href="'+href(id,l)+'">'+esc(t.nav[id])+'</a>'}).join('')+'<div class="langs">'+langs+'</div>';
  var ct=document.getElementById('ctaTop');ct.textContent=t.start;ct.href=href('learn',l);
  document.querySelector('[data-home]').href=href('home',l);
  document.getElementById('menuBtn').textContent=t.menu;document.getElementById('skip').textContent=t.skip;document.getElementById('hintTxt').textContent=t.scroll;
  document.getElementById('footer').innerHTML=footer(l);
- document.title=cur.art?cur.art[l].t+' | Armor 3 Academy':(cur.id==='home'?'Armor 3 Academy | '+t.line.replace(/\.$/,''):t.nav[cur.id]+' | Armor 3 Academy');
+ document.title=cur.art?cur.art[l].t+' | Armor 3 Academy':cur.per?cur.per.name+' | Armor 3 Academy':(cur.id==='home'?'Armor 3 Academy | '+t.line.replace(/\.$/,''):t.nav[cur.id]+' | Armor 3 Academy');
  closeDrawer();document.body.classList.remove('scrolled');window.scrollTo(0,0);
  bindForms();bindBlog(l);setupStory();onScroll();
 }
