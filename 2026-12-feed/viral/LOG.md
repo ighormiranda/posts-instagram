@@ -136,3 +136,8 @@ Conferir antes de escolher: assunto e molde dos últimos 14 dias não se repetem
 - Fotos: terceiros/altman-vg.jpg (Village Global, CC BY 2.0), terceiros/openai-lupa.jpg (Jernej Furman, CC BY 2.0).
 - Fontes: help.openai.com/en/articles/20001635-business-hub-setup (passos, verificação, insights, "doesn't guarantee increased visibility"); digit.in 11/11/2026 (anúncio da OpenAI em 10/11/2026); Gazeta de Alagoas 26/12/2026 (gratuito). Não confirmado e fora: troca de logo (a OpenAI diz que ainda não dá), disponibilidade exata no Brasil.
 - HighLevel em JUFszABBnjTP0anoLpKD de manhã (imagens mandadas ao Ighor); às 13h50 o Ighor reconectou na Liga e o post foi agendado pras 16h07 (6b3142002b98e65db90123e1).
+
+## 2026-12-28 · Fincher, Netflix e a charrete "de IA": revise antes de postar (16h07)
+- Tipo: notícia com famoso (lição de marketing). Molde: cav3 10 slides, capa com rosto (Fincher) + "Arrasta →". Slide salvável: checklist de 5 conferidas antes de postar imagem de IA (slide 6).
+- Foto: terceiros/fincher.jpg (David Fincher 2023, ManoSolo13241324, CC BY-SA 4.0). A foto da charrete (1890s_Wagon-1.jpg) falhou no download; tela 4 ficou tipográfica.
+- Fontes: whats-on-netflix.com (23/12/2026: chegou à Netflix em 23/12, dois homens de costas na charrete na versão de cinema, vazia na Netflix, nem Netflix nem Fincher confirmaram); futurism.com (25/12/2026, "widely mocked"); Folhapress via em.com.br e bemparana (27/12/2026, fala de Fincher ao LA Times "Não sou um ludita..."); Netflix Tudum (Brad Pitt como Cliff Booth). Não afirmado: que a cena foi feita com IA (só "o público apontou").
