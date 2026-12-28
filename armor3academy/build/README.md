@@ -18,3 +18,10 @@ Rebuild after any change to `armor3academy/index.html`:
 Host: any static host that serves `folder/index.html` for `/folder/`
 (Cloudflare Pages, Netlify). Point the domain DNS to it.
 Lighthouse (local, with compression): 100 in all four categories, mobile and desktop.
+
+## Separate delivery (Armor 3 Netlify account)
+
+Both sites are self-contained: no file is loaded from this repository.
+- Academy: `node armor3academy/build/build-site.js --launch` writes `armor3academy-site/` (draft badges hidden, indexable, forms to contact@armor3academy.org).
+- Risk: `node armor3usa/build/build-site.js --launch` writes `armor3usa-site/`.
+Hand each folder over on its own (a zip for Netlify manual deploy, or a push to a repository owned by Armor 3). The Armor 3 account never gets access to this repository.
