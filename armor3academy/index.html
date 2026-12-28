@@ -299,7 +299,9 @@ var R=[
 ];
 var NAV=['about','programs','learn','workshops','careers','partners','contact'];
 var ORDER=['home','about','programs','learn','workshops','careers','partners','faq','contact'];
-function href(id,l){var r=R.filter(function(x){return x.id===id})[0];var s=r.s[l];return '#/'+l+'/'+(s?s+'/':'')}
+/* PM: path mode for the official domain (English at the root, /es/ and /pt/). The preview keeps # routes. */
+var PM=document.documentElement.getAttribute('data-paths')==='1';
+function href(id,l){var r=R.filter(function(x){return x.id===id})[0];var s=r.s[l];if(PM)return '/'+(l==='en'?'':l+'/')+(s?s+'/':'');return '#/'+l+'/'+(s?s+'/':'')}
 
 /* ---------- content ---------- */
 var C={
@@ -310,7 +312,7 @@ en:{
  inst:'Armor 3 Academy is an educational initiative. Educational content only. The Academy does not sell insurance.',
  fixed:'Educational content only. The Academy does not sell insurance.',
  foot:{explore:'Explore',legal:'Legal',follow:'Follow'},
- form:{name:'Name',contact:'Email or phone',lang:'Preferred language',langs:['English','Spanish','Portuguese'],subject:'Subject',msg:'Message',city:'City',state:'State',topic:'Topic of interest',org:'Organization',resp:'Contact person',aud:'Estimated audience',area:'Area of interest',exp:'Experience, briefly (optional)',consent:'I agree that Armor 3 Academy may use this information to reply to this request, as described in the Privacy policy.',send:'Send',ok:'Preview only: this form will be connected before launch. Nothing was sent.',notify:'Notify me',topics:['Credit and banking','Family budget','Family protection concepts','Retirement concepts','Small business','Careers']},
+ form:{name:'Name',contact:'Email or phone',lang:'Preferred language',langs:['English','Spanish','Portuguese'],subject:'Subject',msg:'Message',city:'City',state:'State',topic:'Topic of interest',org:'Organization',resp:'Contact person',aud:'Estimated audience',area:'Area of interest',exp:'Experience, briefly (optional)',consent:'I agree that Armor 3 Academy may use this information to reply to this request, as described in the Privacy policy.',send:'Send',ok:'Preview only: this form will be connected before launch. Nothing was sent.',done:'Thank you. We received your message and will reply soon.',err:'We could not send it right now. Please try again in a few minutes.',notify:'Notify me',topics:['Credit and banking','Family budget','Family protection concepts','Retirement concepts','Small business','Careers']},
  home:{kicker:'Armor 3 Academy',
   text:'Financial education and professional development for immigrant and American families, in English, Spanish and Portuguese.',
   support:'Understand the U.S. financial system with clear information, practical workshops and community learning.',
@@ -371,7 +373,7 @@ es:{
  inst:'Armor 3 Academy es una iniciativa educativa. Contenido educativo. La Academy no vende seguros.',
  fixed:'Contenido educativo. La Academy no vende seguros.',
  foot:{explore:'Explora',legal:'Legal',follow:'Síguenos'},
- form:{name:'Nombre',contact:'Correo o teléfono',lang:'Idioma preferido',langs:['Inglés','Español','Portugués'],subject:'Asunto',msg:'Mensaje',city:'Ciudad',state:'Estado',topic:'Tema de interés',org:'Organización',resp:'Persona de contacto',aud:'Público estimado',area:'Área de interés',exp:'Experiencia, en breve (opcional)',consent:'Acepto que Armor 3 Academy use esta información para responder a esta solicitud, según la Política de privacidad.',send:'Enviar',ok:'Solo vista previa: este formulario se conectará antes del lanzamiento. No se envió nada.',notify:'Avísenme',topics:['Crédito y bancos','Presupuesto familiar','Conceptos de protección familiar','Conceptos de jubilación','Pequeño negocio','Carreras']},
+ form:{name:'Nombre',contact:'Correo o teléfono',lang:'Idioma preferido',langs:['Inglés','Español','Portugués'],subject:'Asunto',msg:'Mensaje',city:'Ciudad',state:'Estado',topic:'Tema de interés',org:'Organización',resp:'Persona de contacto',aud:'Público estimado',area:'Área de interés',exp:'Experiencia, en breve (opcional)',consent:'Acepto que Armor 3 Academy use esta información para responder a esta solicitud, según la Política de privacidad.',send:'Enviar',ok:'Solo vista previa: este formulario se conectará antes del lanzamiento. No se envió nada.',done:'Gracias. Recibimos tu mensaje y responderemos pronto.',err:'No pudimos enviarlo ahora. Intenta de nuevo en unos minutos.',notify:'Avísenme',topics:['Crédito y bancos','Presupuesto familiar','Conceptos de protección familiar','Conceptos de jubilación','Pequeño negocio','Carreras']},
  home:{kicker:'Armor 3 Academy',
   text:'Educación financiera y desarrollo profesional para familias inmigrantes y estadounidenses, en inglés, español y portugués.',
   support:'Entiende el sistema financiero de Estados Unidos con información clara, talleres prácticos y aprendizaje en comunidad.',
@@ -432,7 +434,7 @@ pt:{
  inst:'A Armor 3 Academy é uma iniciativa educacional. Conteúdo educacional. A Academy não vende seguros.',
  fixed:'Conteúdo educacional. A Academy não vende seguros.',
  foot:{explore:'Navegue',legal:'Legal',follow:'Acompanhe'},
- form:{name:'Nome',contact:'E-mail ou telefone',lang:'Idioma preferido',langs:['Inglês','Espanhol','Português'],subject:'Assunto',msg:'Mensagem',city:'Cidade',state:'Estado',topic:'Tema de interesse',org:'Organização',resp:'Responsável',aud:'Público estimado',area:'Área de interesse',exp:'Experiência, em poucas palavras (opcional)',consent:'Concordo que a Armor 3 Academy use estas informações para responder a este pedido, conforme a Política de privacidade.',send:'Enviar',ok:'Só demonstração: este formulário será ligado antes do lançamento. Nada foi enviado.',notify:'Quero ser avisado',topics:['Crédito e bancos','Orçamento familiar','Conceitos de proteção familiar','Conceitos de aposentadoria','Pequeno negócio','Carreiras']},
+ form:{name:'Nome',contact:'E-mail ou telefone',lang:'Idioma preferido',langs:['Inglês','Espanhol','Português'],subject:'Assunto',msg:'Mensagem',city:'Cidade',state:'Estado',topic:'Tema de interesse',org:'Organização',resp:'Responsável',aud:'Público estimado',area:'Área de interesse',exp:'Experiência, em poucas palavras (opcional)',consent:'Concordo que a Armor 3 Academy use estas informações para responder a este pedido, conforme a Política de privacidade.',send:'Enviar',ok:'Só demonstração: este formulário será ligado antes do lançamento. Nada foi enviado.',done:'Obrigado. Recebemos a sua mensagem e vamos responder em breve.',err:'Não conseguimos enviar agora. Tente de novo em alguns minutos.',notify:'Quero ser avisado',topics:['Crédito e bancos','Orçamento familiar','Conceitos de proteção familiar','Conceitos de aposentadoria','Pequeno negócio','Carreiras']},
  home:{kicker:'Armor 3 Academy',
   text:'Educação financeira e desenvolvimento profissional para famílias imigrantes e americanas, em inglês, espanhol e português.',
   support:'Entenda o sistema financeiro dos Estados Unidos com informação clara, workshops práticos e aprendizagem em comunidade.',
@@ -688,7 +690,7 @@ function legal(l,k){var a=C[l][k];return head('Armor 3 Academy',a.h,'')+story([s
 
 /* ---------- render ---------- */
 var app=document.getElementById('app'),cur={l:'en',id:'home'};
-function parse(){var m=(location.hash||'').match(/^#\/(en|es|pt)\/?([^\/]*)\/?([^\/]*)/);var l=m?m[1]:null;
+function parse(){var m,l;if(PM){var pm=location.pathname.match(/^\/(?:(es|pt)(?:\/|$))?([^\/]*)\/?([^\/]*)/);m=pm?[0,pm[1]||'en',pm[2]||'',pm[3]||'']:null;l=m?m[1]:'en'}else{m=(location.hash||'').match(/^#\/(en|es|pt)\/?([^\/]*)\/?([^\/]*)/);l=m?m[1]:null}
  if(!l){var n=(navigator.language||'en').slice(0,2);l='en';if(!location.hash&&(n==='es'||n==='pt'))l=n}
  var s=m?m[2]:'';var r=R.filter(function(x){return x.s[l]===s})[0]||R[0];var sub=m?m[3]:'';var art=(r.id==='learn'&&sub)?artBySlug(l,sub):null;var per=(r.id==='about'&&sub)?personBySlug(sub):null;return {l:l,id:r.id,art:art,per:per}}
 function render(){
@@ -704,7 +706,7 @@ function render(){
  document.getElementById('footer').innerHTML=footer(l);
  document.title=cur.art?cur.art[l].t+' | Armor 3 Academy':cur.per?cur.per.name+' | Armor 3 Academy':(cur.id==='home'?'Armor 3 Academy | '+t.line.replace(/\.$/,''):t.nav[cur.id]+' | Armor 3 Academy');
  closeDrawer();document.body.classList.remove('scrolled');window.scrollTo(0,0);
- bindForms();bindBlog(l);setupStory();onScroll();
+ bindForms();bindBlog(l);setupStory();onScroll();setHead();
 }
 function nextLink(l){var i=ORDER.indexOf(cur.id);if(i<0)return '';var n=ORDER[(i+1)%ORDER.length];return '<div class="next"><a href="'+href(n,l)+'"><span><small>'+esc(C[l].next)+'</small><br><b>'+esc(C[l].nav[n])+'</b></span><span aria-hidden="true" style="font:600 40px var(--serif);color:var(--brass)">&rarr;</span></a></div>'}
 function footer(l){var t=C[l];var li=function(ids){return '<ul>'+ids.map(function(id){return '<li><a href="'+href(id,l)+'">'+esc(t.nav[id])+'</a></li>'}).join('')+'</ul>'};
@@ -712,7 +714,13 @@ function footer(l){var t=C[l];var li=function(ids){return '<ul>'+ids.map(functio
  +'<div><h2 class="fh">'+esc(t.foot.explore)+'</h2>'+li(['about','programs','learn','workshops','careers','partners','faq','contact'])+'</div>'
  +'<div><h2 class="fh">'+esc(t.foot.legal)+'</h2>'+li(['privacy','terms','disclaimer'])+'<h2 class="fh" style="margin-top:22px">'+esc(t.foot.follow)+'</h2><ul><li><a href="'+IG+'" target="_blank" rel="noopener">Instagram @armor3academy</a></li><li><a href="'+YT+'" target="_blank" rel="noopener">YouTube @Armor3Academy</a></li></ul></div></div>'
  +'<p class="fline">'+esc(t.inst)+'</p>'}
-function bindForms(){document.querySelectorAll('form.f').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();if(f.website&&f.website.value)return;if(!f.reportValidity())return;f.classList.add('sent')})})}
+/* FORM_ENDPOINT: where the forms are sent on the official site (set at launch). Empty = preview, nothing is sent. */
+var FORM_ENDPOINT=document.documentElement.getAttribute('data-form-endpoint')||'';
+function bindForms(){document.querySelectorAll('form.f').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();if(f.website&&f.website.value)return;if(!f.reportValidity())return;
+ var ok=f.querySelector('.ok'),t=C[cur.l].form;if(!FORM_ENDPOINT){f.classList.add('sent');return}
+ var d={form:f.getAttribute('data-form'),page:location.href,site_language:cur.l};[].forEach.call(f.elements,function(x){if(x.name&&x.name!=='website')d[x.name]=x.type==='checkbox'?x.checked:x.value});
+ var b=f.querySelector('button[type=submit]');b.disabled=true;
+ fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)}).then(function(r){if(!r.ok)throw 0;ok.textContent=t.done;f.classList.add('sent');f.reset()}).catch(function(){ok.textContent=t.err;f.classList.add('sent')}).then(function(){b.disabled=false})})})}
 
 /* scroll stage */
 var steps=[],stageIc=null,stageEm=null;
@@ -731,7 +739,20 @@ addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onS
 var drawer=document.getElementById('drawer'),mb=document.getElementById('menuBtn');
 function closeDrawer(){drawer.classList.remove('open');mb.setAttribute('aria-expanded','false')}
 mb.addEventListener('click',function(){var o=drawer.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
-addEventListener('hashchange',render);
+var ORIGIN='https://www.armor3academy.org';
+function meta(sel,attr,val,mk){var e=document.head.querySelector(sel);if(!e){e=document.createElement(mk[0]);for(var k in mk[1])e.setAttribute(k,mk[1][k]);document.head.appendChild(e)}e.setAttribute(attr,val)}
+function setHead(){if(!PM)return;var l=cur.l,t=C[l],pg=t[cur.id]||{};
+ var d=cur.art?cur.art[l].s:cur.per?cur.per[l].bio:(cur.id==='home'?t.home.text:(pg.intro||t.home.text));
+ function u(x){return ORIGIN+(cur.art?artHref(cur.art,x):cur.per?personHref(cur.per,x):href(cur.id,x))}
+ meta('meta[name=description]','content',d,['meta',{name:'description'}]);
+ meta('meta[property="og:description"]','content',d,['meta',{property:'og:description'}]);
+ meta('meta[property="og:title"]','content',document.title,['meta',{property:'og:title'}]);
+ meta('meta[property="og:url"]','content',u(l),['meta',{property:'og:url'}]);
+ meta('link[rel=canonical]','href',u(l),['link',{rel:'canonical'}]);
+ ['en','es','pt'].forEach(function(x){meta('link[rel=alternate][hreflang='+x+']','href',u(x),['link',{rel:'alternate',hreflang:x}])});
+ meta('link[rel=alternate][hreflang=x-default]','href',u('en'),['link',{rel:'alternate',hreflang:'x-default'}])}
+if(PM){document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="/"]');if(!a||a.target||e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;e.preventDefault();if(a.getAttribute('href')!==location.pathname)history.pushState(null,'',a.getAttribute('href'));render()});addEventListener('popstate',render)}
+else addEventListener('hashchange',render);
 render();
 </script>
 </body>
