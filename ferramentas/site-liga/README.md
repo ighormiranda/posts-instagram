@@ -18,3 +18,11 @@ O que entra na `main` em `liga-site/` ou `superagentes-site/` vai ao ar em cerca
 
 ## Páginas de texto
 `paginas.py` tem /sobre/, /resultados/ e /criacao-de-sites/. O build.py gera as três junto com o resto, mantém a data antiga de quem não mudou e põe no sitemap toda pasta de liga-site/ (blog e perfil-pronto incluídos), com a data do último commit. Só entra número público, com a origem ao lado.
+
+## Blog (ligadomarketing.com/blog/)
+
+- `blog/artigos/{endereco}.html`: um arquivo por artigo. O comentário JSON do topo traz título, busca, descrição, herói, cor, dúvidas e fontes.
+- `blog/base.css`, `blog/blog.js`: visual e a conta de vendas.
+- Artigo com herói novo: rodar `python3 ferramentas/site-liga/blog/imagens.py` antes.
+- Gerar: `python3 ferramentas/site-liga/blog/build.py`. Prévia numa página só: acrescente `--previa PASTA`.
+- O sitemap é do `build.py` do site, que inclui os artigos sozinho.
