@@ -1,0 +1,440 @@
+[
+ {
+  "id": "j01",
+  "data": "2027-01-01 14:24:00",
+  "molde": "N",
+  "telas": [
+   "j01_slide01.jpg",
+   "j01_slide02.jpg",
+   "j01_slide03.jpg",
+   "j01_slide04.jpg",
+   "j01_slide05.jpg"
+  ],
+  "legenda": "@o.ighormiranda\nFeliz 2027. Em vez de 10 metas que somem em fevereiro, 1 mudança pequena por mês na sua empresa.\n\nSalva o post e volta aqui todo começo de mês. Qual dos 12 você começa primeiro? Me conta aqui."
+ },
+ {
+  "id": "j02",
+  "data": "2027-01-02 14:24:00",
+  "molde": "G",
+  "telas": [
+   "j02_slide01.jpg",
+   "j02_slide02.jpg",
+   "j02_slide03.jpg",
+   "j02_slide04.jpg",
+   "j02_slide05.jpg",
+   "j02_slide06.jpg"
+  ],
+  "legenda": "@o.ighormiranda\nVoltei do recesso. Foram 15 dias fora, e o perfil postou todo dia.\n\nNão precisa de IA pra começar: 3 horários fixos, a semana produzida num dia só e tudo agendado de uma vez.\n\nSegue que eu mostro como funciona por dentro."
+ },
+ {
+  "id": "j03",
+  "data": "2027-01-03 14:24:00",
+  "molde": "J",
+  "telas": [
+   "j03_slide01.jpg",
+   "j03_slide02.jpg",
+   "j03_slide03.jpg",
+   "j03_slide04.jpg",
+   "j03_slide05.jpg",
+   "j03_slide06.jpg",
+   "j03_slide07.jpg"
+  ],
+  "legenda": "@o.ighormiranda\n5 erros que fazem o cliente desistir no WhatsApp da sua empresa. O 5º é o mais comum.\n\nManda pra quem atende o WhatsApp aí. E me conta: qual desses você mais vê?"
+ },
+ {
+  "id": "j04",
+  "data": "2027-01-04 14:24:00",
+  "molde": "A",
+  "telas": [
+   "j04_slide01.jpg",
+   "j04_slide02.jpg",
+   "j04_slide03.jpg",
+   "j04_slide04.jpg",
+   "j04_slide05.jpg",
+   "j04_slide06.jpg",
+   "j04_slide07.jpg"
+  ],
+  "legenda": "@o.ighormiranda\nCaso Arquivado 02: a Kodak inventou a câmera digital em 1975. Em 2012, pediu recuperação judicial.\n\nO erro não foi falta de ideia. Foi proteger o produto de hoje e perder o cliente de amanhã.\n\nSalva a tela 6 e responde as 2 perguntas sobre a sua empresa. Toda segunda tem caso novo.\n\nFontes: IEEE Spectrum (história da primeira câmera digital, de Steve Sasson) e IPWatchdog (01/11/2014)."
+ },
+ {
+  "id": "j05",
+  "data": "2027-01-05 14:24:00",
+  "molde": "B",
+  "telas": [
+   "j05_slide01.jpg",
+   "j05_slide02.jpg",
+   "j05_slide03.jpg",
+   "j05_slide04.jpg",
+   "j05_slide05.jpg",
+   "j05_slide06.jpg"
+  ],
+  "legenda": "@o.ighormiranda\nAvaliação ruim no Google: copia o pedido da tela 3, cola no ChatGPT, no Claude ou no Gemini e troca o que está entre colchetes.\n\nAntes de publicar, confere as 3 coisas da tela 4. Quem lê a resposta é o seu próximo cliente.\n\nSalva pra usar na próxima."
+ },
+ {
+  "id": "j06",
+  "data": "2027-01-06 14:24:00",
+  "molde": "D",
+  "telas": [
+   "j06_slide01.jpg",
+   "j06_slide02.jpg",
+   "j06_slide03.jpg",
+   "j06_slide04.jpg",
+   "j06_slide05.jpg",
+   "j06_slide06.jpg",
+   "j06_slide07.jpg"
+  ],
+  "legenda": "@o.ighormiranda\n4 mitos que ainda seguram muita empresa longe da IA.\n\nPor onde começar: a tarefa que você mais repete na semana.\n\nManda pra aquele amigo empresário que diz que IA \"não é pra ele\"."
+ },
+ {
+  "id": "j07",
+  "data": "2027-01-07 14:24:00",
+  "molde": "F",
+  "telas": [
+   "j07_slide01.jpg",
+   "j07_slide02.jpg",
+   "j07_slide03.jpg",
+   "j07_slide04.jpg",
+   "j07_slide05.jpg",
+   "j07_slide06.jpg"
+  ],
+  "legenda": "@o.ighormiranda\nEste é o Grafite, o superagente que faz as artes aqui na Liga. Os superagentes são personagens: cada um representa uma etapa do trabalho, com IA, regra e gente revisando.\n\nCopia as 3 regras da tela 5 no próximo post da sua empresa. Segue pra conhecer os outros."
+ },
+ {
+  "id": "j08",
+  "data": "2027-01-08 14:24:00",
+  "molde": "C",
+  "telas": [
+   "j08_slide01.jpg",
+   "j08_slide02.jpg",
+   "j08_slide03.jpg",
+   "j08_slide04.jpg",
+   "j08_slide05.jpg"
+  ],
+  "legenda": "@o.ighormiranda\nChecklist do Perfil da Empresa no Google: 9 itens, 15 minutos.\n\nÉ ali que muito cliente decide se liga pra você ou pro vizinho. Salva e comenta quantos você marcou."
+ },
+ {
+  "id": "j09",
+  "data": "2027-01-09 14:24:00",
+  "molde": "G",
+  "telas": [
+   "j09_slide01.jpg",
+   "j09_slide02.jpg",
+   "j09_slide03.jpg",
+   "j09_slide04.jpg",
+   "j09_slide05.jpg",
+   "j09_slide06.jpg"
+  ],
+  "legenda": "@o.ighormiranda\nEu uso IA o dia todo na Liga. Mas 3 coisas ela não faz sozinha: decidir preço, publicar sem revisão e responder cliente chateado.\n\nE você, o que não deixa a IA fazer? Me conta aqui."
+ },
+ {
+  "id": "j10",
+  "data": "2027-01-10 14:24:00",
+  "molde": "I",
+  "telas": [
+   "j10_slide01.jpg",
+   "j10_slide02.jpg",
+   "j10_slide03.jpg",
+   "j10_slide04.jpg",
+   "j10_slide05.jpg",
+   "j10_slide06.jpg"
+  ],
+  "legenda": "@o.ighormiranda\nMandou o preço e o cliente sumiu? A mensagem da tela 3 reabre a conversa sem pressionar.\n\nTroca o nome, o problema e a condição pelos seus. Exemplo criado para este post.\n\nSalva pra usar no próximo sumiço."
+ },
+ {
+  "id": "j11",
+  "data": "2027-01-11 14:24:00",
+  "molde": "A",
+  "telas": [
+   "j11_slide01.jpg",
+   "j11_slide02.jpg",
+   "j11_slide03.jpg",
+   "j11_slide04.jpg",
+   "j11_slide05.jpg",
+   "j11_slide06.jpg",
+   "j11_slide07.jpg",
+   "j11_slide08.jpg"
+  ],
+  "legenda": "@o.ighormiranda\nCaso Arquivado 03: a Nokia. Por anos, ter celular era ter um Nokia. Em 2007 veio o iPhone. Em 2013, a Nokia vendeu a divisão de celulares para a Microsoft.\n\nO cliente não compra o produto. Compra o que ele faz por ele.\n\nSalva a tela 7. E me conta: qual Nokia você teve?\n\nFonte: Microsoft, comunicado de 03/09/2013 sobre a compra da divisão de aparelhos da Nokia."
+ },
+ {
+  "id": "j12",
+  "data": "2027-01-12 14:24:00",
+  "molde": "B",
+  "telas": [
+   "j12_slide01.jpg",
+   "j12_slide02.jpg",
+   "j12_slide03.jpg",
+   "j12_slide04.jpg",
+   "j12_slide05.jpg",
+   "j12_slide06.jpg"
+  ],
+  "legenda": "@o.ighormiranda\nCliente mandou áudio de 5 minutos? Copia os pedidos das telas 3 e 4 e a IA transforma o áudio em lista de tarefas e numa mensagem de confirmação.\n\nSalva pro próximo áudio longo."
+ },
+ {
+  "id": "j13",
+  "data": "2027-01-13 14:24:00",
+  "molde": "E",
+  "telas": [
+   "j13_slide01.jpg",
+   "j13_slide02.jpg",
+   "j13_slide03.jpg",
+   "j13_slide04.jpg",
+   "j13_slide05.jpg",
+   "j13_slide06.jpg",
+   "j13_slide07.jpg"
+  ],
+  "legenda": "@o.ighormiranda\n3 bios antes e depois. A de antes é bonita. A de depois diz o que a empresa faz, pra quem e o que fazer agora.\n\nFórmula na tela 6. Exemplos criados para este post.\n\nManda pra quem cuida do Instagram da sua empresa."
+ },
+ {
+  "id": "j14",
+  "data": "2027-01-14 14:24:00",
+  "molde": "F",
+  "telas": [
+   "j14_slide01.jpg",
+   "j14_slide02.jpg",
+   "j14_slide03.jpg",
+   "j14_slide04.jpg",
+   "j14_slide05.jpg",
+   "j14_slide06.jpg"
+  ],
+  "legenda": "@o.ighormiranda\nEste é o Olho Vivo, o superagente que confere tudo antes de publicar. Os superagentes são personagens: cada um representa uma etapa do trabalho aqui na Liga.\n\nO checklist dele está na tela 5. Salva e usa antes do próximo post."
+ },
+ {
+  "id": "j15",
+  "data": "2027-01-15 14:24:00",
+  "molde": "C",
+  "telas": [
+   "j15_slide01.jpg",
+   "j15_slide02.jpg",
+   "j15_slide03.jpg",
+   "j15_slide04.jpg",
+   "j15_slide05.jpg"
+  ],
+  "legenda": "@o.ighormiranda\n6 perguntas pra fazer antes de contratar uma agência. A última quase ninguém faz.\n\nSalva pra próxima reunião. E vale pra Liga também: pode perguntar."
+ },
+ {
+  "id": "j16",
+  "data": "2027-01-16 14:24:00",
+  "molde": "G",
+  "telas": [
+   "j16_slide01.jpg",
+   "j16_slide02.jpg",
+   "j16_slide03.jpg",
+   "j16_slide04.jpg",
+   "j16_slide05.jpg",
+   "j16_slide06.jpg"
+  ],
+  "legenda": "@o.ighormiranda\nO erro que eu mais vejo no Instagram de empresa não é foto feia. É sumir.\n\nEscolhe um ritmo que você aguenta por 3 meses e mantém. Qual cabe na sua rotina? Me conta aqui."
+ },
+ {
+  "id": "j17",
+  "data": "2027-01-17 14:24:00",
+  "molde": "K",
+  "telas": [
+   "j17_slide01.jpg",
+   "j17_slide02.jpg",
+   "j17_slide03.jpg",
+   "j17_slide04.jpg",
+   "j17_slide05.jpg"
+  ],
+  "legenda": "@o.ighormiranda\nReels com o celular em 15 minutos, em 6 passos. Sem equipamento, sem editor.\n\nO primeiro fica estranho. O décimo fica bom. Salva e grava hoje."
+ },
+ {
+  "id": "j18",
+  "data": "2027-01-18 14:24:00",
+  "molde": "A",
+  "telas": [
+   "j18_slide01.jpg",
+   "j18_slide02.jpg",
+   "j18_slide03.jpg",
+   "j18_slide04.jpg",
+   "j18_slide05.jpg",
+   "j18_slide06.jpg",
+   "j18_slide07.jpg",
+   "j18_slide08.jpg"
+  ],
+  "legenda": "@o.ighormiranda\nCaso Arquivado 04: a Toys \"R\" Us. Em 2000, fechou um acordo de 10 anos pra Amazon ser a loja online dela. Em 2004, as duas brigaram na Justiça. Em 2017, pediu recuperação judicial.\n\nDá pra terceirizar tarefa. Não dá pra terceirizar o contato com o seu cliente.\n\nSalva a tela 7. Toda segunda tem caso novo.\n\nFontes: NBC News (decisão da Justiça de Nova Jersey sobre o acordo) e Bloomberg (19/09/2017)."
+ },
+ {
+  "id": "j19",
+  "data": "2027-01-19 14:24:00",
+  "molde": "B",
+  "telas": [
+   "j19_slide01.jpg",
+   "j19_slide02.jpg",
+   "j19_slide03.jpg",
+   "j19_slide04.jpg",
+   "j19_slide05.jpg",
+   "j19_slide06.jpg"
+  ],
+  "legenda": "@o.ighormiranda\nProposta que demora 2 dias esfria o cliente. Com os 2 pedidos das telas 2 e 3, a base fica pronta em 10 minutos.\n\nA IA monta a base. O preço e a promessa são seus. Salva pra próxima proposta."
+ },
+ {
+  "id": "j20",
+  "data": "2027-01-20 14:24:00",
+  "molde": "D",
+  "telas": [
+   "j20_slide01.jpg",
+   "j20_slide02.jpg",
+   "j20_slide03.jpg",
+   "j20_slide04.jpg",
+   "j20_slide05.jpg",
+   "j20_slide06.jpg",
+   "j20_slide07.jpg"
+  ],
+  "legenda": "@o.ighormiranda\n4 mitos sobre o Instagram de empresa que ainda fazem muita gente desistir.\n\nTeste da semana: antes de postar, pergunta se alguém mandaria aquilo pra um amigo. Qual desses você acreditava?"
+ },
+ {
+  "id": "j21",
+  "data": "2027-01-21 14:24:00",
+  "molde": "F",
+  "telas": [
+   "j21_slide01.jpg",
+   "j21_slide02.jpg",
+   "j21_slide03.jpg",
+   "j21_slide04.jpg",
+   "j21_slide05.jpg",
+   "j21_slide06.jpg"
+  ],
+  "legenda": "@o.ighormiranda\nEste é o Replay, o superagente que revê as reuniões de venda e mostra onde o cliente esfriou. Os superagentes são personagens: cada um representa uma etapa do trabalho aqui na Liga.\n\nFaz o seu replay com os 3 passos da tela 5."
+ },
+ {
+  "id": "j22",
+  "data": "2027-01-22 14:24:00",
+  "molde": "C",
+  "telas": [
+   "j22_slide01.jpg",
+   "j22_slide02.jpg",
+   "j22_slide03.jpg",
+   "j22_slide04.jpg",
+   "j22_slide05.jpg"
+  ],
+  "legenda": "@o.ighormiranda\nO seu Instagram vende ou só existe? 7 sinais pra conferir hoje.\n\nFaltou mais de 3? Arruma um por dia nesta semana. Ou deixa a Liga arrumar pra você: o link está na bio.\n\nComenta quantos você tem."
+ },
+ {
+  "id": "j23",
+  "data": "2027-01-23 14:24:00",
+  "molde": "G",
+  "telas": [
+   "j23_slide01.jpg",
+   "j23_slide02.jpg",
+   "j23_slide03.jpg",
+   "j23_slide04.jpg",
+   "j23_slide05.jpg",
+   "j23_slide06.jpg",
+   "j23_slide07.jpg"
+  ],
+  "legenda": "@o.ighormiranda\nSe eu abrisse uma empresa hoje, faria isso no primeiro mês. Uma coisa por semana.\n\nAntes de anúncio, presença. Antes de presença, conversa. Você faria diferente? Me conta."
+ },
+ {
+  "id": "j24",
+  "data": "2027-01-24 14:24:00",
+  "molde": "I",
+  "telas": [
+   "j24_slide01.jpg",
+   "j24_slide02.jpg",
+   "j24_slide03.jpg",
+   "j24_slide04.jpg",
+   "j24_slide05.jpg",
+   "j24_slide06.jpg"
+  ],
+  "legenda": "@o.ighormiranda\nO cliente pediu desconto. Antes de baixar o preço, testa uma dessas 3 respostas.\n\nDesconto sem motivo ensina o cliente a sempre pedir. Exemplos criados para este post. Qual você usa?"
+ },
+ {
+  "id": "j25",
+  "data": "2027-01-25 14:24:00",
+  "molde": "A",
+  "telas": [
+   "j25_slide01.jpg",
+   "j25_slide02.jpg",
+   "j25_slide03.jpg",
+   "j25_slide04.jpg",
+   "j25_slide05.jpg",
+   "j25_slide06.jpg",
+   "j25_slide07.jpg",
+   "j25_slide08.jpg"
+  ],
+  "legenda": "@o.ighormiranda\nCaso Arquivado 05: o Yahoo. Em 2008, recusou US$ 44,6 bilhões da Microsoft. Em 2017, foi vendido à Verizon por US$ 4,48 bilhões.\n\nTamanho não é garantia. O que segura uma empresa é continuar útil pro cliente.\n\nSalva a tela 7. Toda segunda tem caso novo.\n\nFonte: Axios (04/05/2021)."
+ },
+ {
+  "id": "j26",
+  "data": "2027-01-26 14:24:00",
+  "molde": "B",
+  "telas": [
+   "j26_slide01.jpg",
+   "j26_slide02.jpg",
+   "j26_slide03.jpg",
+   "j26_slide04.jpg",
+   "j26_slide05.jpg"
+  ],
+  "legenda": "@o.ighormiranda\nO cliente sumiu? Cola a conversa (sem nome e telefone) na IA com o pedido da tela 3 e ela mostra onde a venda esfriou.\n\nFaz com 5 conversas. O erro que se repete é o que você treina primeiro."
+ },
+ {
+  "id": "j27",
+  "data": "2027-01-27 14:24:00",
+  "molde": "E",
+  "telas": [
+   "j27_slide01.jpg",
+   "j27_slide02.jpg",
+   "j27_slide03.jpg",
+   "j27_slide04.jpg",
+   "j27_slide05.jpg",
+   "j27_slide06.jpg"
+  ],
+  "legenda": "@o.ighormiranda\n\"Quanto custa?\" é a pergunta que mais chega. 3 respostas antes e depois.\n\nResposta boa tem valor, o que está incluído e o próximo passo com dia e hora. Exemplos criados para este post.\n\nSalva e manda pra quem atende o WhatsApp aí."
+ },
+ {
+  "id": "j28",
+  "data": "2027-01-28 14:24:00",
+  "molde": "F",
+  "telas": [
+   "j28_slide01.jpg",
+   "j28_slide02.jpg",
+   "j28_slide03.jpg",
+   "j28_slide04.jpg",
+   "j28_slide05.jpg",
+   "j28_slide06.jpg"
+  ],
+  "legenda": "@o.ighormiranda\nEstes são Shine e Shadow: um cuida de a sua empresa aparecer no Google, o outro de ela ser indicada pelas IAs. Os superagentes são personagens: cada um representa uma etapa do trabalho aqui na Liga.\n\nFaz o teste da tela 5 agora e me conta o que apareceu."
+ },
+ {
+  "id": "j29",
+  "data": "2027-01-29 14:24:00",
+  "molde": "C",
+  "telas": [
+   "j29_slide01.jpg",
+   "j29_slide02.jpg",
+   "j29_slide03.jpg",
+   "j29_slide04.jpg",
+   "j29_slide05.jpg"
+  ],
+  "legenda": "@o.ighormiranda\nChecklist pra sua empresa ser indicada pelo ChatGPT e pelas outras IAs. Metade é dentro do seu site, metade é fora.\n\nFaz o teste da tela 4 e me conta: apareceu?"
+ },
+ {
+  "id": "j30",
+  "data": "2027-01-30 14:24:00",
+  "molde": "G",
+  "telas": [
+   "j30_slide01.jpg",
+   "j30_slide02.jpg",
+   "j30_slide03.jpg",
+   "j30_slide04.jpg",
+   "j30_slide05.jpg",
+   "j30_slide06.jpg"
+  ],
+  "legenda": "@o.ighormiranda\nAntes de postar, eu faço 3 perguntas: pra quem é, o que a pessoa ganha e o que ela faz depois.\n\nSalva o filtro e passa o seu próximo post por ele."
+ },
+ {
+  "id": "j31",
+  "data": "2027-01-31 14:24:00",
+  "molde": "K",
+  "telas": [
+   "j31_slide01.jpg",
+   "j31_slide02.jpg",
+   "j31_slide03.jpg",
+   "j31_slide04.jpg",
+   "j31_slide05.jpg"
+  ],
+  "legenda": "@o.ighormiranda\nComo pedir avaliação no Google sem ser chato: 6 passos e uma mensagem pronta na tela 4.\n\nE nunca ofereça brinde em troca de avaliação: vai contra as regras do Google.\n\nSalva e manda pro próximo cliente."
+ }
+]
