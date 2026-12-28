@@ -1,0 +1,66 @@
+{
+ "id": "perfilgpt",
+ "telas": [
+  {
+   "cima": "Seu cliente pergunta pro ChatGPT sobre a sua empresa. *O que ele lê?*",
+   "baixo": "Tem um jeito de *cuidar disso sem pagar anúncio.* Arrasta →",
+   "foto_cima": "terceiros/altman-vg.jpg",
+   "cy_cima": 0.04,
+   "credito": "Sam Altman, OpenAI. Foto: Village Global (CC BY 2.0)"
+  },
+  {
+   "cima": "Em 10 de novembro a OpenAI lançou o *Business Hub.*",
+   "baixo": "É onde a empresa *assume o próprio perfil* dentro do ChatGPT.",
+   "foto_cima": "terceiros/openai-lupa.jpg",
+   "cy_cima": 0.5,
+   "credito": "Foto: Jernej Furman (CC BY 2.0)"
+  },
+  {
+   "cima": "Dá pra corrigir *site, descrição e categoria.*",
+   "baixo": "Quem vende produto pode *conectar o catálogo.*"
+  },
+  {
+   "cima": "E dá pra ver quantas vezes o ChatGPT *citou a sua empresa.*",
+   "baixo": "E quantas pessoas *clicaram no seu site.*"
+  }
+ ],
+ "quebra": {
+  "blocos": [
+   "Se ninguém cuida, *a IA conta do jeito dela.*",
+   "Site antigo, categoria errada, descrição que não diz o que você vende. É isso que pode aparecer quando alguém pergunta sobre você. *Quem assume o perfil decide o que está escrito ali.*"
+  ]
+ },
+ "dev": [
+  {
+   "chapeu": "Salva esse passo a passo",
+   "blocos": [
+    "Como *assumir o perfil* da sua empresa:",
+    "Segundo a central de ajuda da OpenAI."
+   ],
+   "itens": [
+    "*1.* Entre no ChatGPT pelo computador e abra o Business Hub.",
+    "*2.* Busque o nome da sua empresa.",
+    "*3.* Confira site, endereço e cidade e escolha o perfil certo.",
+    "*4.* Verifique por telefone, e-mail ou domínio do site.",
+    "*5.* Espere o e-mail de aprovação.",
+    "*6.* Corrija site, descrição e categoria."
+   ]
+  },
+  {
+   "chapeu": "O que pouca gente fala",
+   "blocos": [
+    "Ter perfil *não garante recomendação.*",
+    "A própria OpenAI avisa que reivindicar o perfil não garante mais visibilidade, e que anúncio não muda as respostas. As formas de verificar também mudam de país pra país. *O perfil serve pra informação sair certa.*"
+   ]
+  }
+ ],
+ "cta": null,
+ "leitura": {
+  "texto": "Durante anos o dono de empresa cuidou do perfil no Google, porque era lá que o cliente procurava. Agora parte dessa busca também passa pela IA. *Vale cuidar dos dois lugares.*",
+  "frase": "Cliente que pergunta pra IA *precisa achar a sua empresa do jeito certo.*"
+ },
+ "opiniao": "Reserve 30 minutos nesta semana e faça. *Perfil esquecido é vitrine empoeirada:* o cliente passa, olha e vai embora.",
+ "convite": {
+  "texto": "Se você quer que sua empresa apareça certa no Google, no Instagram e na IA, me segue. Aqui eu mostro como fazer isso *com a ajuda dos nossos superagentes.*"
+ }
+}
