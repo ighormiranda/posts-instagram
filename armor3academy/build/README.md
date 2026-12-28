@@ -8,7 +8,8 @@ local fonts and photos, `sitemap.xml`, `robots.txt` and `404.html`.
 Rebuild after any change to `armor3academy/index.html`:
 
     node armor3academy/build/build-site.js                 # preview build, noindex
-    node armor3academy/build/build-site.js --index --endpoint=https://...   # launch build
+    node armor3academy/build/build-site.js --launch   # launch build: index on, forms to contact@armor3academy.org
+    node armor3academy/build/build-site.js --index --endpoint=https://...   # same, with another form endpoint
 
 - `--index` removes noindex and opens robots.txt. Only after Diogo approves the texts.
 - `--endpoint` is where the forms POST their JSON (contact, notify, partner, career).

@@ -8,8 +8,10 @@ const fs = require('fs'), path = require('path'), http = require('http');
 let pw; try { pw = require('playwright'); } catch (e) { pw = require('/opt/node-tools/node_modules/playwright'); }
 const ROOT = path.resolve(__dirname, '..'), REPO = path.resolve(ROOT, '..');
 const OUT = path.join(REPO, 'armor3academy-site');
-const args = process.argv.slice(2), INDEX = args.includes('--index');
-const EP = (args.find(a => a.startsWith('--endpoint=')) || '').split('=').slice(1).join('=');
+const args = process.argv.slice(2), INDEX = args.includes('--index') || args.includes('--launch');
+// --launch = --index + forms to contact@armor3academy.org (FormSubmit; the first submission asks that inbox to confirm once).
+const LAUNCH = args.includes('--launch');
+const EP = (args.find(a => a.startsWith('--endpoint=')) || '').split('=').slice(1).join('=') || (LAUNCH ? 'https://formsubmit.co/ajax/contact@armor3academy.org' : '');
 const RAW = 'https://raw.githubusercontent.com/ighormiranda/posts-instagram/main/';
 const ORIGIN = 'https://www.armor3academy.org';
 
@@ -43,7 +45,7 @@ const srv = http.createServer((req, res) => {
     ['en', 'es', 'pt'].forEach(l => {
       R.forEach(r => out.push(href(r.id, l)));
       ART.forEach(a => out.push(artHref(a, l)));
-      Object.keys(PEOPLE).forEach(k => out.push(personHref(PEOPLE[k], l)));
+      Object.keys(PEOPLE).filter(k => !PEOPLE[k].pending).forEach(k => out.push(personHref(PEOPLE[k], l)));
     });
     return out;
   });
