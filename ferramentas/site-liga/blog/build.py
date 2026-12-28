@@ -7,11 +7,12 @@ e segue com o texto em HTML. O endereço é o nome do arquivo.
 Uso: python3 ferramentas/site-liga/blog/build.py [--data AAAA-MM-DD] [--previa PASTA]
 --previa gera uma página única, com todos os artigos, para aprovação.
 """
-import argparse, datetime, html, importlib.util, json, pathlib, re, shutil
+import argparse, datetime, html, importlib.util, json, pathlib, re, shutil, sys
 
 AQUI = pathlib.Path(__file__).resolve().parent
 SITE = AQUI.parents[2] / 'liga-site'
 spec = importlib.util.spec_from_file_location('site_build', AQUI.parent / 'build.py')
+sys.path.insert(0, str(AQUI.parent))  # o build.py do site importa paginas.py
 S = importlib.util.module_from_spec(spec); spec.loader.exec_module(S)
 MES = 'janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro'.split()
 WA = 'https://wa.me/5521998867022?text=' + 'Ol%C3%A1!%20Li%20o%20blog%20da%20Liga%20e%20quero%20um%20diagn%C3%B3stico%20gr%C3%A1tis%20da%20minha%20empresa.'
@@ -36,9 +37,9 @@ def cartao(a, um=False):
 
 TOPO = f'''<a class="pula" href="#conteudo">Pular para o conteúdo</a>
 <header class="top"><a class="logo" href="/"><svg width="30" height="34" viewBox="0 0 60 68" aria-hidden="true"><path d="M30 2l3 6 6 .5-4.6 4 1.4 6.3L30 15.6l-5.8 3.2 1.4-6.3L21 8.5l6-.5z" fill="#E3E62A"/><path d="M6 22h48v24L30 66 6 46z" fill="none" stroke="#E3E62A" stroke-width="3.5"/><path d="M11 26h38v18L30 60 11 44z" fill="none" stroke="#E3E62A" stroke-width="2"/><text x="30" y="47" text-anchor="middle" font-family="Barlow Condensed,Impact" font-weight="800" font-size="21" fill="#E3E62A">LM</text></svg><span>Liga do Marketing</span></a>
-<nav><a class="lk s" href="/#servicos">Serviços e preços</a><a class="lk" href="/blog/">Blog</a><a class="btn" href="{WA}" target="_blank" rel="noopener">Diagnóstico grátis</a></nav></header>'''
+<nav><a class="lk s" href="/#servicos">Serviços e preços</a><a class="lk s" href="/resultados/">Resultados</a><a class="lk s" href="/sobre/">Sobre</a><a class="lk" href="/blog/">Blog</a><a class="btn" href="{WA}" target="_blank" rel="noopener">Diagnóstico grátis</a></nav></header>'''
 CHAMA = f'''<section class="chama"><div><div style="padding:0;margin:0;display:block"><h2>Quer saber onde a sua empresa está perdendo venda?</h2><p>A gente olha o seu Instagram, o seu site e os seus anúncios e diz o que arrumar primeiro. É grátis, pelo WhatsApp.</p></div><a class="btn" href="{WA}" target="_blank" rel="noopener">Quero um diagnóstico grátis</a></div></section>'''
-RODAPE = '''<footer><div>Liga do Marketing, a agência do Ighor Miranda. Sede em Niterói (RJ), atendimento online em todo o Brasil. WhatsApp <a href="https://wa.me/5521998867022">(21) 99886-7022</a> · <a href="mailto:adm@ligadomarketing.com">adm@ligadomarketing.com</a> · <a href="https://instagram.com/o.ighormiranda">@o.ighormiranda</a> · <a href="/privacidade/">Privacidade</a></div></footer>'''
+RODAPE = '''<footer><div>Liga do Marketing, a agência do Ighor Miranda. Sede em Niterói (RJ), atendimento online em todo o Brasil. WhatsApp <a href="https://wa.me/5521998867022">(21) 99886-7022</a> · <a href="mailto:adm@ligadomarketing.com">adm@ligadomarketing.com</a> · <a href="https://instagram.com/o.ighormiranda">@o.ighormiranda</a> · <a href="/sobre/">Sobre</a> · <a href="/resultados/">Resultados</a> · <a href="/privacidade/">Privacidade</a></div></footer>'''
 
 
 def miolo_lista(arts):

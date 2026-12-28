@@ -1,0 +1,62 @@
+{
+ "id": "fincher",
+ "telas": [
+  {
+   "cima": "Seu cliente repara no detalhe *que você deixou passar?*",
+   "baixo": "Até um filme do Fincher *mudou uma cena depois.* Arrasta →",
+   "foto_cima": "terceiros/fincher.jpg",
+   "cy_cima": 0.02,
+   "credito": "David Fincher. Foto: ManoSolo13241324 (CC BY-SA 4.0)"
+  },
+  {
+   "cima": "O filme novo dele, com Brad Pitt, *chegou à Netflix em 23 de dezembro.*",
+   "baixo": "Numa cena de faroeste antigo, *aparece uma charrete.*"
+  },
+  {
+   "cima": "Dois homens sentados nela *de costas pros cavalos.*",
+   "baixo": "Nas redes, o público *apontou como erro de IA* e fez piada."
+  },
+  {
+   "cima": "Na versão da Netflix, *a charrete agora aparece vazia.*",
+   "baixo": "Nem a Netflix nem Fincher *explicaram como a cena foi feita.*"
+  }
+ ],
+ "quebra": {
+  "blocos": [
+   "O público *repara no detalhe.*",
+   "Um erro que passou por uma equipe inteira de cinema foi achado por quem estava assistindo. Com o post da sua empresa é igual: *a imagem estranha vira o assunto, e o seu produto some.*"
+  ]
+ },
+ "dev": [
+  {
+   "chapeu": "Salva esse checklist",
+   "blocos": [
+    "Antes de postar *imagem feita com IA:*",
+    "5 conferidas que levam um minuto."
+   ],
+   "itens": [
+    "*1. Mãos e dedos:* conte um por um.",
+    "*2. Letras:* leia toda palavra que aparece na imagem.",
+    "*3. Lógica da cena:* quem olha pra onde, quem segura o quê.",
+    "*4. Seu produto:* logo, cor e embalagem iguais aos de verdade.",
+    "*5. Olho de fora:* mostre pra alguém que não fez a imagem."
+   ]
+  },
+  {
+   "chapeu": "O que Fincher disse",
+   "blocos": [
+    "Ele *defende a ferramenta.*",
+    "Ao Los Angeles Times, Fincher disse: \"Não sou um ludita, não temo o desconhecido\". Ludita é quem se opõe a tecnologia nova. *Dá pra usar IA e revisar antes. Uma coisa não exclui a outra.*"
+   ]
+  }
+ ],
+ "cta": null,
+ "leitura": {
+  "texto": "IA faz em minutos o que levava um dia. Mas quem assina o post é a sua marca, e o cliente não quer saber quem errou. *A revisão continua sendo trabalho do dono.*",
+  "frase": "A IA cria rápido. *Quem revisa protege a marca.*"
+ },
+ "opiniao": "Na sua empresa, nenhuma imagem de IA sai sem um segundo par de olhos. *Um minuto de revisão evita uma semana explicando o erro nos comentários.*",
+ "convite": {
+  "texto": "Se você quer usar IA no marketing da sua empresa sem passar vergonha, me segue. Aqui eu mostro como fazer isso *com a ajuda dos nossos superagentes.*"
+ }
+}

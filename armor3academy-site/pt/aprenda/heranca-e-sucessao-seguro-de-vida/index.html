@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="pt" data-paths="1"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Herança e sucessão, cada uma no seu quadrado, e o seguro de vida nos dois | Armor 3 Academy</title>
+<meta name="description" content="Herança e sucessão são duas coisas diferentes, e as duas importam. Herança é o que você deixa para quem ama. Sucessão é o caminho que esse patrimônio percorre até chegar a quem deve receber, com custo, prazo e regra. Família bem planejada cuida dos dois quadrados, e o seguro de vida trabalha nos dois.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Herança e sucessão, cada uma no seu quadrado, e o seguro de vida nos dois | Armor 3 Academy">
+<meta property="og:description" content="Herança e sucessão são duas coisas diferentes, e as duas importam. Herança é o que você deixa para quem ama. Sucessão é o caminho que esse patrimônio percorre até chegar a quem deve receber, com custo, prazo e regra. Família bem planejada cuida dos dois quadrados, e o seguro de vida trabalha nos dois.">
+<meta property="og:image" content="https://www.armor3academy.org/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Armor 3 Academy logo, a green shield with a brass number 3 over an open book, and the slogan Knowledge protects. Opportunity transforms.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B3D2E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 150'%3E%3Cpath d='M60 6 104 22v40c0 22-12 38-28 48H44C28 100 16 84 16 62V22Z' fill='%23F7F5EF' stroke='%230B3D2E' stroke-width='12'/%3E%3Ctext x='61' y='88' text-anchor='middle' font-family='Times%20New%20Roman,Times,serif' font-size='74' fill='%23B08A3C'%3E3%3C/text%3E%3Cpath d='M8 114c20-6 38-4 52 8 14-12 32-14 52-8v14c-20-6-38-4-52 8-14-12-32-14-52-8Z' fill='%230B3D2E'/%3E%3C/svg%3E">
+<link rel="preload" href="/assets/fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="preload" href="/assets/fonts/sourcesans3.woff2" as="font" type="font/woff2" crossorigin="">
+<style>
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500 700;font-display:optional;src:url(/assets/fonts/cormorant.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:500 600;font-display:optional;src:url(/assets/fonts/cormorant-italic.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400 700;font-display:optional;src:url(/assets/fonts/sourcesans3.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://www.armor3academy.org/#org","name":"Armor 3 Academy","url":"https://www.armor3academy.org/","slogan":"Knowledge protects. Opportunity transforms.","description":"A financial education and professional development initiative for immigrant and American families, in English, Spanish and Portuguese. Educational content only. The Academy does not sell insurance.","knowsLanguage":["en","es","pt"]},
+{"@type":"WebSite","url":"https://www.armor3academy.org/","name":"Armor 3 Academy","inLanguage":["en","es","pt"],"publisher":{"@id":"https://www.armor3academy.org/#org"}}]}
+</script>
+<style>
+:root{
+  --green:#0B3D2E; --green-2:#14523F; --brass:#B08A3C; --brass-l:#D2B46E; --brass-d:#8A6B2A; --ivory:#F7F5EF; --ink:#3A444E; --white:#fff;
+  --line:rgba(11,61,46,.12);
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --sans:"Source Sans 3",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --hdr:72px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.62;-webkit-font-smoothing:antialiased;overflow-x:hidden;font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+text{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
+a{color:var(--green)}
+img,svg{display:block}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--green);color:#fff;padding:8px 14px;z-index:99}
+.skip:focus{left:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* header */
+header{position:fixed;inset:0 0 auto 0;height:var(--hdr);z-index:40;display:flex;align-items:center;gap:20px;padding:0 clamp(14px,3vw,40px);background:rgba(247,245,239,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;flex:none}
+.brand .mark{width:40px;height:50px}
+.wm{display:flex;flex-direction:column;line-height:1}
+.wm b{font-family:var(--serif);font-weight:600;font-size:25px;letter-spacing:.02em;color:var(--green)}
+.wm b span{color:var(--brass)}
+.wm i{font-style:normal;font-family:var(--serif);font-weight:600;font-size:11px;letter-spacing:.42em;color:var(--green);margin-top:4px;padding-top:4px;border-top:1px solid var(--brass)}
+nav.main{display:flex;gap:2px;margin-left:auto}
+nav.main a{font:600 15px var(--sans);color:var(--green);text-decoration:none;padding:8px 11px;border-radius:8px}
+nav.main a:hover,nav.main a[aria-current="page"]{background:rgba(11,61,46,.07)}
+nav.main a[aria-current="page"]{box-shadow:inset 0 -2px 0 var(--brass)}
+.cta-top{font:700 15px var(--sans);background:var(--green);color:#fff;text-decoration:none;padding:10px 16px;border-radius:999px;white-space:nowrap}
+.langs{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:3px;background:#fff;flex:none}
+.langs a{font:700 12.5px var(--sans);letter-spacing:.08em;text-decoration:none;color:var(--green);padding:7px 10px;border-radius:999px;min-width:40px;text-align:center}
+.langs a[aria-current="true"]{background:var(--green);color:#fff}
+.menu-btn{display:none;margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:999px;font:700 14px var(--sans);color:var(--green);padding:9px 14px;cursor:pointer;min-height:42px}
+.drawer{position:fixed;inset:var(--hdr) 0 0 0;background:var(--green);z-index:39;padding:26px 22px;display:none;flex-direction:column;gap:4px;overflow:auto}
+.drawer.open{display:flex}
+.drawer a{color:#fff;font:600 26px var(--serif);text-decoration:none;padding:10px 4px;border-bottom:1px solid rgba(255,255,255,.12)}
+.drawer .langs{margin-top:18px;align-self:flex-start}
+
+/* page shell + scrollytelling */
+main{padding-top:var(--hdr)}
+.page-head{padding:clamp(48px,8vw,96px) clamp(20px,6vw,80px) 20px;max-width:1240px;margin:0 auto}
+.kicker{font:700 12px var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--brass-d);margin-bottom:12px}
+h1,h2,h3{font-family:var(--serif);color:var(--green);font-weight:600;line-height:1.08}
+h1{font-size:clamp(40px,6vw,74px);letter-spacing:-.01em}
+.page-head p.intro{font-size:clamp(19px,1.8vw,22px);max-width:62ch;margin-top:18px}
+.story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(24px,5vw,80px);max-width:1240px;margin:0 auto;padding:0 clamp(20px,6vw,80px)}
+.stage{position:sticky;top:var(--hdr);height:calc(100svh - var(--hdr));display:grid;place-items:center;order:2}
+.stage-in{width:min(440px,100%);aspect-ratio:1/1.05;position:relative}
+.stage svg{position:absolute;inset:0;width:100%;height:100%}
+.stage .ring{position:absolute;inset:6%;border-radius:50%;border:1px solid var(--line)}
+.stage .cap{position:absolute;left:0;right:0;bottom:-6px;text-align:center;font:700 12px var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--brass-d)}
+.steps{order:1;padding:0 0 18vh}
+.step{min-height:70svh;display:flex;flex-direction:column;justify-content:center;padding:4vh 0;position:relative}
+.step:before{content:"";position:absolute;left:-22px;top:26%;bottom:26%;width:3px;border-radius:2px;background:var(--brass);transform:scaleY(0);transition:transform .5s}
+.step.on:before{transform:scaleY(1)}
+.step h2{font-size:clamp(32px,3.6vw,48px);margin-bottom:16px}
+.step p{max-width:56ch;margin-bottom:12px}
+.step ul{list-style:none;margin:8px 0 14px;display:grid;gap:10px}
+.step li{padding-left:28px;position:relative}
+.step li:before{content:"";position:absolute;left:2px;top:.62em;width:12px;height:12px;border:2px solid var(--brass);transform:rotate(45deg)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:999px;font:700 16px var(--sans);text-decoration:none;min-height:48px;border:0;cursor:pointer}
+.btn.primary{background:var(--green);color:#fff}
+.btn.brass{background:var(--brass-d);color:#fff}
+.btn.ghost{border:1.5px solid var(--green);color:var(--green);background:transparent}
+.slogan{font-family:var(--serif);font-style:italic;color:var(--brass-d)}
+
+/* hero (home) */
+.hero-title{font-size:clamp(46px,6.4vw,86px);line-height:1;letter-spacing:-.015em}
+.hero-title em{display:block;font-style:italic;color:var(--brass-d);font-weight:600}
+.lead{font-size:clamp(19px,1.9vw,23px);color:var(--ink);max-width:40ch;margin-top:22px}
+.support{max-width:46ch;margin-top:10px}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin:10px 0}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 20px 18px}
+.card h3{font-size:24px;margin-bottom:6px}
+.card p{font-size:16px;margin:0 0 10px}
+.card a{font:700 15px var(--sans);color:var(--green)}
+.tag{display:inline-block;align-self:flex-start;font:700 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--brass-d);border:1px solid rgba(176,138,60,.5);border-radius:999px;padding:3px 10px;margin-bottom:10px}
+.empty{background:#fff;border:1.5px dashed rgba(176,138,60,.7);border-radius:16px;padding:22px}
+.empty strong{font-family:var(--serif);font-size:24px;color:var(--green);display:block}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:4px 18px;margin-bottom:10px}
+summary{cursor:pointer;font:600 22px var(--serif);color:var(--green);padding:12px 0;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";float:right;color:var(--brass)}
+details[open] summary:after{content:"\2212"}
+details p{padding-bottom:14px}
+.notice{border-left:3px solid var(--brass);background:#fff;padding:14px 18px;border-radius:0 12px 12px 0;font-size:16px;margin:12px 0}
+.draft{display:inline-block;background:#FFF4DA;color:#6B4E12;font:700 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;border-radius:6px;padding:4px 10px;margin-bottom:10px}
+
+.blogwrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,6vw,80px) 30px}
+.q{width:100%;max-width:560px;font:400 17px var(--sans);border:1.5px solid rgba(11,61,46,.25);border-radius:999px;padding:12px 18px;background:#fff;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 20px}
+.chip{font:600 14px var(--sans);border:1.5px solid var(--line);background:#fff;color:var(--green);border-radius:999px;padding:9px 14px;cursor:pointer;min-height:44px}
+.chip.on{background:var(--green);color:#fff;border-color:var(--green)}
+.alist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.acard{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;text-decoration:none;color:var(--ink);transition:transform .2s,box-shadow .2s}
+.acard:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(11,61,46,.1)}
+.acard h2{font-size:27px;margin:2px 0 8px}
+.acard p{font-size:16px;flex:1}
+.acard small{font:700 14px var(--sans);color:var(--green);margin-top:12px}
+.art{max-width:720px;margin:0 auto;padding:clamp(36px,6vw,70px) 20px 70px}
+.art .backl{font:600 15px var(--sans);text-decoration:none;display:inline-block;margin-bottom:22px}
+.art .tag{margin-bottom:12px}
+.art h1{font-size:clamp(38px,5.4vw,58px)}
+.art .sum{font-size:clamp(19px,2vw,22px);margin:16px 0}
+.art .meta{font-size:15px;color:#55606B;margin-bottom:26px}
+.art h2{font-size:clamp(28px,3vw,36px);margin:34px 0 10px}
+.exbox{background:var(--green);color:#F7F5EF;border-radius:18px;padding:22px 24px;margin:30px 0}
+.exbox h3{color:var(--brass-l);font-size:24px;margin-bottom:6px}
+.chk{list-style:none;display:grid;gap:10px}
+.chk li{padding-left:34px;position:relative}
+.chk li:before{content:"";position:absolute;left:0;top:.2em;width:20px;height:20px;border:2px solid var(--brass-d);border-radius:5px}
+.srcs{font-size:14.5px;margin:18px 0}
+.rel{padding-left:20px;display:grid;gap:8px}
+.pgrid{display:grid;gap:12px;margin:14px 0}
+.pcard{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid rgba(11,61,46,.12);border-radius:14px;padding:12px 16px;text-decoration:none;color:var(--ink);max-width:460px}
+.ini{flex:none;width:44px;height:44px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font:600 18px var(--serif)}.ini.big{width:88px;height:88px;font-size:34px}
+.pcard img,.byline img,.abox img{border-radius:50%;object-fit:cover;flex:none}
+.pcard b{color:var(--green);font:600 22px var(--serif)}
+.pcard small{color:var(--brass-d);font-weight:700}
+.byline{display:inline-flex;gap:12px;align-items:center;text-decoration:none;color:var(--ink);margin:4px 0 18px;line-height:1.3}
+.byline b{color:var(--green)}
+.byline small{color:#5b646c}
+.abox{display:flex;gap:18px;align-items:flex-start;background:#fff;border-left:3px solid var(--brass);border-radius:0 14px 14px 0;padding:18px 20px;margin:28px 0}
+.abox small{font:700 12px var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--brass-d)}
+.abox h3{font-size:26px;margin:2px 0 6px}
+.abox p{margin:0 0 8px}
+.abox a{color:var(--green);font-weight:700}
+.phead{display:grid;grid-template-columns:minmax(0,260px) 1fr;gap:28px;align-items:end;margin:8px 0 24px}
+.phead img{width:100%;height:auto;border-radius:16px;display:block}
+.pbase{color:#5b646c;margin:0}
+.chk.dot li:before{border-radius:50%;width:12px;height:12px;top:.45em;background:var(--brass);border:0}
+@media (max-width:640px){.phead{grid-template-columns:1fr}.phead img{max-width:280px}.abox{flex-direction:column}}
+/* forms */
+form.f{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;gap:14px;max-width:560px}
+.f label{display:grid;gap:6px;font:600 15px var(--sans);color:var(--green)}
+.f input,.f select,.f textarea{font:400 17px var(--sans);color:var(--ink);border:1.5px solid rgba(11,61,46,.25);border-radius:10px;padding:11px 12px;background:var(--ivory);width:100%}
+.f textarea{min-height:110px;resize:vertical}
+.f .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.f .consent{display:flex;gap:10px;align-items:flex-start;font:400 15px var(--sans);color:var(--ink)}
+.f .consent input{width:20px;height:20px;flex:none;margin-top:2px}
+.f .hp{position:absolute;left:-9999px}
+.f .ok{display:none;background:rgba(11,61,46,.07);border-radius:10px;padding:12px 14px;font-size:15.5px;color:var(--green)}
+.f.sent .ok{display:block}
+
+/* video */
+.video{aspect-ratio:16/9;background:var(--green);border-radius:16px;display:grid;place-items:center;color:#fff;text-align:center;padding:20px;position:relative;overflow:hidden}
+.video svg{width:62px;height:62px;margin:0 auto 10px}
+.video a{color:var(--brass-l);font-weight:700}
+
+/* scroll hint */
+.hint{position:fixed;right:22px;bottom:22px;z-index:30;display:flex;align-items:center;gap:10px;background:var(--green);color:#fff;border-radius:999px;padding:10px 16px 10px 12px;font:700 13px var(--sans);letter-spacing:.06em;box-shadow:0 10px 30px rgba(11,61,46,.25);transition:opacity .4s,transform .4s}
+.hint svg{width:26px;height:26px}
+.hint .arr{animation:bob 1.4s infinite}
+@keyframes bob{50%{transform:translateY(4px)}}
+body.nohint .hint{display:none}
+body.scrolled .hint{opacity:0;transform:translateY(12px);pointer-events:none}
+
+/* next + footer */
+.next{max-width:1240px;margin:0 auto;padding:30px clamp(20px,6vw,80px) 80px}
+.next a{display:flex;justify-content:space-between;align-items:center;gap:16px;text-decoration:none;border-top:1px solid var(--line);padding-top:26px}
+.next small{font:700 12px var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--brass-d)}
+.next b{font:600 clamp(28px,4vw,44px) var(--serif);color:var(--green)}
+footer{background:var(--green);color:rgba(247,245,239,.86);padding:56px clamp(20px,6vw,80px) 36px}
+.fgrid{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:36px}
+footer .wm b{color:#fff}
+footer .wm i{color:#fff}
+footer .slogan{color:var(--brass-l);font-size:20px;margin-top:12px}
+footer .fh{font:700 12px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--brass-l);margin-bottom:10px}
+footer ul{list-style:none;display:grid;gap:6px}
+footer a{color:#fff;text-decoration:none;font-size:16px}
+footer a:hover{text-decoration:underline}
+.fline{max-width:1240px;margin:34px auto 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.15);font-size:14px;line-height:1.5;opacity:.85}
+
+@media (max-width:1080px){nav.main,.cta-top{display:none}.menu-btn{display:block}header .langs{display:none}}
+@media (min-width:1081px) and (max-width:1240px){.cta-top{display:none}}
+@media (max-width:860px){
+  .story{grid-template-columns:1fr;gap:0}
+  .stage{order:0;top:var(--hdr);height:22svh;z-index:5;background:linear-gradient(var(--ivory) 82%,rgba(247,245,239,0));margin:0 -20px;padding:0 20px}
+  .stage-in{width:auto;height:92%;aspect-ratio:1/1.05}
+  .stage .cap{display:none}
+  .steps{padding-top:0;padding-bottom:4vh}
+  .step{min-height:auto;padding:6vh 0}
+  .step:before{display:none}
+  .f .row{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr}
+  .hint{display:none}
+  .wm b{font-size:21px}.wm i{font-size:10.5px;letter-spacing:.36em}
+  .stage .em.dim{opacity:0!important}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.step{opacity:1}}
+</style>
+<meta property="og:url" content="https://www.armor3academy.org/pt/aprenda/heranca-e-sucessao-seguro-de-vida/"><link rel="canonical" href="https://www.armor3academy.org/pt/aprenda/heranca-e-sucessao-seguro-de-vida/"><link rel="alternate" hreflang="en" href="https://www.armor3academy.org/learn/inheritance-and-succession-life-insurance/"><link rel="alternate" hreflang="es" href="https://www.armor3academy.org/es/aprende/herencia-y-sucesion-seguro-de-vida/"><link rel="alternate" hreflang="pt" href="https://www.armor3academy.org/pt/aprenda/heranca-e-sucessao-seguro-de-vida/"><link rel="alternate" hreflang="x-default" href="https://www.armor3academy.org/learn/inheritance-and-succession-life-insurance/"></head>
+<body class="nohint">
+<a class="skip" href="#app" id="skip">Ir para o conteúdo</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="emblem" viewBox="0 0 120 150">
+      <path d="M60 6 104 22v40c0 22-12 38-28 48H44C28 100 16 84 16 62V22Z" fill="none" stroke="#0B3D2E" stroke-width="11" stroke-linejoin="round"></path>
+      <text x="61" y="88" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-weight="600" font-size="78" fill="#B08A3C">3</text>
+      <path d="M8 110c20-6 38-4 52 8 14-12 32-14 52-8v9c-20-6-38-4-52 8-14-12-32-14-52-8Z" fill="#B08A3C"></path>
+      <path d="M8 123c20-6 38-4 52 8 14-12 32-14 52-8v8c-20-6-38-4-52 8-14-12-32-14-52-8Z" fill="#0B3D2E"></path>
+    </symbol>
+  </defs>
+</svg>
+
+<header>
+  <a class="brand" href="/pt/" data-home="" aria-label="Armor 3 Academy">
+    <svg class="mark" aria-hidden="true"><use href="#emblem"></use></svg>
+    <span class="wm"><b>ARMOR <span>3</span></b><i>ACADEMY</i></span>
+  </a>
+  <nav class="main" aria-label="Main" id="nav"><a href="/pt/sobre/">Sobre</a><a href="/pt/programas/">Programas</a><a href="/pt/aprenda/" aria-current="page">Aprenda</a><a href="/pt/workshops/">Workshops</a><a href="/pt/carreiras/">Carreiras</a><a href="/pt/parcerias/">Parcerias</a><a href="/pt/contato/">Contato</a></nav>
+  <a class="cta-top" id="ctaTop" href="/pt/aprenda/">Comece a aprender</a>
+  <div class="langs" id="langs" aria-label="Language"><a href="/learn/inheritance-and-succession-life-insurance/" lang="en" hreflang="en">EN</a><a href="/es/aprende/herencia-y-sucesion-seguro-de-vida/" lang="es" hreflang="es">ES</a><a href="/pt/aprenda/heranca-e-sucessao-seguro-de-vida/" lang="pt" hreflang="pt" aria-current="true">PT</a></div>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="drawer">Menu</button>
+</header>
+<div class="drawer" id="drawer"><a href="/pt/">Início</a><a href="/pt/sobre/">Sobre</a><a href="/pt/programas/">Programas</a><a href="/pt/aprenda/">Aprenda</a><a href="/pt/workshops/">Workshops</a><a href="/pt/carreiras/">Carreiras</a><a href="/pt/parcerias/">Parcerias</a><a href="/pt/contato/">Contato</a><a href="/pt/perguntas-frequentes/">Perguntas frequentes</a><div class="langs"><a href="/learn/inheritance-and-succession-life-insurance/" lang="en" hreflang="en">EN</a><a href="/es/aprende/herencia-y-sucesion-seguro-de-vida/" lang="es" hreflang="es">ES</a><a href="/pt/aprenda/heranca-e-sucessao-seguro-de-vida/" lang="pt" hreflang="pt" aria-current="true">PT</a></div></div>
+
+<main id="app" tabindex="-1"><article class="art"><a class="backl" href="/pt/aprenda/">← Voltar para a biblioteca</a><span class="tag">Futuro</span><h1>Herança e sucessão, cada uma no seu quadrado, e o seguro de vida nos dois</h1><p class="sum">Herança e sucessão são duas coisas diferentes, e as duas importam. Herança é o que você deixa para quem ama. Sucessão é o caminho que esse patrimônio percorre até chegar a quem deve receber, com custo, prazo e regra. Família bem planejada cuida dos dois quadrados, e o seguro de vida trabalha nos dois.</p><p class="meta"><span class="draft">Rascunho para revisão. Ainda não publicado.</span><br>Atualizado em 28 de dezembro de 2026 · 2 min de leitura</p><a class="byline" href="/pt/sobre/diogo-fava/"><img src="/assets/people/diogo-fava-avatar.jpg" alt="" width="44" height="44"><span>Por <b>Diogo Fava</b><br><small>Founder da Armor 3 Academy</small></span></a><h2>O quadrado da herança</h2><p>Seguro de vida pode, sim, ser pensado como herança, e das mais inteligentes de deixar. É dinheiro destinado a quem você escolheu, disponível quando a família mais precisa, sem depender da venda de patrimônio para virar caixa. Deixar herança em seguro vitalício costuma sair muito mais barato do que deixar o mesmo valor em patrimônio adquirido: construir um milhão em bens exige um milhão de capital, mais aquisição, manutenção e inventário, enquanto construir um benefício de um milhão em apólice exige prêmios ao longo do tempo, uma fração desse capital, com a proteção valendo desde o início do contrato, nas condições dele.</p><h2>O quadrado da sucessão</h2><p>O caminho importa tanto quanto o valor. Nos Estados Unidos, imóvel, empresa e investimentos adquiridos ao longo da vida podem passar por inventário, o probate, processo judicial que varia de estado para estado, consome tempo, custa dinheiro e expõe a família num momento de luto. Enquanto não termina, pode faltar liquidez para custos, dívidas e padrão de vida. A apólice permanente funciona por outra lógica: em regra, benefício com beneficiário nomeado é pago diretamente a essa pessoa, fora do inventário, seguindo as regras do estado e do contrato. É o caixa que protege a sucessão e evita vender bem às pressas.</p><p>Para quem já tem patrimônio, o seguro organiza a sucessão e garante liquidez. Para quem ainda está construindo, ele cria a herança antes do patrimônio existir. Um quadrado não mata o outro: herança sem sucessão planejada pode travar no inventário, e sucessão bem desenhada sem caixa pode obrigar a família a vender o que você levou a vida para construir.</p><p>Isso não substitui testamento, trust ou orientação jurídica, e cada estado americano tem suas regras. Seguro de vida é uma peça do planejamento, talvez a mais eficiente em custo, e deve conversar com as outras. A pergunta certa é dupla: quanto você quer deixar, e por qual caminho isso chega a quem você ama.</p><p>Na Armor 3 Academy, a gente ensina esse raciocínio antes de qualquer decisão. Entender primeiro, decidir depois, com calma e com números na mesa.</p><div class="abox"><img src="/assets/people/diogo-fava-avatar.jpg" alt="" width="88" height="88" loading="lazy"><div><small>Sobre o autor</small><h3>Diogo Fava</h3><p>Diogo Fava atua com seguro de vida e proteção financeira de famílias desde 2015. Ao longo dessa trajetória, construiu sua autoridade atendendo famílias em decisões de proteção, sucessão e legado, sempre com uma convicção simples: família protegida é família que pode planejar o futuro sem medo do imprevisto.</p><a href="/pt/sobre/diogo-fava/">Ver perfil →</a></div></div><p class="notice">Conteúdo educacional. A Academy não vende seguros.</p><p class="srcs"><b>De onde vem esta informação:</b> <a href="https://selfhelp.courts.ca.gov/probate/simple-transfer" target="_blank" rel="noopener">California Courts Self-Help: when formal probate may not be needed</a></p><div class="btns"><button type="button" class="btn ghost" id="share">Copiar link</button></div><h2>Continue aprendendo</h2><ul class="rel"><li><a href="/pt/aprenda/novo-pais-familia-protegida/">Construir vida em outro país sem deixar a família desprotegida</a></li><li><a href="/pt/aprenda/pasta-de-documentos-da-familia/">Os documentos que a sua família precisa achar rápido</a></li><li><a href="/pt/aprenda/tecnologia-redes-sociais-seguros-tres-idiomas/">Tecnologia, automação e redes sociais para um negócio de seguro de vida, em três idiomas</a></li><li><a href="/pt/aprenda/como-funciona-o-credito/">Como funciona o crédito nos Estados Unidos?</a></li><li><a href="/pt/aprenda/reserva-de-emergencia/">Reserva de emergência: por onde começar?</a></li><li><a href="/pt/aprenda/como-reconhecer-golpes/">Como reconhecer um golpe financeiro</a></li></ul></article></main>
+
+<div class="hint" id="hint" aria-hidden="true">
+  <svg viewBox="0 0 26 26"><path d="M13 2 22 5.5v7c0 4.5-3.3 8-9 10.5C7.3 20.5 4 17 4 12.5v-7Z" fill="none" stroke="#D2B46E" stroke-width="2"></path><path class="arr" d="M13 8v7m-3-3 3 3 3-3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+  <span id="hintTxt">Role a tela</span>
+</div>
+
+<footer id="footer"><div class="fgrid"><div><div class="brand" style="gap:12px;display:flex;align-items:center"><svg class="mark" style="width:46px;height:58px;background:#F7F5EF;border-radius:10px;padding:4px" aria-hidden="true"><use href="#emblem"></use></svg><span class="wm"><b>ARMOR <span>3</span></b><i>ACADEMY</i></span></div><p class="slogan" lang="en">Knowledge protects. Opportunity transforms.</p><p style="margin-top:8px;font-size:16px">Educação financeira e desenvolvimento profissional para famílias imigrantes e americanas.</p></div><div><h2 class="fh">Navegue</h2><ul><li><a href="/pt/sobre/">Sobre</a></li><li><a href="/pt/programas/">Programas</a></li><li><a href="/pt/aprenda/">Aprenda</a></li><li><a href="/pt/workshops/">Workshops</a></li><li><a href="/pt/carreiras/">Carreiras</a></li><li><a href="/pt/parcerias/">Parcerias</a></li><li><a href="/pt/perguntas-frequentes/">Perguntas frequentes</a></li><li><a href="/pt/contato/">Contato</a></li></ul></div><div><h2 class="fh">Legal</h2><ul><li><a href="/pt/privacidade/">Privacidade</a></li><li><a href="/pt/termos/">Termos de uso</a></li><li><a href="/pt/aviso-educacional/">Aviso educacional</a></li></ul><h2 class="fh" style="margin-top:22px">Acompanhe</h2><ul><li><a href="https://www.instagram.com/armor3academy/" target="_blank" rel="noopener">Instagram @armor3academy</a></li><li><a href="https://www.youtube.com/@Armor3Academy" target="_blank" rel="noopener">YouTube @Armor3Academy</a></li></ul></div></div><p class="fline">A Armor 3 Academy é uma iniciativa educacional. Conteúdo educacional. A Academy não vende seguros.</p></footer>
+
+<script>
+/* ---------- icons for the scroll stage ---------- */
+var IC={
+people:'<circle cx="40" cy="44" r="11"/><circle cx="80" cy="44" r="11"/><circle cx="60" cy="60" r="8"/><path d="M20 98c0-16 9-26 20-26s20 10 20 26M60 98c0-16 9-26 20-26s20 10 20 26M46 98c0-11 6-18 14-18s14 7 14 18"/>',
+book:'<path d="M14 36c16-6 32-4 46 8 14-12 30-14 46-8v58c-16-6-32-4-46 8-14-12-30-14-46-8Z"/><path d="M60 44v58"/><path d="M26 52c9-2 17-1 24 3M26 64c9-2 17-1 24 3M70 55c7-4 15-5 24-3M70 67c7-4 15-5 24-3"/>',
+steps:'<path d="M18 98h26V78h22V58h22V38h16"/><circle cx="96" cy="28" r="7"/><path d="M30 98V86M54 78V66M76 58V46"/>',
+calendar:'<rect x="18" y="28" width="84" height="72" rx="10"/><path d="M18 48h84M40 18v18M80 18v18"/><circle cx="42" cy="66" r="4"/><circle cx="60" cy="66" r="4"/><circle cx="78" cy="66" r="4"/><circle cx="42" cy="84" r="4"/><circle cx="60" cy="84" r="4"/>',
+hands:'<path d="M10 62l20-20 22 8 12-6 22 8 24 10"/><path d="M30 42 18 76M96 52l14 26"/><path d="M40 66l12 12c4 4 9 4 12 0l18-18M48 82l8 8M58 74l10 10M66 66l10 10"/>',
+question:'<circle cx="60" cy="60" r="44"/><path d="M46 48c0-9 6-14 14-14s14 5 14 13c0 11-14 11-14 23"/><circle cx="60" cy="84" r="3" fill="currentColor"/>',
+compass:'<circle cx="60" cy="60" r="44"/><path d="M78 42 66 66 42 78 54 54Z"/><circle cx="60" cy="60" r="3" fill="currentColor"/>',
+shield:'<path d="M60 14 96 27v29c0 24-15 40-36 50-21-10-36-26-36-50V27Z"/><path d="M44 60l11 11 21-22"/>',
+house:'<path d="M18 58 60 22l42 36"/><path d="M28 50v50h64V50"/><path d="M50 100V74h20v26"/>',
+briefcase:'<rect x="16" y="38" width="88" height="60" rx="10"/><path d="M44 38V28a6 6 0 0 1 6-6h20a6 6 0 0 1 6 6v10M16 62h88"/><path d="M54 62v8h12v-8"/>',
+ladder:'<path d="M38 104 52 16M82 104 68 16M42 84h36M45 64h30M48 44h24M50 28h20"/>',
+library:'<path d="M18 100h84M24 100V40M40 100V40M56 100V40M72 100V48M88 100V48"/><path d="M14 40l40-20 40 20"/><path d="M68 48h24"/>',
+globe:'<circle cx="60" cy="60" r="44"/><path d="M16 60h88M60 16c14 14 14 74 0 88M60 16c-14 14-14 74 0 88"/>',
+mail:'<rect x="14" y="30" width="92" height="62" rx="10"/><path d="m16 34 44 32 44-32"/>',
+scale:'<path d="M60 18v84M36 102h48M24 34h72"/><path d="M24 34 12 62h24ZM96 34 84 62h24Z"/>',
+play:'<rect x="12" y="24" width="96" height="70" rx="14"/><path d="M50 44v30l26-15Z" fill="currentColor"/>',
+card:'<rect x="12" y="30" width="96" height="62" rx="10"/><path d="M12 48h96M24 76h24"/>'
+};
+function icon(k){return '<svg viewBox="0 0 120 120" fill="none" stroke="#0B3D2E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" style="color:#B08A3C">'+(IC[k]||'')+'</svg>'}
+
+/* ---------- routes ---------- */
+var R=[
+ {id:'home',    s:{en:'',                       es:'',                         pt:''}},
+ {id:'about',   s:{en:'about',                  es:'sobre-nosotros',           pt:'sobre'}},
+ {id:'programs',s:{en:'programs',               es:'programas',                pt:'programas'}},
+ {id:'learn',   s:{en:'learn',                  es:'aprende',                  pt:'aprenda'}},
+ {id:'workshops',s:{en:'workshops',             es:'talleres',                 pt:'workshops'}},
+ {id:'careers', s:{en:'careers',                es:'carreras',                 pt:'carreiras'}},
+ {id:'partners',s:{en:'partners',               es:'alianzas',                 pt:'parcerias'}},
+ {id:'faq',     s:{en:'faq',                    es:'preguntas-frecuentes',     pt:'perguntas-frequentes'}},
+ {id:'contact', s:{en:'contact',                es:'contacto',                 pt:'contato'}},
+ {id:'privacy', s:{en:'privacy',                es:'privacidad',               pt:'privacidade'}},
+ {id:'terms',   s:{en:'terms',                  es:'terminos',                 pt:'termos'}},
+ {id:'disclaimer',s:{en:'educational-disclaimer',es:'aviso-educativo',         pt:'aviso-educacional'}}
+];
+var NAV=['about','programs','learn','workshops','careers','partners','contact'];
+var ORDER=['home','about','programs','learn','workshops','careers','partners','faq','contact'];
+/* PM: path mode for the official domain (English at the root, /es/ and /pt/). The preview keeps # routes. */
+var PM=document.documentElement.getAttribute('data-paths')==='1';
+function href(id,l){var r=R.filter(function(x){return x.id===id})[0];var s=r.s[l];if(PM)return '/'+(l==='en'?'':l+'/')+(s?s+'/':'');return '#/'+l+'/'+(s?s+'/':'')}
+
+/* ---------- content ---------- */
+var C={
+en:{
+ nav:{about:'About',programs:'Programs',learn:'Learn',workshops:'Workshops',careers:'Careers',partners:'Partners',contact:'Contact',faq:'FAQ',privacy:'Privacy',terms:'Terms of use',disclaimer:'Educational disclaimer',home:'Home'},
+ start:'Start learning', bring:'Bring the Academy to your community', scroll:'Scroll', menu:'Menu', skip:'Skip to content', next:'Continue to',
+ line:'Financial education and professional development for immigrant and American families.',
+ inst:'Armor 3 Academy is an educational initiative. Educational content only. The Academy does not sell insurance.',
+ fixed:'Educational content only. The Academy does not sell insurance.',
+ foot:{explore:'Explore',legal:'Legal',follow:'Follow'},
+ form:{name:'Name',contact:'Email or phone',lang:'Preferred language',langs:['English','Spanish','Portuguese'],subject:'Subject',msg:'Message',city:'City',state:'State',topic:'Topic of interest',org:'Organization',resp:'Contact person',aud:'Estimated audience',area:'Area of interest',exp:'Experience, briefly (optional)',consent:'I agree that Armor 3 Academy may use this information to reply to this request, as described in the Privacy policy.',send:'Send',ok:'Preview only: this form will be connected before launch. Nothing was sent.',done:'Thank you. We received your message and will reply soon.',err:'We could not send it right now. Please try again in a few minutes.',notify:'Notify me',topics:['Credit and banking','Family budget','Family protection concepts','Retirement concepts','Small business','Careers']},
+ home:{kicker:'Armor 3 Academy',
+  text:'Financial education and professional development for immigrant and American families, in English, Spanish and Portuguese.',
+  support:'Understand the U.S. financial system with clear information, practical workshops and community learning.',
+  who_h:'Who it is for', who:'For families who want to organize their finances, protect the people they love and understand the rules of the country where they live. For professionals who want to grow. For communities that learn better together, in their own language.',
+  fr_h:'What you can do here', fr:['Learn with clear articles and guides.','Join workshops and community gatherings.','Understand family protection concepts.','Organize your small business.','Explore career paths in insurance and financial services.'], fr_cta:'See the programs',
+  how_h:'How it works', how:'You read, watch, ask and practice. No unnecessary jargon, no magic promises and no obligation to buy. Educational content for more informed decisions.',
+  ws_h:'Workshops', ws:'Online gatherings on financial organization, family protection, entrepreneurship and careers. Dates and times are published only when confirmed.', ws_cta:'Get notified',
+  pa_h:'Partners', pa:'Churches, schools, libraries, associations and companies can bring financial education to their community with Armor 3 Academy.',
+  fq_h:'Quick answers', fq_all:'All questions',
+  end_h:'Start with the topic that weighs most at home today.', end:'One clear step is worth more than ten promises.'},
+ about:{h:'About Armor 3 Academy', intro:'Armor 3 Academy helps immigrant and American families understand the U.S. financial system with clear information in English, Spanish and Portuguese. We focus on financial education, family protection concepts, professional development and community learning through content, workshops and partnerships. Our content is educational. It does not replace individualized financial, legal or tax advice, and the Academy does not sell insurance.',
+  s:[{i:'compass',h:'Our mission',p:'To widen access to knowledge about financial protection, planning and professional development, through content, workshops, talks and community events.'},
+     {i:'people',h:'In plain words',p:'A new country, a new financial system. We explain it one idea at a time, with an everyday example before the technical word, so every family can decide calmly.'},
+     {i:'shield',h:'What we value',l:['Clarity: short sentences, one idea at a time.','Respect: culturally sensitive, in your own language.','Transparency: no hidden offers, no invented numbers.','Community: we learn better together.']},
+     {i:'scale',h:'Education stays education',p:'People who learn at the Academy take on no purchase commitment. If a participant asks for insurance information, that conversation happens separately, with a licensed professional, with transparency and consent.'},
+     {i:'globe',h:'Three languages',p:'Content and support in English, Spanish and Portuguese. Our name and slogan stay in English, as part of our identity.'}],
+  cta:'Become a partner'},
+ programs:{h:'Programs', intro:'Educational fronts of the Academy. They are areas of learning, not products for sale.',
+  s:[{i:'book',h:'Learn',p:'Articles, guides, glossaries and checklists to understand credit, budgeting, family protection, retirement concepts and scam prevention.',c:'Read the library',to:'learn'},
+     {i:'calendar',h:'Community and Workshops',p:'Talks, hands-on sessions, gatherings and conversation circles, online, in English, Spanish and Portuguese.',c:'See upcoming gatherings',to:'workshops'},
+     {i:'shield',h:'Family Protection',p:'Concepts of emergency funds, income protection, important documents and better questions before any decision.',c:'Understand the concepts',to:'learn'},
+     {i:'briefcase',h:'Business Lab',p:'Financial organization for small businesses, separating personal and business money, cash flow and preparing to talk with an accountant or attorney.',c:'Organize the business',to:'learn'},
+     {i:'ladder',h:'Careers and Training',p:'Paths to work in insurance, financial services, customer care and financial education, with English terminology and professional preparation.',c:'Explore the paths',to:'careers'},
+     {i:'library',h:'Digital Library',p:'Content organized by topic, language and level, to read, save and share with your family.',c:'Explore topics',to:'learn'}]},
+ learn:{h:'Learn', intro:'The public library of Armor 3 Academy. Clear articles and guides, organized by topic, in English, Spanish and Portuguese.',
+  state:'First articles in preparation', soon:'In preparation', notify_h:'Get notified about the next gathering', stateP:'Each article is reviewed before publication. Topics below show what the library will cover.',
+  topics:[{i:'card',h:'First steps',p:'Credit, bank accounts, cards and how to recognize financial scams.'},
+          {i:'house',h:'Family and budget',p:'A simple family budget, emergency funds and a practical order to organize debt.'},
+          {i:'shield',h:'Family protection',p:'Income protection in plain words, life insurance concepts and documents your family should find fast.'},
+          {i:'compass',h:'The future',p:'Retirement concepts, family goals and long term planning for your children.'},
+          {i:'briefcase',h:'Business',p:'Separating personal and business money, small business cash flow and when to seek professional help.'},
+          {i:'ladder',h:'Career',p:'How the insurance industry works in the U.S., essential English terminology, resume and interview.'}],
+  vid_h:'Videos', vid:'Videos from our YouTube channel will play right here, inside each lesson.', vid_c:'Visit the channel'},
+ workshops:{h:'Workshops and Community', intro:'Workshops and community learning in English, Spanish and Portuguese. Dates, times and registration details are published only when confirmed.',
+  empty_h:'We are preparing the next gatherings.', notify_h:'Get notified about the next gathering', empty:'Leave your contact to be notified.',
+  fmt_h:'Formats', fmt:['Talks','Hands-on sessions','Community gatherings','Conversation circles','Online sessions']},
+ careers:{h:'Careers', intro:'Explore professional paths in insurance, financial services, customer care and financial education. Learn the language of the industry, understand licensing in general terms and prepare for your next step with clarity. The Academy does not guarantee employment, licensing, certification or income.',
+  s:[{i:'ladder',h:'Paths',l:['Insurance','Financial services','Customer care','Financial education']},{i:'book',h:'Prepare',l:['Industry terminology in English','Licensing in general terms','Resume and interview for beginners']},{i:'mail',h:'Tell us your interest',form:'career'}]},
+ partners:{h:'Partners', intro:'Bring financial education to your community. Churches, schools, libraries, associations and companies can host a workshop or learning activity with Armor 3 Academy in English, Spanish or Portuguese.',
+  s:[{i:'hands',h:'How it works',l:['You tell us about your community, language and topic.','Our team replies to align format and date.','The activity happens with clear, educational content.']},{i:'mail',h:'Partnership request',form:'partner'}]},
+ faq:{h:'Frequently asked questions', intro:'Short and honest answers.',
+  q:[['Does the Academy sell insurance?','No. The Academy is educational. Insurance information, when requested, happens separately with a licensed professional.'],
+     ['Do I need to buy something to participate?','Taking part in educational content does not require buying any product or service. The conditions of each activity are shared when the activity is announced.'],
+     ['In which languages is content available?','English, Spanish and Portuguese, depending on each piece of content and activity.'],
+     ['Does the content replace a professional?','No. It is general education. Individual financial, legal or tax decisions need a qualified professional.'],
+     ['How do I bring a workshop to my community?','Fill in the partnership form with your city, language and topic. The team will reply to align format and date.'],
+     ['Do you guarantee a job, a license or income?','No. The Academy helps you understand the paths and prepare. Employment, licensing, certification and income depend on their own requirements and on third parties.']]},
+ contact:{h:'Contact', intro:'Send us a message in the language you prefer.'},
+ legalDraft:'Draft for legal review. Not published yet.',
+ privacy:{h:'Privacy policy', p:'This policy will be published after review by an attorney in the United States, with its effective date. In short, the Academy collects only what is needed to reply to you, never sells data and never asks for document numbers, bank details or health information.'},
+ terms:{h:'Terms of use', p:'The terms of use will be published after legal review, with their effective date.'},
+ disclaimer:{h:'Educational disclaimer', p:'Educational content only. Armor 3 Academy provides general financial education and professional development information. Content on this site does not replace individualized financial, legal, tax or insurance advice. The Academy does not sell insurance. If you request insurance information, any commercial conversation will take place separately with a licensed professional.'}
+},
+es:{
+ nav:{about:'Nosotros',programs:'Programas',learn:'Aprende',workshops:'Talleres',careers:'Carreras',partners:'Alianzas',contact:'Contacto',faq:'Preguntas frecuentes',privacy:'Privacidad',terms:'Términos de uso',disclaimer:'Aviso educativo',home:'Inicio'},
+ start:'Empieza a aprender', bring:'Lleva la Academy a tu comunidad', scroll:'Desliza', menu:'Menú', skip:'Ir al contenido', next:'Continúa en',
+ line:'Educación financiera y desarrollo profesional para familias inmigrantes y estadounidenses.',
+ inst:'Armor 3 Academy es una iniciativa educativa. Contenido educativo. La Academy no vende seguros.',
+ fixed:'Contenido educativo. La Academy no vende seguros.',
+ foot:{explore:'Explora',legal:'Legal',follow:'Síguenos'},
+ form:{name:'Nombre',contact:'Correo o teléfono',lang:'Idioma preferido',langs:['Inglés','Español','Portugués'],subject:'Asunto',msg:'Mensaje',city:'Ciudad',state:'Estado',topic:'Tema de interés',org:'Organización',resp:'Persona de contacto',aud:'Público estimado',area:'Área de interés',exp:'Experiencia, en breve (opcional)',consent:'Acepto que Armor 3 Academy use esta información para responder a esta solicitud, según la Política de privacidad.',send:'Enviar',ok:'Solo vista previa: este formulario se conectará antes del lanzamiento. No se envió nada.',done:'Gracias. Recibimos tu mensaje y responderemos pronto.',err:'No pudimos enviarlo ahora. Intenta de nuevo en unos minutos.',notify:'Avísenme',topics:['Crédito y bancos','Presupuesto familiar','Conceptos de protección familiar','Conceptos de jubilación','Pequeño negocio','Carreras']},
+ home:{kicker:'Armor 3 Academy',
+  text:'Educación financiera y desarrollo profesional para familias inmigrantes y estadounidenses, en inglés, español y portugués.',
+  support:'Entiende el sistema financiero de Estados Unidos con información clara, talleres prácticos y aprendizaje en comunidad.',
+  who_h:'Para quién es', who:'Para familias que quieren organizar sus finanzas, proteger a quienes aman y entender las reglas del país donde viven. Para profesionales que quieren crecer. Para comunidades que aprenden mejor juntas y en su propio idioma.',
+  fr_h:'Lo que puedes hacer aquí', fr:['Aprende con artículos y guías claras.','Participa en talleres y encuentros comunitarios.','Entiende conceptos de protección familiar.','Organiza tu pequeño negocio.','Conoce caminos profesionales en seguros y servicios financieros.'], fr_cta:'Ver los programas',
+  how_h:'Cómo funciona', how:'Lees, miras, preguntas y practicas. Sin jerga innecesaria, sin promesas mágicas y sin compromiso de compra. Contenido educativo para decisiones más conscientes.',
+  ws_h:'Talleres', ws:'Encuentros en línea sobre organización financiera, protección familiar, emprendimiento y carrera. Las fechas y los horarios se publican solo cuando están confirmados.', ws_cta:'Quiero que me avisen',
+  pa_h:'Alianzas', pa:'Iglesias, escuelas, bibliotecas, asociaciones y empresas pueden llevar educación financiera a su comunidad con Armor 3 Academy.',
+  fq_h:'Respuestas rápidas', fq_all:'Todas las preguntas',
+  end_h:'Empieza por el tema que más pesa hoy en tu casa.', end:'Un paso claro vale más que diez promesas.'},
+ about:{h:'Sobre Armor 3 Academy', intro:'Armor 3 Academy ayuda a familias inmigrantes y estadounidenses a entender el sistema financiero de Estados Unidos con información clara en inglés, español y portugués. Nos enfocamos en educación financiera, conceptos de protección familiar, desarrollo profesional y aprendizaje en comunidad por medio de contenido, talleres y alianzas. Nuestro contenido es educativo. No reemplaza la asesoría financiera, legal o fiscal individualizada, y la Academy no vende seguros.',
+  s:[{i:'compass',h:'Nuestra misión',p:'Ampliar el acceso al conocimiento sobre protección financiera, planificación y desarrollo profesional, por medio de contenido, talleres, charlas y eventos comunitarios.'},
+     {i:'people',h:'En palabras simples',p:'Un país nuevo, un sistema financiero nuevo. Lo explicamos una idea a la vez, con un ejemplo de la vida diaria antes de la palabra técnica, para que cada familia decida con calma.'},
+     {i:'shield',h:'Lo que valoramos',l:['Claridad: frases cortas, una idea a la vez.','Respeto: con sensibilidad cultural, en tu idioma.','Transparencia: sin ofertas ocultas, sin números inventados.','Comunidad: juntos aprendemos mejor.']},
+     {i:'scale',h:'La educación sigue siendo educación',p:'Quien aprende en la Academy no asume ningún compromiso de compra. Si un participante pide información sobre seguros, esa conversación ocurre por separado, con un profesional licenciado, con transparencia y consentimiento.'},
+     {i:'globe',h:'Tres idiomas',p:'Contenido y atención en inglés, español y portugués. Nuestro nombre y nuestro lema se mantienen en inglés, como parte de nuestra identidad.'}],
+  cta:'Ser aliado'},
+ programs:{h:'Programas', intro:'Frentes educativos de la Academy. Son áreas de aprendizaje, no productos a la venta.',
+  s:[{i:'book',h:'Aprende',p:'Artículos, guías, glosarios y listas de verificación para entender crédito, presupuesto, protección familiar, conceptos de jubilación y prevención de fraudes.',c:'Leer en la biblioteca',to:'learn'},
+     {i:'calendar',h:'Comunidad y Talleres',p:'Charlas, talleres prácticos, encuentros y círculos de conversación, en línea, en inglés, español y portugués.',c:'Ver próximos encuentros',to:'workshops'},
+     {i:'shield',h:'Protección Familiar',p:'Conceptos de fondo de emergencia, protección de ingresos, documentos importantes y mejores preguntas antes de cualquier decisión.',c:'Entender los conceptos',to:'learn'},
+     {i:'briefcase',h:'Laboratorio de Negocios',p:'Organización financiera del pequeño negocio, separación entre persona y empresa, flujo de caja y preparación para hablar con un contador o abogado.',c:'Organizar el negocio',to:'learn'},
+     {i:'ladder',h:'Carreras y Formación',p:'Caminos para trabajar en seguros, servicios financieros, atención al cliente y educación financiera, con terminología en inglés y preparación profesional.',c:'Conocer los caminos',to:'careers'},
+     {i:'library',h:'Biblioteca Digital',p:'Contenido organizado por tema, idioma y nivel, para leer, guardar y compartir con tu familia.',c:'Explorar temas',to:'learn'}]},
+ learn:{h:'Aprende', intro:'La biblioteca pública de Armor 3 Academy. Artículos y guías claras, organizados por tema, en inglés, español y portugués.',
+  state:'Primeros artículos en preparación', soon:'En preparación', stateP:'Cada artículo se revisa antes de publicarse. Los temas de abajo muestran lo que cubrirá la biblioteca.',
+  topics:[{i:'card',h:'Primeros pasos',p:'Crédito, cuentas bancarias, tarjetas y cómo reconocer fraudes financieros.'},
+          {i:'house',h:'Familia y presupuesto',p:'Un presupuesto familiar simple, fondo de emergencia y un orden práctico para organizar deudas.'},
+          {i:'shield',h:'Protección familiar',p:'Protección de ingresos en palabras simples, conceptos de seguro de vida y documentos que la familia debe encontrar rápido.'},
+          {i:'compass',h:'El futuro',p:'Conceptos de jubilación, metas de la familia y planificación a largo plazo para tus hijos.'},
+          {i:'briefcase',h:'Negocio',p:'Separar el dinero personal y el de la empresa, flujo de caja del pequeño negocio y cuándo buscar ayuda profesional.'},
+          {i:'ladder',h:'Carrera',p:'Cómo funciona el sector de seguros en Estados Unidos, terminología esencial en inglés, currículum y entrevista.'}],
+  vid_h:'Videos', vid:'Los videos de nuestro canal de YouTube se reproducirán aquí mismo, dentro de cada lección.', vid_c:'Visitar el canal'},
+ workshops:{h:'Talleres y Comunidad', intro:'Talleres y aprendizaje en comunidad en inglés, español y portugués. Las fechas, los horarios y los detalles de inscripción se publican solo cuando están confirmados.',
+  empty_h:'Estamos preparando los próximos encuentros.', notify_h:'Recibe el aviso del próximo encuentro', empty:'Déjanos tu contacto para recibir el aviso.',
+  fmt_h:'Formatos', fmt:['Charlas','Talleres prácticos','Encuentros comunitarios','Círculos de conversación','Sesiones en línea']},
+ careers:{h:'Carreras', intro:'Explora caminos profesionales en seguros, servicios financieros, atención al cliente y educación financiera. Aprende el lenguaje del sector, entiende el licenciamiento en términos generales y prepárate para tu próximo paso con claridad. La Academy no garantiza empleo, licencia, certificación ni ingresos.',
+  s:[{i:'ladder',h:'Caminos',l:['Seguros','Servicios financieros','Atención al cliente','Educación financiera']},{i:'book',h:'Prepárate',l:['Terminología del sector en inglés','Licenciamiento en términos generales','Currículum y entrevista para principiantes']},{i:'mail',h:'Cuéntanos tu interés',form:'career'}]},
+ partners:{h:'Alianzas', intro:'Lleva educación financiera a tu comunidad. Iglesias, escuelas, bibliotecas, asociaciones y empresas pueden organizar un taller o una actividad de aprendizaje con Armor 3 Academy en inglés, español o portugués.',
+  s:[{i:'hands',h:'Cómo funciona',l:['Nos cuentas sobre tu comunidad, idioma y tema.','Nuestro equipo responde para alinear formato y fecha.','La actividad se realiza con contenido claro y educativo.']},{i:'mail',h:'Solicitud de alianza',form:'partner'}]},
+ faq:{h:'Preguntas frecuentes', intro:'Respuestas cortas y honestas.',
+  q:[['¿La Academy vende seguros?','No. La Academy es educativa. La información sobre seguros, cuando se solicita, se da por separado con un profesional licenciado.'],
+     ['¿Necesito comprar algo para participar?','Participar del contenido educativo no exige comprar ningún producto ni servicio. Las condiciones de cada actividad se informan al anunciarla.'],
+     ['¿En qué idiomas hay contenido?','Inglés, español y portugués, según la disponibilidad de cada contenido y actividad.'],
+     ['¿El contenido reemplaza a un profesional?','No. Es educación general. Una decisión financiera, legal o fiscal individual requiere un profesional habilitado.'],
+     ['¿Cómo llevo un taller a mi comunidad?','Completa el formulario de alianzas con tu ciudad, idioma y tema. El equipo responde para alinear formato y fecha.'],
+     ['¿Garantizan empleo, licencia o ingresos?','No. La Academy ayuda a entender los caminos y a prepararse. El empleo, la licencia, la certificación y los ingresos dependen de requisitos propios y de terceros.']]},
+ contact:{h:'Contacto', intro:'Escríbenos en el idioma que prefieras.'},
+ legalDraft:'Borrador para revisión legal. Aún no publicado.',
+ privacy:{h:'Política de privacidad', p:'Esta política se publicará después de la revisión de un abogado en Estados Unidos, con su fecha de vigencia. En resumen, la Academy recopila solo lo necesario para responderte, nunca vende datos y nunca pide números de documento, datos bancarios ni información de salud.'},
+ terms:{h:'Términos de uso', p:'Los términos de uso se publicarán después de la revisión legal, con su fecha de vigencia.'},
+ disclaimer:{h:'Aviso educativo', p:'Contenido educativo. Armor 3 Academy ofrece información general de educación financiera y desarrollo profesional. El contenido de este sitio no reemplaza la asesoría financiera, legal, fiscal o de seguros individualizada. La Academy no vende seguros. Si solicitas información sobre seguros, cualquier conversación comercial se realizará por separado con un profesional licenciado.'}
+},
+pt:{
+ nav:{about:'Sobre',programs:'Programas',learn:'Aprenda',workshops:'Workshops',careers:'Carreiras',partners:'Parcerias',contact:'Contato',faq:'Perguntas frequentes',privacy:'Privacidade',terms:'Termos de uso',disclaimer:'Aviso educacional',home:'Início'},
+ start:'Comece a aprender', bring:'Leve a Academy para a sua comunidade', scroll:'Role a tela', menu:'Menu', skip:'Ir para o conteúdo', next:'Continue em',
+ line:'Educação financeira e desenvolvimento profissional para famílias imigrantes e americanas.',
+ inst:'A Armor 3 Academy é uma iniciativa educacional. Conteúdo educacional. A Academy não vende seguros.',
+ fixed:'Conteúdo educacional. A Academy não vende seguros.',
+ foot:{explore:'Navegue',legal:'Legal',follow:'Acompanhe'},
+ form:{name:'Nome',contact:'E-mail ou telefone',lang:'Idioma preferido',langs:['Inglês','Espanhol','Português'],subject:'Assunto',msg:'Mensagem',city:'Cidade',state:'Estado',topic:'Tema de interesse',org:'Organização',resp:'Responsável',aud:'Público estimado',area:'Área de interesse',exp:'Experiência, em poucas palavras (opcional)',consent:'Concordo que a Armor 3 Academy use estas informações para responder a este pedido, conforme a Política de privacidade.',send:'Enviar',ok:'Só demonstração: este formulário será ligado antes do lançamento. Nada foi enviado.',done:'Obrigado. Recebemos a sua mensagem e vamos responder em breve.',err:'Não conseguimos enviar agora. Tente de novo em alguns minutos.',notify:'Quero ser avisado',topics:['Crédito e bancos','Orçamento familiar','Conceitos de proteção familiar','Conceitos de aposentadoria','Pequeno negócio','Carreiras']},
+ home:{kicker:'Armor 3 Academy',
+  text:'Educação financeira e desenvolvimento profissional para famílias imigrantes e americanas, em inglês, espanhol e português.',
+  support:'Entenda o sistema financeiro dos Estados Unidos com informação clara, workshops práticos e aprendizagem em comunidade.',
+  who_h:'Para quem é', who:'Para famílias que querem organizar a vida financeira, proteger quem amam e entender as regras do país onde vivem. Para profissionais que querem crescer. Para comunidades que aprendem melhor juntas e no próprio idioma.',
+  fr_h:'O que você encontra aqui', fr:['Aprenda com artigos e guias claros.','Participe de workshops e encontros comunitários.','Entenda conceitos de proteção familiar.','Organize o pequeno negócio.','Conheça caminhos de carreira em seguros e serviços financeiros.'], fr_cta:'Ver os programas',
+  how_h:'Como funciona', how:'Você lê, assiste, pergunta e pratica. Sem jargão desnecessário, sem promessa mágica e sem compromisso de compra. Conteúdo educacional para decisões mais conscientes.',
+  ws_h:'Workshops', ws:'Encontros online sobre organização financeira, proteção familiar, empreendedorismo e carreira. Datas e horários são publicados somente quando confirmados.', ws_cta:'Quero ser avisado',
+  pa_h:'Parcerias', pa:'Igrejas, escolas, bibliotecas, associações e empresas podem levar educação financeira para a sua comunidade com a Armor 3 Academy.',
+  fq_h:'Respostas rápidas', fq_all:'Todas as perguntas',
+  end_h:'Comece pelo tema que mais pesa hoje na sua casa.', end:'Um passo claro vale mais que dez promessas.'},
+ about:{h:'Sobre a Armor 3 Academy', intro:'A Armor 3 Academy ajuda famílias imigrantes e americanas a entender o sistema financeiro dos Estados Unidos com informação clara em inglês, espanhol e português. Nosso foco é educação financeira, conceitos de proteção familiar, desenvolvimento profissional e aprendizagem em comunidade por meio de conteúdo, workshops e parcerias. Nosso conteúdo é educacional. Ele não substitui aconselhamento financeiro, jurídico ou fiscal individualizado, e a Academy não vende seguros.',
+  s:[{i:'compass',h:'Nossa missão',p:'Ampliar o acesso ao conhecimento sobre proteção financeira, planejamento e desenvolvimento profissional, por meio de conteúdo, workshops, palestras e eventos comunitários.'},
+     {i:'people',h:'Em palavras simples',p:'País novo, sistema financeiro novo. Explicamos uma ideia por vez, com um exemplo do dia a dia antes da palavra técnica, para cada família decidir com calma.'},
+     {i:'shield',h:'O que valorizamos',l:['Clareza: frases curtas, uma ideia por vez.','Respeito: sensibilidade cultural, no seu idioma.','Transparência: sem oferta escondida, sem número inventado.','Comunidade: juntos, aprendemos melhor.']},
+     {i:'scale',h:'Educação continua sendo educação',p:'Quem aprende na Academy não assume compromisso de compra. Se um participante pedir informação sobre seguro, essa conversa acontece separadamente, com profissional licenciado, com transparência e consentimento.'},
+     {i:'globe',h:'Três idiomas',p:'Conteúdo e atendimento em inglês, espanhol e português. Nosso nome e nosso slogan ficam em inglês, como parte da nossa identidade.'}],
+  cta:'Seja parceiro'},
+ programs:{h:'Programas', intro:'As frentes educacionais da Academy. São áreas de aprendizagem, não produtos à venda.',
+  s:[{i:'book',h:'Aprenda',p:'Artigos, guias, glossários e checklists para entender crédito, orçamento, proteção familiar, aposentadoria em conceitos e prevenção a golpes.',c:'Ler na biblioteca',to:'learn'},
+     {i:'calendar',h:'Comunidade e Workshops',p:'Palestras, oficinas, encontros e rodas de conversa online, em inglês, espanhol e português.',c:'Ver próximos encontros',to:'workshops'},
+     {i:'shield',h:'Proteção Familiar',p:'Conceitos de reserva de emergência, proteção de renda, documentos importantes e perguntas melhores antes de qualquer decisão.',c:'Entender os conceitos',to:'learn'},
+     {i:'briefcase',h:'Laboratório de Negócios',p:'Organização financeira do pequeno negócio, separação entre pessoa e empresa, fluxo de caixa e preparação para conversar com contador ou advogado.',c:'Organizar o negócio',to:'learn'},
+     {i:'ladder',h:'Carreiras e Formação',p:'Caminhos para atuar em seguros, serviços financeiros, atendimento e educação financeira, com terminologia em inglês e preparo profissional.',c:'Conhecer os caminhos',to:'careers'},
+     {i:'library',h:'Biblioteca Digital',p:'Conteúdo organizado por tema, idioma e nível, para ler, salvar e compartilhar com a família.',c:'Explorar temas',to:'learn'}]},
+ learn:{h:'Aprenda', intro:'A biblioteca pública da Armor 3 Academy. Artigos e guias claros, organizados por tema, em inglês, espanhol e português.',
+  state:'Primeiros artigos em preparação', soon:'Em preparação', stateP:'Cada artigo é revisado antes de ser publicado. Os temas abaixo mostram o que a biblioteca vai cobrir.',
+  topics:[{i:'card',h:'Primeiros passos',p:'Crédito, conta bancária, cartão e como reconhecer golpes financeiros.'},
+          {i:'house',h:'Família e orçamento',p:'Orçamento familiar simples, reserva de emergência e uma ordem prática para organizar dívidas.'},
+          {i:'shield',h:'Proteção familiar',p:'Proteção de renda em linguagem simples, conceitos de seguro de vida e documentos que a família precisa encontrar rápido.'},
+          {i:'compass',h:'Futuro',p:'Aposentadoria em conceitos, metas da família e planejamento de longo prazo para os filhos.'},
+          {i:'briefcase',h:'Negócio',p:'Separar dinheiro pessoal e da empresa, fluxo de caixa do pequeno negócio e quando procurar ajuda profissional.'},
+          {i:'ladder',h:'Carreira',p:'Como funciona o setor de seguros nos Estados Unidos, terminologia essencial em inglês, currículo e entrevista.'}],
+  vid_h:'Vídeos', vid:'Os vídeos do nosso canal no YouTube vão tocar aqui mesmo, dentro de cada aula.', vid_c:'Visitar o canal'},
+ workshops:{h:'Workshops e Comunidade', intro:'Workshops e aprendizagem em comunidade em inglês, espanhol e português. Datas, horários e detalhes de inscrição são publicados somente quando confirmados.',
+  empty_h:'Estamos preparando os próximos encontros.', notify_h:'Receba o aviso do próximo encontro', empty:'Deixe seu contato para ser avisado.',
+  fmt_h:'Formatos', fmt:['Palestras','Oficinas','Encontros comunitários','Rodas de conversa','Encontros online']},
+ careers:{h:'Carreiras', intro:'Conheça caminhos profissionais em seguros, serviços financeiros, atendimento e educação financeira. Aprenda a linguagem do setor, entenda o licenciamento em termos gerais e prepare o próximo passo com clareza. A Academy não garante emprego, licença, certificação ou renda.',
+  s:[{i:'ladder',h:'Caminhos',l:['Seguros','Serviços financeiros','Atendimento','Educação financeira']},{i:'book',h:'Prepare-se',l:['Terminologia do setor em inglês','Licenciamento em termos gerais','Currículo e entrevista para quem está começando']},{i:'mail',h:'Conte seu interesse',form:'career'}]},
+ partners:{h:'Parcerias', intro:'Leve educação financeira para a sua comunidade. Igrejas, escolas, bibliotecas, associações e empresas podem organizar um workshop ou atividade de aprendizagem com a Armor 3 Academy em inglês, espanhol ou português.',
+  s:[{i:'hands',h:'Como funciona',l:['Você conta sobre a sua comunidade, o idioma e o tema.','Nossa equipe responde para alinhar formato e data.','A atividade acontece com conteúdo claro e educacional.']},{i:'mail',h:'Pedido de parceria',form:'partner'}]},
+ faq:{h:'Perguntas frequentes', intro:'Respostas curtas e honestas.',
+  q:[['A Academy vende seguro?','Não. A Academy é educacional. Atendimento sobre seguro, quando solicitado, acontece separadamente com profissional licenciado.'],
+     ['Preciso comprar algo para participar?','Participar do conteúdo educacional não obriga compra de produto ou serviço. Condições de cada atividade são informadas na divulgação da atividade.'],
+     ['Em quais idiomas há conteúdo?','Inglês, espanhol e português, conforme disponibilidade de cada conteúdo e atividade.'],
+     ['O conteúdo substitui um profissional?','Não. É educação geral. Decisão financeira, jurídica ou fiscal individual pede profissional habilitado.'],
+     ['Como levo um workshop para a minha comunidade?','Preencha o formulário de parcerias com cidade, idioma e tema. A equipe retorna para alinhar formato e data.'],
+     ['Vocês garantem emprego, licença ou renda?','Não. A Academy ajuda a entender caminhos e a se preparar. Emprego, licença, certificação e renda dependem de requisitos próprios e de terceiros.']]},
+ contact:{h:'Contato', intro:'Mande sua mensagem no idioma que preferir.'},
+ legalDraft:'Rascunho para revisão jurídica. Ainda não publicado.',
+ privacy:{h:'Política de privacidade', p:'Esta política será publicada depois da revisão de um advogado nos Estados Unidos, com data de vigência. Em resumo, a Academy coleta só o necessário para responder você, nunca vende dados e nunca pede número de documento, dado bancário ou informação de saúde.'},
+ terms:{h:'Termos de uso', p:'Os termos de uso serão publicados depois da revisão jurídica, com data de vigência.'},
+ disclaimer:{h:'Aviso educacional', p:'Conteúdo educacional. A Armor 3 Academy oferece informação geral de educação financeira e desenvolvimento profissional. O conteúdo deste site não substitui aconselhamento financeiro, jurídico, fiscal ou de seguros individualizado. A Academy não vende seguros. Se você solicitar informação sobre seguro, qualquer conversa comercial acontecerá separadamente, com profissional licenciado.'}
+}};
+var YT='https://www.youtube.com/@Armor3Academy', IG='https://www.instagram.com/armor3academy/';
+
+/* ---------- blog (Learn) ---------- */
+var UPD='2026-12-23';
+var BL={
+ en:{search:'Search the library',all:'All topics',read:'Read',upd:'Updated',draft:'Draft for review. Not published yet.',ex:'In practice',check:'Checklist',rel:'Keep learning',share:'Copy link',copied:'Link copied',back:'Back to the library',none:'No article found for this search.',min:'min read',src:'Where this comes from'},
+ es:{search:'Busca en la biblioteca',all:'Todos los temas',read:'Leer',upd:'Actualizado',draft:'Borrador para revisión. Aún no publicado.',ex:'En la práctica',check:'Lista de verificación',rel:'Sigue aprendiendo',share:'Copiar enlace',copied:'Enlace copiado',back:'Volver a la biblioteca',none:'Ningún artículo encontrado para esta búsqueda.',min:'min de lectura',src:'De dónde viene esta información'},
+ pt:{search:'Busque na biblioteca',all:'Todos os temas',read:'Ler',upd:'Atualizado em',draft:'Rascunho para revisão. Ainda não publicado.',ex:'Na prática',check:'Checklist',rel:'Continue aprendendo',share:'Copiar link',copied:'Link copiado',back:'Voltar para a biblioteca',none:'Nenhum artigo encontrado nesta busca.',min:'min de leitura',src:'De onde vem esta informação'}
+};
+var ART=[
+{id:'inheritance',topic:3,i:'scale',author:'diogo',upd:'2026-12-28',slug:{en:'inheritance-and-succession-life-insurance',es:'herencia-y-sucesion-seguro-de-vida',pt:'heranca-e-sucessao-seguro-de-vida'},
+ src:[['California Courts Self-Help: when formal probate may not be needed','https://selfhelp.courts.ca.gov/probate/simple-transfer']],
+ en:{t:'Inheritance and succession, each in its own box, and life insurance in both',s:'Inheritance and succession are two different things, and both matter. Inheritance is what you leave to the people you love. Succession is the path those assets travel until they reach whoever should receive them, with cost, time and rules. A well-planned family takes care of both boxes, and life insurance works in both.',
+  b:[['The inheritance box','Life insurance can indeed be thought of as inheritance, and one of the smartest ways to leave it. It is money set aside for the people you chose, available when the family needs it most, without depending on selling assets to turn them into cash. Leaving an inheritance through permanent life insurance usually costs much less than leaving the same amount in acquired assets: building one million in property takes one million in capital, plus purchase, upkeep and probate costs, while building a one million benefit in a policy takes premiums over time, a fraction of that capital, with protection in force from the start of the contract, under its terms.'],
+     ['The succession box','The path matters as much as the amount. In the United States, real estate, businesses and investments acquired over a lifetime may go through probate, a court process that varies from state to state, takes time, costs money and exposes the family at a time of grief. Until it ends, the family may lack cash for costs, debts and their standard of living. A permanent policy works by a different logic: as a rule, a benefit with a named beneficiary is paid directly to that person, outside probate, following state rules and the contract. It is the cash that protects succession and avoids rushing to sell property.'],
+     ['','For those who already have assets, insurance organizes succession and provides liquidity. For those still building, it creates the inheritance before the assets exist. One box does not cancel the other: an inheritance without planned succession can get stuck in probate, and a well-designed succession without cash can force the family to sell what you spent your life building.'],
+     ['','This does not replace a will, a trust or legal advice, and each U.S. state has its own rules. Life insurance is one piece of the plan, perhaps the most cost-efficient one, and it should work together with the others. The right question has two parts: how much do you want to leave, and by which path will it reach the people you love.'],
+     ['','At Armor 3 Academy, we teach this reasoning before any decision. Understand first, decide later, calmly and with the numbers on the table.']]},
+ es:{t:'Herencia y sucesión, cada una en su lugar, y el seguro de vida en las dos',s:'Herencia y sucesión son dos cosas diferentes, y las dos importan. La herencia es lo que dejas a quienes amas. La sucesión es el camino que ese patrimonio recorre hasta llegar a quien debe recibirlo, con costo, plazo y reglas. Una familia bien planificada cuida de las dos, y el seguro de vida se ocupa de ambas.',
+  b:[['El lugar de la herencia','El seguro de vida sí puede pensarse como herencia, y como una de las formas más inteligentes de dejarla. Es dinero destinado a quienes elegiste, disponible cuando la familia más lo necesita, sin depender de vender bienes para convertirlos en efectivo. Dejar herencia con un seguro de vida permanente suele costar mucho menos que dejar el mismo valor en bienes adquiridos: construir un millón en bienes exige un millón de capital, más compra, mantenimiento y sucesión, mientras que construir un beneficio de un millón en una póliza exige primas a lo largo del tiempo, una fracción de ese capital, con la protección vigente desde el inicio del contrato, en sus condiciones.'],
+     ['El lugar de la sucesión','El camino importa tanto como el valor. En Estados Unidos, inmuebles, empresas e inversiones adquiridos a lo largo de la vida pueden pasar por probate, un proceso judicial que varía de estado a estado, consume tiempo, cuesta dinero y expone a la familia en un momento de duelo. Mientras no termina, puede faltar liquidez para costos, deudas y nivel de vida. La póliza permanente funciona con otra lógica: por regla general, el beneficio con beneficiario designado se paga directamente a esa persona, fuera del probate, según las reglas del estado y del contrato. Es el efectivo que protege la sucesión y evita vender bienes con prisa.'],
+     ['','Para quien ya tiene patrimonio, el seguro organiza la sucesión y garantiza liquidez. Para quien todavía lo está construyendo, crea la herencia antes de que el patrimonio exista. Una cosa no anula la otra: una herencia sin sucesión planificada puede trabarse en el probate, y una sucesión bien diseñada sin efectivo puede obligar a la familia a vender lo que te llevó toda la vida construir.'],
+     ['','Esto no reemplaza un testamento, un trust ni la orientación jurídica, y cada estado tiene sus reglas. El seguro de vida es una pieza del plan, quizás la más eficiente en términos de costo, y debe conversar con las demás. La pregunta correcta es doble: cuánto quieres dejar, y por qué camino llegará a quienes amas.'],
+     ['','En Armor 3 Academy enseñamos este razonamiento antes de cualquier decisión. Entender primero, decidir después, con calma y con los números sobre la mesa.']]},
+ pt:{t:'Herança e sucessão, cada uma no seu quadrado, e o seguro de vida nos dois',s:'Herança e sucessão são duas coisas diferentes, e as duas importam. Herança é o que você deixa para quem ama. Sucessão é o caminho que esse patrimônio percorre até chegar a quem deve receber, com custo, prazo e regra. Família bem planejada cuida dos dois quadrados, e o seguro de vida trabalha nos dois.',
+  b:[['O quadrado da herança','Seguro de vida pode, sim, ser pensado como herança, e das mais inteligentes de deixar. É dinheiro destinado a quem você escolheu, disponível quando a família mais precisa, sem depender da venda de patrimônio para virar caixa. Deixar herança em seguro vitalício costuma sair muito mais barato do que deixar o mesmo valor em patrimônio adquirido: construir um milhão em bens exige um milhão de capital, mais aquisição, manutenção e inventário, enquanto construir um benefício de um milhão em apólice exige prêmios ao longo do tempo, uma fração desse capital, com a proteção valendo desde o início do contrato, nas condições dele.'],
+     ['O quadrado da sucessão','O caminho importa tanto quanto o valor. Nos Estados Unidos, imóvel, empresa e investimentos adquiridos ao longo da vida podem passar por inventário, o probate, processo judicial que varia de estado para estado, consome tempo, custa dinheiro e expõe a família num momento de luto. Enquanto não termina, pode faltar liquidez para custos, dívidas e padrão de vida. A apólice permanente funciona por outra lógica: em regra, benefício com beneficiário nomeado é pago diretamente a essa pessoa, fora do inventário, seguindo as regras do estado e do contrato. É o caixa que protege a sucessão e evita vender bem às pressas.'],
+     ['','Para quem já tem patrimônio, o seguro organiza a sucessão e garante liquidez. Para quem ainda está construindo, ele cria a herança antes do patrimônio existir. Um quadrado não mata o outro: herança sem sucessão planejada pode travar no inventário, e sucessão bem desenhada sem caixa pode obrigar a família a vender o que você levou a vida para construir.'],
+     ['','Isso não substitui testamento, trust ou orientação jurídica, e cada estado americano tem suas regras. Seguro de vida é uma peça do planejamento, talvez a mais eficiente em custo, e deve conversar com as outras. A pergunta certa é dupla: quanto você quer deixar, e por qual caminho isso chega a quem você ama.'],
+     ['','Na Armor 3 Academy, a gente ensina esse raciocínio antes de qualquer decisão. Entender primeiro, decidir depois, com calma e com números na mesa.']]}},
+{id:'newcountry',topic:2,i:'compass',author:'diogo',upd:'2026-12-28',slug:{en:'new-country-family-protection',es:'nuevo-pais-familia-protegida',pt:'novo-pais-familia-protegida'},src:[],
+ en:{t:'Building a life in another country without leaving your family unprotected',s:'Moving to another country is an act of courage. The family leaves behind its support network, language, credit history and, often, the financial protection it had built. In the first years, almost all the energy goes to work, housing, the children\'s school and documents. Protection usually gets left for later.',
+  b:[['','The problem is that the unexpected does not wait for the family to settle. A serious illness, an accident or the loss of the provider in the first years can undo, in months, a project that took years to take shape. And immigrant families face an extra challenge: far from their support network, every urgent decision costs more.'],
+     ['','Financial education, in this context, is not a luxury. It is the infrastructure of the new life. Understanding how income, emergency savings, debt, credit, income protection and succession work in the country where the family now lives is what separates those who only survive from those who build wealth safely.'],
+     ['Three questions to start','If the main income stopped today, how many months could the family get by? If a serious illness came, where would the money for treatment and household bills come from? If the provider were gone, who would take care of the children, and with what resources?'],
+     ['','Whoever answers these questions with numbers, and not with hope, has already taken the most important step. Financial protection does not start with a product. It starts with clarity about risks, priorities and timelines. The product, when it makes sense, comes later, chosen with understanding.'],
+     ['','That is the conversation Armor 3 Academy was born for: financial education for immigrant and American families, in clear language, so that each family decides with knowledge, and not with fear.']]},
+ es:{t:'Construir una vida en otro país sin dejar a la familia desprotegida',s:'Mudarse de país es un acto de valentía. La familia deja atrás su red de apoyo, su idioma, su historial de crédito y, muchas veces, la protección financiera que había construido. En los primeros años, casi toda la energía va al trabajo, la vivienda, la escuela de los hijos y los documentos. La protección suele quedar para después.',
+  b:[['','El problema es que lo imprevisto no espera a que la familia se estabilice. Una enfermedad grave, un accidente o la falta del proveedor en los primeros años puede deshacer, en meses, el proyecto que tardó años en nacer. Y la familia inmigrante tiene un agravante: lejos de su red de apoyo, cada decisión urgente cuesta más.'],
+     ['','La educación financiera, en este contexto, no es un lujo. Es la infraestructura de la nueva vida. Entender cómo funcionan los ingresos, el fondo de emergencia, las deudas, el crédito, la protección de ingresos y la sucesión en el país donde la familia vive ahora es lo que separa a quien solo sobrevive de quien construye patrimonio con seguridad.'],
+     ['Tres preguntas para empezar','Si el ingreso principal se detuviera hoy, ¿cuántos meses podría mantenerse la familia? Si llegara una enfermedad grave, ¿de dónde saldría el dinero para el tratamiento y las cuentas de la casa? Si faltara el proveedor, ¿quién cuidaría a los hijos y con qué recursos?'],
+     ['','Quien responde a estas preguntas con números, y no con esperanza, ya dio el paso más importante. La protección financiera no empieza con un producto. Empieza con claridad sobre riesgos, prioridades y plazos. El producto, cuando tenga sentido, viene después, elegido con entendimiento.'],
+     ['','Para esa conversación nació Armor 3 Academy: educación financiera para familias inmigrantes y estadounidenses, en lenguaje claro, para que cada familia decida con conocimiento, y no con miedo.']]},
+ pt:{t:'Construir vida em outro país sem deixar a família desprotegida',s:'Mudar de país é um ato de coragem. A família deixa para trás rede de apoio, idioma, histórico de crédito e, muitas vezes, a proteção financeira que tinha construído. Nos primeiros anos, quase toda a energia vai para trabalho, moradia, escola dos filhos e documentos. A proteção costuma ficar para depois.',
+  b:[['','O problema é que o imprevisto não espera a família se estabilizar. Uma doença grave, um acidente ou a falta do provedor nos primeiros anos pode desfazer, em meses, o projeto que levou anos para nascer. E família imigrante tem um agravante: longe da rede de apoio, cada decisão urgente custa mais caro.'],
+     ['','Educação financeira, nesse contexto, não é luxo. É infraestrutura da nova vida. Entender como funcionam renda, reserva de emergência, dívidas, crédito, proteção de renda e sucessão no país onde a família agora vive é o que separa quem só sobrevive de quem constrói patrimônio com segurança.'],
+     ['Três perguntas para começar','Se a renda principal parasse hoje, por quantos meses a família se manteria? Se uma doença grave chegasse, de onde sairia o dinheiro para tratamento e para as contas da casa? Se o provedor faltasse, quem cuidaria dos filhos e com que recursos?'],
+     ['','Quem responde a essas perguntas com números, e não com esperança, já deu o passo mais importante. Proteção financeira não começa com produto. Começa com clareza sobre riscos, prioridades e prazos. O produto, quando fizer sentido, vem depois, escolhido com entendimento.'],
+     ['','Foi para essa conversa que a Armor 3 Academy nasceu: educação financeira para famílias imigrantes e americanas, em linguagem clara, para que cada família decida com conhecimento, e não com medo.']]}},
+{id:'documents',topic:2,i:'shield',author:'diogo',upd:'2026-12-28',slug:{en:'family-documents-folder',es:'carpeta-de-documentos-familiares',pt:'pasta-de-documentos-da-familia'},
+ src:[['USA.gov: get copies of vital records and ID cards','https://www.usa.gov/request-documents'],['USA.gov: replace lost or stolen ID cards','https://www.usa.gov/replace-vital-documents'],['CFPB: help for surviving spouses','https://files.consumerfinance.gov/f/documents/cfpb_surviving-spouse_booklet.pdf']],
+ en:{t:'The documents your family should find fast',s:'In a hard moment, nobody should have to search every drawer. One organized folder, real or digital, saves time and stress for the people you love.',
+  b:[['Why one folder matters','When something happens, the family needs papers quickly: to talk to the bank, the insurance company, the school or the hospital. A single folder that everyone knows about turns a long search into a few minutes.'],
+     ['What goes inside','IDs and passports, birth and marriage certificates, Social Security cards, immigration documents, insurance policies with their phone numbers, a list of bank and retirement accounts with who the beneficiaries are, and any will or legal document you already have. Add a page with important contacts.'],
+     ['Your insurance agent, always at hand','Add the name, phone and email of your insurance agent, next to each policy number and the insurer\'s customer service phone. When something happens, a person who already knows your policies can guide the family on what to send and where. If you do not have an agent, keep at least the policy number and the insurer\'s phone.'],
+     ['Originals and copies','Keep originals in a safe place at home or in a safe deposit box. Keep scans in a protected digital folder. Passwords do not go on paper in this folder: use a password manager and tell a trusted person how to reach it.'],
+     ['Who knows where it is','Choose one or two people you trust and show them where the folder is and how to open it. A folder nobody can find does not help.'],
+     ['Review it once a year','Check the folder once a year and after big changes: a wedding, a new baby, a move or a new job. That is also the time to check that the beneficiaries on your accounts and policies are still the right people.'],
+     ['If a document is missing','USA.gov explains how to request copies of vital records and how to replace lost or stolen IDs, and points you to the right agency for each one.']],
+  x:'Ana and Carlos put everything in one blue folder and scanned each page. They told Ana\'s sister where it is. Months later, when Carlos needed surgery, Ana found the insurance card and the hospital forms in two minutes.',
+  c:['Pick one folder for the whole family.','Add IDs, certificates, Social Security cards and immigration documents.','Add insurance policies and a list of accounts and beneficiaries.','Write down your insurance agent\'s contact, each policy number and the insurer\'s phone.','Scan everything into a protected digital folder.','Tell one or two trusted people where it is.','Review it once a year and after big changes.']},
+ es:{t:'Los documentos que tu familia debe encontrar rápido',s:'En un momento difícil, nadie debería buscar en cada cajón. Una carpeta organizada, física o digital, ahorra tiempo y estrés a las personas que amas.',
+  b:[['Por qué una sola carpeta','Cuando algo pasa, la familia necesita papeles rápido: para hablar con el banco, la aseguradora, la escuela o el hospital. Una sola carpeta que todos conocen convierte una búsqueda larga en unos minutos.'],
+     ['Qué va adentro','Identificaciones y pasaportes, actas de nacimiento y de matrimonio, tarjetas de Seguro Social, documentos de inmigración, pólizas de seguro con sus teléfonos, una lista de cuentas bancarias y de retiro con quiénes son los beneficiarios, y el testamento o documento legal que ya tengas. Agrega una página con contactos importantes.'],
+     ['Tu agente de seguros, siempre a mano','Agrega el nombre, el teléfono y el correo de tu agente de seguros, junto al número de cada póliza y el teléfono de atención de la aseguradora. Cuando algo pasa, una persona que ya conoce tus pólizas puede orientar a la familia sobre qué enviar y a dónde. Si no tienes agente, guarda al menos el número de la póliza y el teléfono de la aseguradora.'],
+     ['Originales y copias','Guarda los originales en un lugar seguro en casa o en una caja de seguridad. Guarda los escaneos en una carpeta digital protegida. Las contraseñas no van en papel en esta carpeta: usa un administrador de contraseñas y dile a una persona de confianza cómo llegar a él.'],
+     ['Quién sabe dónde está','Elige una o dos personas de confianza y muéstrales dónde está la carpeta y cómo abrirla. Una carpeta que nadie encuentra no ayuda.'],
+     ['Revísala una vez al año','Revisa la carpeta una vez al año y después de cambios grandes: una boda, un bebé, una mudanza o un trabajo nuevo. También es el momento de confirmar que los beneficiarios de tus cuentas y pólizas siguen siendo las personas correctas.'],
+     ['Si falta un documento','USA.gov explica cómo pedir copias de registros vitales y cómo reemplazar identificaciones perdidas o robadas, y te indica la agencia correcta para cada una.']],
+  x:'Ana y Carlos pusieron todo en una carpeta azul y escanearon cada página. Le dijeron a la hermana de Ana dónde está. Meses después, cuando Carlos necesitó una cirugía, Ana encontró la tarjeta del seguro y los formularios del hospital en dos minutos.',
+  c:['Elige una sola carpeta para toda la familia.','Agrega identificaciones, actas, tarjetas de Seguro Social y documentos de inmigración.','Agrega las pólizas de seguro y una lista de cuentas y beneficiarios.','Anota el contacto de tu agente de seguros, el número de cada póliza y el teléfono de la aseguradora.','Escanea todo en una carpeta digital protegida.','Dile a una o dos personas de confianza dónde está.','Revísala una vez al año y después de cambios grandes.']},
+ pt:{t:'Os documentos que a sua família precisa achar rápido',s:'Num momento difícil, ninguém deveria revirar todas as gavetas. Uma pasta organizada, de papel ou digital, poupa tempo e estresse para quem você ama.',
+  b:[['Por que uma pasta só','Quando algo acontece, a família precisa dos papéis rápido: para falar com o banco, a seguradora, a escola ou o hospital. Uma pasta que todos conhecem transforma uma busca longa em poucos minutos.'],
+     ['O que vai dentro','Documentos de identidade e passaportes, certidões de nascimento e de casamento, cartões do Social Security, documentos de imigração, apólices de seguro com os telefones, uma lista das contas de banco e de aposentadoria com quem são os beneficiários, e o testamento ou documento legal que você já tiver. Inclua uma página com os contatos importantes.'],
+     ['Seu agente de seguros, sempre à mão','Inclua o nome, o telefone e o e-mail do seu agente de seguros, junto com o número de cada apólice e o telefone de atendimento da seguradora. Quando algo acontece, uma pessoa que já conhece as suas apólices orienta a família sobre o que mandar e para onde. Se você não tem agente, guarde pelo menos o número da apólice e o telefone da seguradora.'],
+     ['Originais e cópias','Guarde os originais num lugar seguro em casa ou num cofre de banco (safe deposit box). Guarde as digitalizações numa pasta digital protegida. Senha não vai no papel desta pasta: use um gerenciador de senhas e diga a uma pessoa de confiança como chegar até ele.'],
+     ['Quem sabe onde está','Escolha uma ou duas pessoas de confiança e mostre onde fica a pasta e como abrir. Pasta que ninguém acha não ajuda.'],
+     ['Revise uma vez por ano','Confira a pasta uma vez por ano e depois de mudanças grandes: casamento, filho, mudança de casa ou emprego novo. É também a hora de conferir se os beneficiários das suas contas e apólices continuam sendo as pessoas certas.'],
+     ['Se faltar um documento','O USA.gov explica como pedir cópias de certidões e como substituir documentos perdidos ou roubados, e indica o órgão certo para cada um.']],
+  x:'A Ana e o Carlos colocaram tudo numa pasta azul e digitalizaram cada página. Contaram para a irmã da Ana onde ela fica. Meses depois, quando o Carlos precisou de uma cirurgia, a Ana achou o cartão do seguro e os formulários do hospital em dois minutos.',
+  c:['Escolha uma pasta só para a família toda.','Inclua documentos de identidade, certidões, cartões do Social Security e documentos de imigração.','Inclua as apólices de seguro e uma lista de contas e beneficiários.','Anote o contato do seu agente de seguros, o número de cada apólice e o telefone da seguradora.','Digitalize tudo numa pasta digital protegida.','Conte para uma ou duas pessoas de confiança onde ela fica.','Revise uma vez por ano e depois de mudanças grandes.']}}
+,
+{id:'trilingual',topic:4,i:'globe',author:'ighor',upd:'2026-12-28',slug:{en:'technology-social-media-insurance-three-languages',es:'tecnologia-redes-sociales-seguros-tres-idiomas',pt:'tecnologia-redes-sociais-seguros-tres-idiomas'},
+ src:[['NAIC: Advertisements of Life Insurance and Annuities Model Regulation','https://content.naic.org/sites/default/files/model-law-570.pdf'],['FTC: Endorsement Guides, what people are asking','https://www.ftc.gov/business-guidance/resources/ftcs-endorsement-guides-what-people-are-asking'],['FCC: telemarketing and robocalls','https://www.fcc.gov/general/telemarketing-and-robocalls']],
+ en:{t:'Technology, automation and social media for a life insurance business, in three languages',s:'Families decide about protection in the language they think in. Here is how technology can help a life insurance business be present in English, Spanish and Portuguese without losing the human side.',
+  n:'This article is about marketing and technology. It is not legal, compliance or insurance advice.',
+  b:[['Start with the language of the family','Many families talk about money and protection in the language they speak at home. Being present in three languages is not translating word by word. It is explaining the same idea in the way each family understands it, with the same name, the same promise and the same care.'],
+     ['Trust comes before the first call','Before anyone calls, they look you up. A clear website and clear profiles answer the basic questions: who you are, what you do, what you do not do and how to reach you. Use real photos and real names. Never invent numbers, reviews or partners.'],
+     ['Automate the repetitive, keep the conversation human','Technology is great for scheduling, reminders, organizing contacts and writing first drafts of posts and translations. The conversation about a family\'s needs stays with a person. Artificial intelligence can write a draft, but a person who speaks the language reviews it before it goes out.'],
+     ['The rules come before the post','Insurance advertising is regulated by each state, and many states follow the NAIC model regulation on life insurance advertising. Testimonials and endorsements follow the FTC Endorsement Guides. Automated texts and calls need consent, under rules enforced by the FCC. When in doubt, ask whoever handles compliance before publishing.'],
+     ['A weekly routine that fits real life','Choose one educational topic a week. Write it once, adapt it to the other two languages, review it and schedule it. The questions people ask become next week\'s topics. Consistency builds more trust than volume.']],
+  x:'A professional chooses a topic on Monday: what a beneficiary is. She writes it in Portuguese, uses artificial intelligence to draft the Spanish and English versions, asks native speakers to review them, gets compliance approval and schedules the posts for the week. A question from a follower becomes the next topic.',
+  c:['Keep your name and message the same in all three languages.','Make sure your website says who you are, what you do and how to reach you.','Use real photos, real names and only numbers you can prove.','Let technology draft, and let a person review.','Check advertising, testimonial and messaging rules before publishing.','Publish one educational topic a week.']},
+ es:{t:'Tecnología, automatización y redes sociales para un negocio de seguros de vida, en tres idiomas',s:'Las familias deciden sobre su protección en el idioma en que piensan. Así la tecnología puede ayudar a un negocio de seguros de vida a estar presente en inglés, español y portugués sin perder el lado humano.',
+  n:'Este artículo trata de marketing y tecnología. No es asesoría legal, de cumplimiento ni de seguros.',
+  b:[['Empieza por el idioma de la familia','Muchas familias hablan de dinero y protección en el idioma que usan en casa. Estar presente en tres idiomas no es traducir palabra por palabra. Es explicar la misma idea de la forma en que cada familia la entiende, con el mismo nombre, la misma promesa y el mismo cuidado.'],
+     ['La confianza llega antes de la primera llamada','Antes de llamar, las personas te buscan. Un sitio claro y perfiles claros responden lo básico: quién eres, qué haces, qué no haces y cómo contactarte. Usa fotos reales y nombres reales. Nunca inventes números, reseñas ni aliados.'],
+     ['Automatiza lo repetitivo, mantén humana la conversación','La tecnología sirve muy bien para agendar, enviar recordatorios, organizar contactos y escribir los primeros borradores de publicaciones y traducciones. La conversación sobre las necesidades de una familia queda con una persona. La inteligencia artificial puede escribir un borrador, pero alguien que habla el idioma lo revisa antes de publicarlo.'],
+     ['Las reglas vienen antes de la publicación','La publicidad de seguros está regulada por cada estado, y muchos estados siguen el modelo de regulación de la NAIC sobre publicidad de seguros de vida. Los testimonios y recomendaciones siguen las guías de la FTC. Los mensajes y llamadas automáticas necesitan consentimiento, según reglas que aplica la FCC. Si hay dudas, consulta a quien se encarga del cumplimiento antes de publicar.'],
+     ['Una rutina semanal que cabe en la vida real','Elige un tema educativo por semana. Escríbelo una vez, adáptalo a los otros dos idiomas, revísalo y prográmalo. Las preguntas que llegan se convierten en los temas de la semana siguiente. La constancia genera más confianza que la cantidad.']],
+  x:'Una profesional elige un tema el lunes: qué es un beneficiario. Lo escribe en portugués, usa inteligencia artificial para preparar las versiones en español e inglés, pide a hablantes nativos que las revisen, obtiene la aprobación de cumplimiento y programa las publicaciones de la semana. La pregunta de una seguidora se convierte en el próximo tema.',
+  c:['Mantén tu nombre y tu mensaje iguales en los tres idiomas.','Asegúrate de que tu sitio diga quién eres, qué haces y cómo contactarte.','Usa fotos reales, nombres reales y solo números que puedas comprobar.','Deja que la tecnología haga el borrador y que una persona lo revise.','Revisa las reglas de publicidad, testimonios y mensajes antes de publicar.','Publica un tema educativo por semana.']},
+ pt:{t:'Tecnologia, automação e redes sociais para um negócio de seguro de vida, em três idiomas',s:'As famílias decidem sobre proteção no idioma em que pensam. Veja como a tecnologia ajuda um negócio de seguro de vida a estar presente em inglês, espanhol e português sem perder o lado humano.',
+  n:'Este artigo fala de marketing e tecnologia. Não é orientação jurídica, de compliance ou de seguros.',
+  b:[['Comece pelo idioma da família','Muitas famílias falam de dinheiro e proteção no idioma que usam em casa. Estar presente em três idiomas não é traduzir palavra por palavra. É explicar a mesma ideia do jeito que cada família entende, com o mesmo nome, a mesma promessa e o mesmo cuidado.'],
+     ['A confiança vem antes da primeira ligação','Antes de ligar, as pessoas procuram você. Um site claro e perfis claros respondem o básico: quem você é, o que faz, o que não faz e como falar com você. Use fotos reais e nomes reais. Nunca invente números, avaliações ou parceiros.'],
+     ['Automatize o repetitivo, mantenha a conversa humana','A tecnologia é ótima para agendar, mandar lembretes, organizar contatos e escrever os primeiros rascunhos de posts e traduções. A conversa sobre as necessidades de uma família fica com uma pessoa. A inteligência artificial pode escrever o rascunho, mas alguém que fala o idioma revisa antes de publicar.'],
+     ['As regras vêm antes do post','A publicidade de seguros é regulada por cada estado, e muitos estados seguem o modelo de regulamento da NAIC sobre publicidade de seguro de vida. Depoimentos e recomendações seguem os guias da FTC. Mensagens e ligações automáticas precisam de consentimento, por regras que a FCC aplica. Na dúvida, consulte quem cuida do compliance antes de publicar.'],
+     ['Uma rotina semanal que cabe na vida real','Escolha um tema educativo por semana. Escreva uma vez, adapte para os outros dois idiomas, revise e agende. As perguntas que chegam viram os temas da semana seguinte. Constância gera mais confiança que volume.']],
+  x:'Uma profissional escolhe um tema na segunda-feira: o que é um beneficiário. Ela escreve em português, usa inteligência artificial para preparar as versões em espanhol e inglês, pede a falantes nativos que revisem, recebe a aprovação do compliance e agenda os posts da semana. A pergunta de uma seguidora vira o próximo tema.',
+  c:['Mantenha o seu nome e a sua mensagem iguais nos três idiomas.','Garanta que o seu site diga quem você é, o que faz e como falar com você.','Use fotos reais, nomes reais e só números que você consegue provar.','Deixe a tecnologia fazer o rascunho e uma pessoa revisar.','Confira as regras de publicidade, depoimentos e mensagens antes de publicar.','Publique um tema educativo por semana.']}}
+,
+{id:'credit',topic:0,i:'card',author:'henrique',slug:{en:'how-credit-works',es:'como-funciona-el-credito',pt:'como-funciona-o-credito'},
+ src:[['myFICO: what is in your credit score','https://www.myfico.com/credit-education/whats-in-your-credit-score'],['AnnualCreditReport.com','https://www.annualcreditreport.com/']],
+ en:{t:'How does credit work in the United States?',s:'Your credit history follows you to rent a home, buy a car and even get some jobs. Here is how it is measured and how to start from zero.',
+  b:[['The credit score','It is a number, usually from 300 to 850 in the FICO model, that tells lenders how you have handled credit. The higher it is, the easier and cheaper it tends to be to borrow.'],
+     ['What weighs the most','According to FICO, paying on time is about 35% of the score and how much of your limit you use is about 30%. Then come the age of your history, new credit and the mix of accounts.'],
+     ['Starting with no history','Many newcomers begin with a secured card: you leave a deposit and it becomes your limit. Use a small part of it and pay the full bill every month.'],
+     ['Check your report','Three bureaus keep your history: Equifax, Experian and TransUnion. You can see your reports for free at AnnualCreditReport.com, the official site.']],
+  x:'Maria opened a secured card with a 500 dollar limit. She uses it only for groceries, keeps the balance under 150 dollars and pays it in full every month. In a few months she has a history to show.',
+  c:['Set up automatic payment so you never miss a due date.','Use a small part of your limit.','Check your three reports at least once a year.','Never share card numbers by phone or message.']},
+ es:{t:'¿Cómo funciona el crédito en Estados Unidos?',s:'Tu historial de crédito te acompaña para alquilar una casa, comprar un auto e incluso conseguir algunos empleos. Así se mide y así se empieza desde cero.',
+  b:[['El puntaje de crédito','Es un número, normalmente de 300 a 850 en el modelo FICO, que muestra a los prestamistas cómo has manejado el crédito. Cuanto más alto, más fácil y barato suele ser pedir prestado.'],
+     ['Lo que más pesa','Según FICO, pagar a tiempo es cerca del 35% del puntaje y cuánto usas de tu límite es cerca del 30%. Después vienen la antigüedad del historial, el crédito nuevo y la mezcla de cuentas.'],
+     ['Empezar sin historial','Muchos recién llegados empiezan con una tarjeta asegurada: dejas un depósito y ese depósito es tu límite. Usa una parte pequeña y paga la factura completa cada mes.'],
+     ['Revisa tu reporte','Tres agencias guardan tu historial: Equifax, Experian y TransUnion. Puedes ver tus reportes gratis en AnnualCreditReport.com, el sitio oficial.']],
+  x:'María abrió una tarjeta asegurada con un límite de 500 dólares. La usa solo para el supermercado, mantiene el saldo por debajo de 150 dólares y paga todo cada mes. En pocos meses ya tiene historial para mostrar.',
+  c:['Activa el pago automático para no perder ninguna fecha.','Usa una parte pequeña de tu límite.','Revisa tus tres reportes al menos una vez al año.','Nunca compartas números de tarjeta por teléfono o mensaje.']},
+ pt:{t:'Como funciona o crédito nos Estados Unidos?',s:'Seu histórico de crédito acompanha você para alugar casa, comprar carro e até conseguir alguns empregos. Veja como ele é medido e como começar do zero.',
+  b:[['O credit score','É uma nota, normalmente de 300 a 850 no modelo FICO, que mostra aos credores como você usou o crédito até hoje. Quanto mais alta, mais fácil e mais barato costuma ser pegar dinheiro emprestado.'],
+     ['O que mais pesa','Segundo a FICO, pagar em dia é cerca de 35% da nota, e quanto você usa do seu limite é cerca de 30%. Depois vêm o tempo de histórico, o crédito novo e a mistura de contas.'],
+     ['Começar sem histórico','Muita gente que acabou de chegar começa com um cartão garantido (secured card): você deixa um depósito, e ele vira o seu limite. Use uma parte pequena e pague a fatura inteira todo mês.'],
+     ['Confira seu relatório','Três agências guardam o seu histórico: Equifax, Experian e TransUnion. Você vê os seus relatórios de graça no AnnualCreditReport.com, o site oficial.']],
+  x:'A Maria abriu um cartão garantido com limite de 500 dólares. Ela usa só no mercado, deixa o saldo abaixo de 150 dólares e paga a fatura inteira todo mês. Em poucos meses, já tem histórico para mostrar.',
+  c:['Ative o pagamento automático para não perder nenhum vencimento.','Use uma parte pequena do seu limite.','Confira os seus três relatórios pelo menos uma vez por ano.','Nunca passe número de cartão por telefone ou mensagem.']}},
+{id:'emergency',topic:1,i:'house',author:'diogo',slug:{en:'emergency-fund',es:'fondo-de-emergencia',pt:'reserva-de-emergencia'},
+ src:[['FDIC: deposit insurance','https://www.fdic.gov/resources/deposit-insurance']],
+ en:{t:'Emergency fund: where do I start?',s:'A car repair or a month without work should not turn into debt. An emergency fund is money set aside only for that.',
+  b:[['What it is for','It covers what you did not plan: a medical bill, a broken car, a gap between jobs. It is not for trips or shopping.'],
+     ['How much to save','A common guide is three to six months of essential expenses: rent, food, transportation and bills. If that sounds far away, start with one month. A first goal you can reach is worth more than a big one you give up on.'],
+     ['Where to keep it','In a separate savings account, easy to reach but out of your daily card. In banks insured by the FDIC, deposits are protected up to 250,000 dollars per depositor, per bank, per ownership category.']],
+  x:'A family spends 3,000 dollars a month on essentials. Their first goal is one month: 3,000 dollars. Saving 150 dollars every paycheck, every two weeks, they get there in about 10 months.',
+  c:['Add up your essential monthly expenses.','Choose a first goal of one month.','Open a separate savings account.','Set an automatic transfer on payday.','Use it only for real emergencies, then refill it.']},
+ es:{t:'Fondo de emergencia: ¿por dónde empiezo?',s:'Un arreglo del auto o un mes sin trabajo no debería convertirse en deuda. El fondo de emergencia es dinero guardado solo para eso.',
+  b:[['Para qué sirve','Cubre lo que no planeaste: una cuenta médica, un auto averiado, un tiempo entre empleos. No es para viajes ni compras.'],
+     ['Cuánto ahorrar','Una guía común es de tres a seis meses de gastos esenciales: alquiler, comida, transporte y cuentas. Si te parece lejos, empieza con un mes. Una primera meta alcanzable vale más que una meta grande que abandonas.'],
+     ['Dónde guardarlo','En una cuenta de ahorros separada, fácil de usar pero fuera de tu tarjeta del día a día. En bancos asegurados por la FDIC, los depósitos están protegidos hasta 250,000 dólares por depositante, por banco y por categoría de titularidad.']],
+  x:'Una familia gasta 3,000 dólares al mes en lo esencial. Su primera meta es un mes: 3,000 dólares. Ahorrando 150 dólares en cada pago, cada dos semanas, llegan en unos 10 meses.',
+  c:['Suma tus gastos esenciales del mes.','Elige una primera meta de un mes.','Abre una cuenta de ahorros separada.','Programa una transferencia automática el día de pago.','Úsalo solo en emergencias reales y después vuelve a llenarlo.']},
+ pt:{t:'Reserva de emergência: por onde começar?',s:'Um conserto no carro ou um mês sem trabalho não deveria virar dívida. A reserva de emergência é um dinheiro guardado só para isso.',
+  b:[['Para que serve','Ela cobre o que você não planejou: uma conta médica, o carro quebrado, um tempo entre um emprego e outro. Não é para viagem nem para compras.'],
+     ['Quanto guardar','Uma referência comum é de três a seis meses dos gastos essenciais: aluguel, comida, transporte e contas. Se parecer longe, comece com um mês. Uma primeira meta que dá para alcançar vale mais que uma meta grande que você abandona.'],
+     ['Onde guardar','Numa conta poupança separada (savings account), fácil de acessar, mas fora do cartão do dia a dia. Em bancos segurados pelo FDIC, os depósitos ficam protegidos até 250 mil dólares por depositante, por banco e por categoria de titularidade.']],
+  x:'Uma família gasta 3 mil dólares por mês com o essencial. A primeira meta é um mês: 3 mil dólares. Guardando 150 dólares a cada pagamento, de duas em duas semanas, ela chega lá em cerca de 10 meses.',
+  c:['Some os gastos essenciais do mês.','Escolha uma primeira meta de um mês.','Abra uma conta poupança separada.','Programe uma transferência automática no dia do pagamento.','Use só em emergência de verdade, e depois reponha.']}},
+{id:'scams',topic:0,i:'shield',author:'henrique',slug:{en:'recognize-financial-scams',es:'reconocer-fraudes-financieros',pt:'como-reconhecer-golpes'},
+ src:[['FTC: ReportFraud.ftc.gov','https://reportfraud.ftc.gov/'],['IRS: recognize tax scams','https://www.irs.gov/newsroom/tax-scams-consumer-alerts'],['USCIS: avoid scams','https://www.uscis.gov/scams-fraud-and-misconduct/avoid-scams']],
+ en:{t:'How to recognize a financial scam',s:'Scammers use urgency and fear, and they often target people who are still learning how things work in a new country. A few signs give them away.',
+  b:[['The signs','They rush you, ask you to pay with gift cards, wire transfers or cryptocurrency, ask for your Social Security number or bank details, or threaten arrest or deportation.'],
+     ['Government does not work like that','The IRS usually contacts people first by mail and does not demand payment with gift cards. Immigration agencies do not call asking for money over the phone.'],
+     ['The notario trap','In the United States, a notary public is not a lawyer. Only attorneys and accredited representatives can give immigration legal advice. USCIS warns about this scam.'],
+     ['If it happened','Stop paying, write down everything, call your bank and report it at ReportFraud.ftc.gov.']],
+  x:'José got a call from someone who said he was from immigration. He said José owed a fine and had to pay today with gift cards. José hung up, called the official number on the agency website and confirmed it was a scam.',
+  c:['Hang up and call back using the official number.','Never pay with gift cards.','Never share your Social Security number by phone.','Talk to someone you trust before paying anything urgent.','Report it at ReportFraud.ftc.gov.']},
+ es:{t:'Cómo reconocer un fraude financiero',s:'Los estafadores usan la prisa y el miedo, y muchas veces buscan a personas que todavía están aprendiendo cómo funciona un país nuevo. Algunas señales los delatan.',
+  b:[['Las señales','Te apuran, piden pago con tarjetas de regalo, transferencias o criptomonedas, piden tu número de Seguro Social o datos bancarios, o amenazan con arresto o deportación.'],
+     ['El gobierno no funciona así','El IRS normalmente se comunica primero por correo y no exige pagos con tarjetas de regalo. Las agencias de inmigración no llaman para pedir dinero por teléfono.'],
+     ['La trampa del notario','En Estados Unidos, un notario público no es abogado. Solo los abogados y los representantes acreditados pueden dar asesoría legal de inmigración. USCIS advierte sobre este fraude.'],
+     ['Si ya pasó','Deja de pagar, anota todo, llama a tu banco y repórtalo en ReportFraud.ftc.gov.']],
+  x:'José recibió una llamada de alguien que decía ser de inmigración. Le dijo que debía una multa y que tenía que pagar hoy con tarjetas de regalo. José colgó, llamó al número oficial del sitio de la agencia y confirmó que era un fraude.',
+  c:['Cuelga y vuelve a llamar al número oficial.','Nunca pagues con tarjetas de regalo.','Nunca compartas tu número de Seguro Social por teléfono.','Habla con alguien de confianza antes de pagar algo urgente.','Repórtalo en ReportFraud.ftc.gov.']},
+ pt:{t:'Como reconhecer um golpe financeiro',s:'O golpista usa pressa e medo, e muitas vezes procura quem ainda está aprendendo como as coisas funcionam num país novo. Alguns sinais entregam o golpe.',
+  b:[['Os sinais','Ele apressa você, pede pagamento em gift card, transferência ou criptomoeda, pede o seu Social Security ou dados do banco, ou ameaça com prisão ou deportação.'],
+     ['O governo não age assim','O IRS costuma fazer o primeiro contato por carta e não cobra pagamento em gift card. Órgãos de imigração não ligam pedindo dinheiro por telefone.'],
+     ['A armadilha do notário','Nos Estados Unidos, o notary public não é advogado. Só advogados e representantes credenciados podem dar orientação jurídica de imigração. O USCIS alerta para esse golpe.'],
+     ['Se já aconteceu','Pare de pagar, anote tudo, ligue para o seu banco e denuncie em ReportFraud.ftc.gov.']],
+  x:'O José recebeu uma ligação de alguém que dizia ser da imigração. A pessoa disse que ele devia uma multa e precisava pagar hoje, em gift card. O José desligou, ligou para o número oficial do site do órgão e confirmou que era golpe.',
+  c:['Desligue e ligue de volta para o número oficial.','Nunca pague com gift card.','Nunca passe o seu Social Security por telefone.','Converse com alguém de confiança antes de pagar algo urgente.','Denuncie em ReportFraud.ftc.gov.']}}
+];
+var PIMG='/assets/people/';
+var PL={
+ en:{h:'People behind the Academy',p:'The people who build Armor 3 Academy, with real names and real photos.',see:'See profile',by:'By',about:'About the author',contrib:'Contribution',spec:'Specialty',ach:'Highlights',base:'Based in',links:'Find me',arts:'Articles',back:'Back to About',draft:'Draft profile for review. Not published yet.'},
+ es:{h:'Las personas detrás de la Academy',p:'Quienes construyen Armor 3 Academy, con nombres reales y fotos reales.',see:'Ver perfil',by:'Por',about:'Sobre el autor',contrib:'Contribución',spec:'Especialidad',ach:'Destacados',base:'Desde',links:'Encuéntrame',arts:'Artículos',back:'Volver a Sobre nosotros',draft:'Perfil en borrador para revisión. Aún no publicado.'},
+ pt:{h:'As pessoas por trás da Academy',p:'Quem constrói a Armor 3 Academy, com nomes reais e fotos reais.',see:'Ver perfil',by:'Por',about:'Sobre o autor',contrib:'Contribuição',spec:'Especialidade',ach:'Destaques',base:'Base',links:'Onde me encontrar',arts:'Artigos',back:'Voltar para Sobre',draft:'Perfil em rascunho para revisão. Ainda não publicado.'}
+};
+var PEOPLE={
+ diogo:{slug:'diogo-fava',name:'Diogo Fava',img:PIMG+'diogo-fava-portrait.jpg',av:PIMG+'diogo-fava-avatar.jpg',links:[],
+  en:{role:'Founder of Armor 3 Academy',org:'Founder of Armor 3 Risk & Insurance Partners LLC',
+   bio:'Diogo Fava has worked with life insurance and family financial protection since 2015. Along the way, he built his authority serving families in decisions about protection, succession and legacy, always with a simple conviction: a protected family is a family that can plan its future without fear of the unexpected.',
+   more:'An entrepreneur at heart, Diogo founded and sold technology companies in Brazil before turning his energy to financial protection. That mix of business vision and experience with families shaped Armor 3 Academy, a financial education initiative created to help immigrant and American families understand protection, wealth and legacy in clear language, without jargon and without sales pressure.',
+   contrib:'At the Academy, Diogo leads content curation and the building of a community that learns before it decides. Because knowledge protects, and opportunity transforms.',
+   spec:'Life insurance and family financial protection: protection, succession and legacy.',
+   ach:['Has worked with life insurance and family financial protection since 2015.','Founded and sold technology companies in Brazil.','Founded Armor 3 Academy and Armor 3 Risk & Insurance Partners LLC.']},
+  es:{role:'Fundador de Armor 3 Academy',org:'Fundador de Armor 3 Risk & Insurance Partners LLC',
+   bio:'Diogo Fava trabaja con seguros de vida y protección financiera de familias desde 2015. A lo largo de ese camino, construyó su autoridad atendiendo a familias en decisiones de protección, sucesión y legado, siempre con una convicción simple: una familia protegida es una familia que puede planear el futuro sin miedo a lo imprevisto.',
+   more:'Emprendedor por vocación, Diogo fundó y vendió empresas de tecnología en Brasil antes de dedicar su energía a la protección financiera. Esa combinación de visión de negocio y experiencia con familias dio forma a Armor 3 Academy, una iniciativa de educación financiera creada para ayudar a familias inmigrantes y estadounidenses a entender protección, patrimonio y legado con lenguaje claro, sin jerga y sin presión de venta.',
+   contrib:'En la Academy, Diogo lidera la curaduría de contenido y la formación de una comunidad que aprende antes de decidir. Porque el conocimiento protege, y la oportunidad transforma.',
+   spec:'Seguro de vida y protección financiera de familias: protección, sucesión y legado.',
+   ach:['Trabaja con seguros de vida y protección financiera de familias desde 2015.','Fundó y vendió empresas de tecnología en Brasil.','Fundó Armor 3 Academy y Armor 3 Risk & Insurance Partners LLC.']},
+  pt:{role:'Founder da Armor 3 Academy',org:'Founder da Armor 3 Risk & Insurance Partners LLC',
+   bio:'Diogo Fava atua com seguro de vida e proteção financeira de famílias desde 2015. Ao longo dessa trajetória, construiu sua autoridade atendendo famílias em decisões de proteção, sucessão e legado, sempre com uma convicção simples: família protegida é família que pode planejar o futuro sem medo do imprevisto.',
+   more:'Empreendedor por vocação, Diogo fundou e vendeu empresas de tecnologia no Brasil antes de voltar sua energia para a proteção financeira. Essa combinação de visão de negócio e experiência com famílias moldou a Armor 3 Academy, iniciativa de educação financeira criada para ajudar famílias imigrantes e americanas a entender proteção, patrimônio e legado com linguagem clara, sem jargão e sem pressão de venda.',
+   contrib:'Na Academy, Diogo lidera a curadoria de conteúdo e a formação de uma comunidade que aprende antes de decidir. Porque conhecimento protege, e oportunidade transforma.',
+   spec:'Seguro de vida e proteção financeira de famílias: proteção, sucessão e legado.',
+   ach:['Atua com seguro de vida e proteção financeira de famílias desde 2015.','Fundou e vendeu empresas de tecnologia no Brasil.','Fundou a Armor 3 Academy e a Armor 3 Risk & Insurance Partners LLC.']}},
+ ighor:{slug:'ighor-miranda',name:'Ighor Miranda',img:PIMG+'ighor-miranda-portrait.jpg',av:PIMG+'ighor-miranda-avatar.jpg',
+  links:[['LinkedIn','https://www.linkedin.com/in/ighor-miranda-30789a9b'],['Instagram @o.ighormiranda','https://www.instagram.com/o.ighormiranda/']],
+  en:{role:'Marketing, visual identity and website',org:'CEO of Liga do Marketing',city:'Niterói, Rio de Janeiro, Brazil',
+   bio:'Ighor has led Liga do Marketing, a marketing company, for more than five years, and has worked with artificial intelligence for three. He takes care of the marketing, the visual identity and the website of Armor 3 Academy.',
+   contrib:'Designs and builds the Academy website and visual identity, and helps the Academy publish clear content in English, Spanish and Portuguese.',
+   spec:'Putting artificial intelligence agents to work on a company\'s marketing, with people in charge.',
+   ach:['Built the artificial intelligence of a company specialized in insurance in Brazil.','Founded Liga do Marketing in 2021.','Designed and built the Armor 3 Academy and Armor 3 Risk & Insurance websites.']},
+  es:{role:'Marketing, identidad visual y sitio web',org:'CEO de Liga do Marketing',city:'Niterói, Río de Janeiro, Brasil',
+   bio:'Ighor dirige Liga do Marketing, una empresa de marketing, desde hace más de cinco años, y trabaja con inteligencia artificial desde hace tres. Se encarga del marketing, la identidad visual y el sitio web de Armor 3 Academy.',
+   contrib:'Diseña y construye el sitio y la identidad visual de la Academy, y la ayuda a publicar contenido claro en inglés, español y portugués.',
+   spec:'Poner agentes de inteligencia artificial a trabajar en el marketing de una empresa, con personas al mando.',
+   ach:['Creó la inteligencia artificial de una empresa especializada en seguros en Brasil.','Fundó Liga do Marketing en 2021.','Diseñó y construyó los sitios de Armor 3 Academy y Armor 3 Risk & Insurance.']},
+  pt:{role:'Marketing, identidade visual e site',org:'CEO da Liga do Marketing',city:'Niterói, Rio de Janeiro, Brasil',
+   bio:'Ighor está à frente da Liga do Marketing, uma empresa de marketing, há mais de cinco anos, e trabalha com inteligência artificial há três. Ele cuida do marketing, da identidade visual e do site da Armor 3 Academy.',
+   contrib:'Desenha e constrói o site e a identidade visual da Academy, e ajuda a Academy a publicar conteúdo claro em inglês, espanhol e português.',
+   spec:'Colocar agentes de inteligência artificial para trabalhar no marketing de uma empresa, com pessoas no comando.',
+   ach:['Criou a inteligência artificial de uma empresa especialista em seguros no Brasil.','Fundou a Liga do Marketing em 2021.','Desenhou e construiu os sites da Armor 3 Academy e da Armor 3 Risk & Insurance.']}}
+};
+PEOPLE.henrique={slug:'henrique-bons',name:'Henrique Bons',pending:1,links:[],en:{role:'Author profile in preparation'},es:{role:'Perfil del autor en preparación'},pt:{role:'Perfil do autor em preparação'}};
+function ini(p){return p.name.split(' ').map(function(w){return w[0]}).join('')}
+function personBySlug(s){for(var k in PEOPLE)if(PEOPLE[k].slug===s&&!PEOPLE[k].pending)return PEOPLE[k];return null}
+function personHref(p,l){return href('about',l)+p.slug+'/'}
+function peopleBlock(l){var b=PL[l];return '<h2>'+esc(b.h)+'</h2><p>'+esc(b.p)+'</p><div class="pgrid">'+Object.keys(PEOPLE).filter(function(k){return !PEOPLE[k].pending}).map(function(k){var p=PEOPLE[k],x=p[l];return '<a class="pcard" href="'+personHref(p,l)+'"><img src="'+p.av+'" alt="" width="72" height="72" loading="lazy"><span><b>'+esc(p.name)+'</b><br>'+esc(x.role)+'<br><small>'+esc(b.see)+' &rarr;</small></span></a>'}).join('')+'</div>'}
+function personPage(l,p){var b=PL[l],x=p[l];var mine=ART.filter(function(a){return a.author&&PEOPLE[a.author]===p});
+ return '<article class="art person"><a class="backl" href="'+href('about',l)+'">&larr; '+esc(b.back)+'</a><p class="meta"><span class="draft">'+esc(b.draft)+'</span></p>'
+ +'<div class="phead"><img src="'+p.img+'" alt="'+esc(p.name)+'" width="600" height="900" fetchpriority="high"><div><h1>'+esc(p.name)+'</h1><p class="sum">'+esc(x.role)+'<br><small>'+esc(x.org)+'</small></p>'+(x.city?'<p class="pbase">'+esc(b.base)+': '+esc(x.city)+'</p>':'')+'</div></div>'
+ +'<p>'+esc(x.bio)+'</p>'+(x.more?'<p>'+esc(x.more)+'</p>':'')+'<h2>'+esc(b.contrib)+'</h2><p>'+esc(x.contrib)+'</p><h2>'+esc(b.spec)+'</h2><p>'+esc(x.spec)+'</p><h2>'+esc(b.ach)+'</h2><ul class="chk dot">'+x.ach.map(function(c){return '<li>'+esc(c)+'</li>'}).join('')+'</ul>'
+ +(mine.length?'<h2>'+esc(b.arts)+'</h2><ul class="rel">'+mine.map(function(a){return '<li><a href="'+artHref(a,l)+'">'+esc(a[l].t)+'</a></li>'}).join('')+'</ul>':'')
+ +(p.links.length?'<h2>'+esc(b.links)+'</h2><ul class="rel">'+p.links.map(function(k){return '<li><a href="'+k[1]+'" target="_blank" rel="noopener">'+esc(k[0])+'</a></li>'}).join('')+'</ul>':'')+'</article>'}
+function byline(l,a){if(!a.author)return '';var p=PEOPLE[a.author],x=p[l];if(p.pending)return '<p class="byline"><span class="ini" aria-hidden="true">'+ini(p)+'</span><span>'+esc(PL[l].by)+' <b>'+esc(p.name)+'</b><br><small>'+esc(x.role)+'</small></span></p>';return '<a class="byline" href="'+personHref(p,l)+'"><img src="'+p.av+'" alt="" width="44" height="44"><span>'+esc(PL[l].by)+' <b>'+esc(p.name)+'</b><br><small>'+esc(x.role)+'</small></span></a>'}
+function authorBox(l,a){if(!a.author)return '';var p=PEOPLE[a.author],x=p[l],b=PL[l];if(p.pending)return '<div class="abox"><span class="ini big" aria-hidden="true">'+ini(p)+'</span><div><small>'+esc(b.about)+'</small><h3>'+esc(p.name)+'</h3><p><span class="draft">'+esc(x.role)+'</span></p></div></div>';return '<div class="abox"><img src="'+p.av+'" alt="" width="88" height="88" loading="lazy"><div><small>'+esc(b.about)+'</small><h3>'+esc(p.name)+'</h3><p>'+esc(x.bio)+'</p><a href="'+personHref(p,l)+'">'+esc(b.see)+' &rarr;</a></div></div>'}
+function artBySlug(l,s){return ART.filter(function(a){return a.slug[l]===s})[0]}
+function artHref(a,l){return href('learn',l)+a.slug[l]+'/'}
+function mins(a,l){var w=[a[l].s].concat(a[l].b.map(function(x){return x[1]})).concat(a[l].x?[a[l].x]:[]).concat(a[l].c||[]).join(' ').split(/\s+/).length;return Math.max(2,Math.round(w/200))}
+function fmtDate(l,u){var d=new Date((u||UPD)+'T12:00:00');return d.toLocaleDateString(l==='en'?'en-US':l==='es'?'es-US':'pt-BR',{day:'numeric',month:'long',year:'numeric'})}
+function blogList(l){var b=BL[l],t=C[l].learn.topics;
+ return '<div class="blog"><label class="sr" for="q">'+esc(b.search)+'</label><input id="q" class="q" type="search" placeholder="'+esc(b.search)+'"><div class="chips" role="group"><button type="button" class="chip on" data-t="-1">'+esc(b.all)+'</button>'+t.map(function(x,k){return '<button type="button" class="chip" data-t="'+k+'">'+esc(x.h)+'</button>'}).join('')+'</div><div class="alist">'+ART.map(function(a){var x=a[l];return '<a class="acard" data-topic="'+a.topic+'" data-text="'+esc((x.t+' '+x.s).toLowerCase())+'" href="'+artHref(a,l)+'"><span class="tag">'+esc(t[a.topic].h)+'</span><h2>'+esc(x.t)+'</h2><p>'+esc(x.s)+'</p><small>'+mins(a,l)+' '+esc(b.min)+' · '+esc(b.read)+' &rarr;</small></a>'}).join('')+'</div><p class="none" hidden>'+esc(b.none)+'</p></div>'}
+function article(l,a){var x=a[l],b=BL[l];
+ var rel=ART.filter(function(o){return o!==a}).map(function(o){return '<li><a href="'+artHref(o,l)+'">'+esc(o[l].t)+'</a></li>'}).join('');
+ return '<article class="art"><a class="backl" href="'+href('learn',l)+'">&larr; '+esc(b.back)+'</a><span class="tag">'+esc(C[l].learn.topics[a.topic].h)+'</span><h1>'+esc(x.t)+'</h1><p class="sum">'+esc(x.s)+'</p><p class="meta"><span class="draft">'+esc(b.draft)+'</span><br>'+esc(b.upd)+' '+fmtDate(l,a.upd)+' · '+mins(a,l)+' '+esc(b.min)+'</p>'+byline(l,a)
+ +x.b.map(function(s){return (s[0]?'<h2>'+esc(s[0])+'</h2>':'')+'<p>'+esc(s[1])+'</p>'}).join('')
+ +(x.x?'<div class="exbox"><h3>'+esc(b.ex)+'</h3><p>'+esc(x.x)+'</p></div>':'')+(x.c?'<h2>'+esc(b.check)+'</h2><ul class="chk">'+x.c.map(function(c){return '<li>'+esc(c)+'</li>'}).join('')+'</ul>':'')
+ +authorBox(l,a)+(x.n?'<p class="notice">'+esc(x.n)+'</p>':'')+fixed(l)+(a.src.length?'<p class="srcs"><b>'+esc(b.src)+':</b> '+a.src.map(function(s){return '<a href="'+s[1]+'" target="_blank" rel="noopener">'+esc(s[0])+'</a>'}).join(' · ')+'</p>':'')
+ +'<div class="btns"><button type="button" class="btn ghost" id="share">'+esc(b.share)+'</button></div><h2>'+esc(b.rel)+'</h2><ul class="rel">'+rel+'</ul></article>'}
+function bindBlog(l){var q=document.getElementById('q');if(q){var t=-1;function f(){var v=q.value.trim().toLowerCase(),n=0;document.querySelectorAll('.acard').forEach(function(c){var ok=(t<0||+c.dataset.topic===t)&&(!v||c.dataset.text.indexOf(v)>=0);c.hidden=!ok;if(ok)n++});document.querySelector('.none').hidden=n>0}
+  q.addEventListener('input',f);document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){t=+c.dataset.t;document.querySelectorAll('.chip').forEach(function(o){o.classList.toggle('on',o===c)});f()})})}
+ var sh=document.getElementById('share');if(sh)sh.addEventListener('click',function(){var u=location.href;function done(){sh.textContent=BL[l].copied}try{navigator.clipboard.writeText(u).then(done,done)}catch(e){done()}})}
+
+/* ---------- builders ---------- */
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function ul(a){return '<ul>'+a.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'}
+function step(o){return '<section class="step" data-icon="'+(o.i||'')+'"'+(o.b?' data-build="'+o.b+'"':'')+'>'+o.html+'</section>'}
+function story(steps,cap){return '<div class="story"><div class="stage" aria-hidden="true"><div class="stage-in"><div class="ring"></div><svg viewBox="0 0 120 150" class="em"><g class="e1" style="transition:opacity .6s"><path d="M60 6 104 22v40c0 22-12 38-28 48H44C28 100 16 84 16 62V22Z" fill="none" stroke="#0B3D2E" stroke-width="7" stroke-linejoin="round"/></g><g class="e2" style="transition:opacity .6s,transform .7s;transform-origin:60px 120px"><path d="M8 110c20-6 38-4 52 8 14-12 32-14 52-8v9c-20-6-38-4-52 8-14-12-32-14-52-8Z" fill="#B08A3C"/><path d="M8 123c20-6 38-4 52 8 14-12 32-14 52-8v8c-20-6-38-4-52 8-14-12-32-14-52-8Z" fill="#0B3D2E"/></g><g class="e3" style="transition:opacity .6s,transform .7s"><text x="61" y="88" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-weight="600" font-size="78" fill="#B08A3C">3</text></g></svg><div class="ic" style="position:absolute;inset:22% 20% 26%;transition:opacity .45s"></div><div class="cap">'+(cap||'')+'</div></div></div><div class="steps">'+steps.join('')+'</div></div>'}
+function head(k,h,intro){return '<div class="page-head"><p class="kicker">'+esc(k)+'</p><h1>'+esc(h)+'</h1>'+(intro?'<p class="intro">'+esc(intro)+'</p>':'')+'</div>'}
+function select(name,label,opts){return '<label>'+esc(label)+'<select name="'+name+'">'+opts.map(function(o){return '<option>'+esc(o)+'</option>'}).join('')+'</select></label>'}
+function inp(name,label,type,req){return '<label>'+esc(label)+'<input name="'+name+'" type="'+(type||'text')+'"'+(req?' required':'')+'></label>'}
+function form(kind,l){var f=C[l].form,fl=f.langs;var x='';
+ if(kind==='contact') x=inp('name',f.name,'text',1)+inp('contact',f.contact,'text',1)+select('lang',f.lang,fl)+inp('subject',f.subject)+'<label>'+esc(f.msg)+'<textarea name="msg" required></textarea></label>';
+ if(kind==='notify') x=inp('name',f.name,'text',1)+inp('contact',f.contact,'text',1)+'<div class="row">'+select('lang',f.lang,fl)+inp('city',f.city)+'</div>'+select('topic',f.topic,f.topics);
+ if(kind==='partner') x=inp('org',f.org,'text',1)+inp('resp',f.resp,'text',1)+'<div class="row">'+inp('city',f.city,'text',1)+inp('state',f.state,'text',1)+'</div><div class="row">'+select('lang',f.lang,fl)+inp('aud',f.aud,'number')+'</div>'+select('topic',f.topic,f.topics)+inp('contact',f.contact,'text',1);
+ if(kind==='career') x=inp('name',f.name,'text',1)+inp('contact',f.contact,'text',1)+'<div class="row">'+select('lang',f.lang,fl)+inp('area',f.area)+'</div><label>'+esc(f.exp)+'<textarea name="exp"></textarea></label>';
+ return '<form class="f" data-form="'+kind+'" novalidate>'+x+'<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><label class="consent"><input type="checkbox" name="consent" required> <span>'+esc(f.consent)+' <a href="'+href('privacy',l)+'">'+esc(C[l].nav.privacy)+'</a></span></label><button class="btn primary" type="submit">'+esc(kind==='notify'?f.notify:f.send)+'</button><p class="ok" role="status">'+esc(f.ok)+'</p></form>'}
+function fixed(l){return '<p class="notice">'+esc(C[l].fixed)+'</p>'}
+
+var PAGES={
+ home:function(l){var t=C[l],h=t.home;
+  return story([
+   step({b:1,i:'',html:'<p class="kicker">'+esc(h.kicker)+'</p><h1 class="hero-title" lang="en">Knowledge protects.<em>Opportunity transforms.</em></h1><p class="lead">'+esc(h.text)+'</p><p class="support">'+esc(h.support)+'</p><div class="btns"><a class="btn primary" href="'+href('learn',l)+'">'+esc(t.start)+'</a><a class="btn ghost" href="'+href('partners',l)+'">'+esc(t.bring)+'</a></div>'}),
+   step({b:2,i:'',html:'<h2>'+esc(h.who_h)+'</h2><p>'+esc(h.who)+'</p>'}),
+   step({b:3,i:'',html:'<h2>'+esc(h.fr_h)+'</h2>'+ul(h.fr)+'<div class="btns"><a class="btn ghost" href="'+href('programs',l)+'">'+esc(h.fr_cta)+'</a></div>'}),
+   step({i:'steps',html:'<h2>'+esc(h.how_h)+'</h2><p>'+esc(h.how)+'</p>'}),
+   step({i:'calendar',html:'<h2>'+esc(h.ws_h)+'</h2><p>'+esc(h.ws)+'</p><div class="btns"><a class="btn ghost" href="'+href('workshops',l)+'">'+esc(h.ws_cta)+'</a></div>'}),
+   step({i:'hands',html:'<h2>'+esc(h.pa_h)+'</h2><p>'+esc(h.pa)+'</p><div class="btns"><a class="btn brass" href="'+href('partners',l)+'">'+esc(t.bring)+'</a></div>'}),
+   step({i:'question',html:'<h2>'+esc(h.fq_h)+'</h2>'+t.faq.q.slice(0,3).map(function(q){return '<details><summary>'+esc(q[0])+'</summary><p>'+esc(q[1])+'</p></details>'}).join('')+'<div class="btns"><a class="btn ghost" href="'+href('faq',l)+'">'+esc(h.fq_all)+'</a></div>'}),
+   step({i:'compass',html:'<h2>'+esc(h.end_h)+'</h2><p>'+esc(h.end)+'</p><div class="btns"><a class="btn primary" href="'+href('learn',l)+'">'+esc(t.start)+'</a></div>'})
+  ],'')},
+ about:function(l){var a=C[l].about;return head('Armor 3 Academy',a.h,a.intro)+story(a.s.map(function(s){return step({i:s.i,html:'<h2>'+esc(s.h)+'</h2>'+(s.p?'<p>'+esc(s.p)+'</p>':'')+(s.l?ul(s.l):'')})}).concat([step({i:'people',html:peopleBlock(l)}),step({i:'hands',html:'<h2>'+esc(C[l].nav.partners)+'</h2><p>'+esc(C[l].home.pa)+'</p><div class="btns"><a class="btn brass" href="'+href('partners',l)+'">'+esc(a.cta)+'</a></div>'})]))},
+ programs:function(l){var a=C[l].programs;return head('Armor 3 Academy',a.h,a.intro)+story(a.s.map(function(s){return step({i:s.i,html:'<h2>'+esc(s.h)+'</h2><p>'+esc(s.p)+'</p><div class="btns"><a class="btn ghost" href="'+href(s.to,l)+'">'+esc(s.c)+'</a></div>'})}))},
+ learn:function(l){var a=C[l].learn;return head('Armor 3 Academy',a.h,a.intro)+'<div class="blogwrap">'+blogList(l)+'</div>'+story(a.topics.map(function(s,k){var n=ART.filter(function(x){return x.topic===k});return step({i:s.i,html:(n.length?'':'<span class="tag">'+esc(a.soon)+'</span>')+'<h2>'+esc(s.h)+'</h2><p>'+esc(s.p)+'</p>'+(n.length?'<ul>'+n.map(function(x){return '<li><a href="'+artHref(x,l)+'">'+esc(x[l].t)+'</a></li>'}).join('')+'</ul>':'')})}).concat([step({i:'play',html:'<h2>'+esc(a.vid_h)+'</h2><div class="video"><div>'+icon('play').replace('stroke="#0B3D2E"','stroke="#D2B46E"')+'<p>'+esc(a.vid)+'</p><p><a href="'+YT+'" target="_blank" rel="noopener">'+esc(a.vid_c)+' @Armor3Academy</a></p></div></div>'+fixed(l)})]))},
+ workshops:function(l){var a=C[l].workshops;return head('Armor 3 Academy',a.h,a.intro)+story([step({i:'calendar',html:'<div class="empty"><strong>'+esc(a.empty_h)+'</strong><p>'+esc(a.empty)+'</p></div>'}),step({i:'people',html:'<h2>'+esc(a.fmt_h)+'</h2>'+ul(a.fmt)}),step({i:'mail',html:'<h2>'+esc(a.notify_h)+'</h2>'+form('notify',l)})])},
+ careers:function(l){var a=C[l].careers;return head('Armor 3 Academy',a.h,a.intro)+story(a.s.map(function(s){return step({i:s.i,html:'<h2>'+esc(s.h)+'</h2>'+(s.l?ul(s.l):'')+(s.form?form(s.form,l):'')})}))},
+ partners:function(l){var a=C[l].partners;return head('Armor 3 Academy',a.h,a.intro)+story(a.s.map(function(s){return step({i:s.i,html:'<h2>'+esc(s.h)+'</h2>'+(s.l?ul(s.l):'')+(s.form?form(s.form,l):'')})}))},
+ faq:function(l){var a=C[l].faq;return head('Armor 3 Academy',a.h,a.intro)+story([step({i:'question',html:a.q.map(function(q){return '<details><summary>'+esc(q[0])+'</summary><p>'+esc(q[1])+'</p></details>'}).join('')+fixed(l)})])},
+ contact:function(l){var a=C[l].contact;return head('Armor 3 Academy',a.h,a.intro)+story([step({i:'mail',html:form('contact',l)})])},
+ privacy:function(l){return legal(l,'privacy')},terms:function(l){return legal(l,'terms')},disclaimer:function(l){return legal(l,'disclaimer')}
+};
+function legal(l,k){var a=C[l][k];return head('Armor 3 Academy',a.h,'')+story([step({i:'scale',html:'<span class="draft">'+esc(C[l].legalDraft)+'</span><p>'+esc(a.p)+'</p>'})])}
+
+/* ---------- render ---------- */
+var app=document.getElementById('app'),cur={l:'en',id:'home'};
+function parse(){var m,l;if(PM){var pm=location.pathname.match(/^\/(?:(es|pt)(?:\/|$))?([^\/]*)\/?([^\/]*)/);m=pm?[0,pm[1]||'en',pm[2]||'',pm[3]||'']:null;l=m?m[1]:'en'}else{m=(location.hash||'').match(/^#\/(en|es|pt)\/?([^\/]*)\/?([^\/]*)/);l=m?m[1]:null}
+ if(!l){var n=(navigator.language||'en').slice(0,2);l='en';if(!location.hash&&(n==='es'||n==='pt'))l=n}
+ var s=m?m[2]:'';var r=R.filter(function(x){return x.s[l]===s})[0]||R[0];var sub=m?m[3]:'';var art=(r.id==='learn'&&sub)?artBySlug(l,sub):null;var per=(r.id==='about'&&sub)?personBySlug(sub):null;return {l:l,id:r.id,art:art,per:per}}
+function render(){
+ cur=parse();var l=cur.l,t=C[l];document.documentElement.lang=l;
+ app.innerHTML=cur.art?article(l,cur.art):cur.per?personPage(l,cur.per):PAGES[cur.id](l)+nextLink(l);
+ document.getElementById('nav').innerHTML=NAV.map(function(id){return '<a href="'+href(id,l)+'"'+(id===cur.id?' aria-current="page"':'')+'>'+esc(t.nav[id])+'</a>'}).join('');
+ var langs=['en','es','pt'].map(function(x){return '<a href="'+(cur.art?artHref(cur.art,x):cur.per?personHref(cur.per,x):href(cur.id,x))+'" lang="'+x+'" hreflang="'+x+'"'+(x===l?' aria-current="true"':'')+'>'+x.toUpperCase()+'</a>'}).join('');
+ document.getElementById('langs').innerHTML=langs;
+ document.getElementById('drawer').innerHTML=['home'].concat(NAV).concat(['faq']).map(function(id){return '<a href="'+href(id,l)+'">'+esc(t.nav[id])+'</a>'}).join('')+'<div class="langs">'+langs+'</div>';
+ var ct=document.getElementById('ctaTop');ct.textContent=t.start;ct.href=href('learn',l);
+ document.querySelector('[data-home]').href=href('home',l);
+ document.getElementById('menuBtn').textContent=t.menu;document.getElementById('skip').textContent=t.skip;document.getElementById('hintTxt').textContent=t.scroll;
+ document.getElementById('footer').innerHTML=footer(l);
+ document.title=cur.art?cur.art[l].t+' | Armor 3 Academy':cur.per?cur.per.name+' | Armor 3 Academy':(cur.id==='home'?'Armor 3 Academy | '+t.line.replace(/\.$/,''):t.nav[cur.id]+' | Armor 3 Academy');
+ closeDrawer();document.body.classList.remove('scrolled');document.body.classList.toggle('nohint',!!(cur.art||cur.per||cur.id!=='home'));window.scrollTo(0,0);
+ bindForms();bindBlog(l);setupStory();onScroll();setHead();
+}
+function nextLink(l){var i=ORDER.indexOf(cur.id);if(i<0)return '';var n=ORDER[(i+1)%ORDER.length];return '<div class="next"><a href="'+href(n,l)+'"><span><small>'+esc(C[l].next)+'</small><br><b>'+esc(C[l].nav[n])+'</b></span><span aria-hidden="true" style="font:600 40px var(--serif);color:var(--brass)">&rarr;</span></a></div>'}
+function footer(l){var t=C[l];var li=function(ids){return '<ul>'+ids.map(function(id){return '<li><a href="'+href(id,l)+'">'+esc(t.nav[id])+'</a></li>'}).join('')+'</ul>'};
+ return '<div class="fgrid"><div><div class="brand" style="gap:12px;display:flex;align-items:center"><svg class="mark" style="width:46px;height:58px;background:#F7F5EF;border-radius:10px;padding:4px" aria-hidden="true"><use href="#emblem"/></svg><span class="wm"><b>ARMOR <span>3</span></b><i>ACADEMY</i></span></div><p class="slogan" lang="en">Knowledge protects. Opportunity transforms.</p><p style="margin-top:8px;font-size:16px">'+esc(t.line)+'</p></div>'
+ +'<div><h2 class="fh">'+esc(t.foot.explore)+'</h2>'+li(['about','programs','learn','workshops','careers','partners','faq','contact'])+'</div>'
+ +'<div><h2 class="fh">'+esc(t.foot.legal)+'</h2>'+li(['privacy','terms','disclaimer'])+'<h2 class="fh" style="margin-top:22px">'+esc(t.foot.follow)+'</h2><ul><li><a href="'+IG+'" target="_blank" rel="noopener">Instagram @armor3academy</a></li><li><a href="'+YT+'" target="_blank" rel="noopener">YouTube @Armor3Academy</a></li></ul></div></div>'
+ +'<p class="fline">'+esc(t.inst)+'</p>'}
+/* FORM_ENDPOINT: where the forms are sent on the official site (set at launch). Empty = preview, nothing is sent. */
+var FORM_ENDPOINT=document.documentElement.getAttribute('data-form-endpoint')||'';
+function bindForms(){document.querySelectorAll('form.f').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();if(f.website&&f.website.value)return;if(!f.reportValidity())return;
+ var ok=f.querySelector('.ok'),t=C[cur.l].form;if(!FORM_ENDPOINT){f.classList.add('sent');return}
+ var d={form:f.getAttribute('data-form'),page:location.href,site_language:cur.l};[].forEach.call(f.elements,function(x){if(x.name&&x.name!=='website')d[x.name]=x.type==='checkbox'?x.checked:x.value});
+ var b=f.querySelector('button[type=submit]');b.disabled=true;
+ fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(d)}).then(function(r){if(!r.ok)throw 0;ok.textContent=t.done;f.classList.add('sent');f.reset()}).catch(function(){ok.textContent=t.err;f.classList.add('sent')}).then(function(){b.disabled=false})})})}
+
+/* scroll stage */
+var steps=[],stageIc=null,stageEm=null;
+function setupStory(){steps=[].slice.call(document.querySelectorAll('.step'));stageIc=document.querySelector('.stage .ic');stageEm=document.querySelector('.stage .em');apply(0)}
+var lastI=-1;
+function apply(i){if(!steps.length)return;var s=steps[i];steps.forEach(function(x,k){x.classList.toggle('on',k===i)});
+ var build=+(s.dataset.build||0),ic=s.dataset.icon;var em=stageEm;if(!em)return;
+ var e1=em.querySelector('.e1'),e2=em.querySelector('.e2'),e3=em.querySelector('.e3');
+ if(build||!ic){em.classList.remove('dim');var b=build||3;e1.style.opacity=1;e2.style.opacity=b>=2?1:0;e2.style.transform=b>=2?'scaleY(1)':'scaleY(.2)';e3.style.opacity=b>=3?1:0;e3.style.transform=b>=3?'translateY(0)':'translateY(14px)';em.style.opacity=1;stageIc.style.opacity=0}
+ else{em.style.opacity=.06;em.classList.add('dim');e2.style.opacity=1;e3.style.opacity=1;if(i!==lastI){stageIc.style.opacity=0;setTimeout(function(){stageIc.innerHTML=icon(ic);stageIc.style.opacity=1},180)}}
+ lastI=i}
+function onScroll(){document.body.classList.toggle('scrolled',scrollY>60);if(!steps.length)return;var mid=innerHeight*0.55,best=0,bd=1e9;steps.forEach(function(s,k){var r=s.getBoundingClientRect();var d=Math.abs((r.top+r.bottom)/2-mid);if(r.top<mid&&r.bottom>mid)d=0;if(d<bd){bd=d;best=k}});if(best!==lastI)apply(best)}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);
+
+/* drawer */
+var drawer=document.getElementById('drawer'),mb=document.getElementById('menuBtn');
+function closeDrawer(){drawer.classList.remove('open');mb.setAttribute('aria-expanded','false')}
+mb.addEventListener('click',function(){var o=drawer.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+var ORIGIN='https://www.armor3academy.org';
+function meta(sel,attr,val,mk){var e=document.head.querySelector(sel);if(!e){e=document.createElement(mk[0]);for(var k in mk[1])e.setAttribute(k,mk[1][k]);document.head.appendChild(e)}e.setAttribute(attr,val)}
+function setHead(){if(!PM)return;var l=cur.l,t=C[l],pg=t[cur.id]||{};
+ var d=cur.art?cur.art[l].s:cur.per?cur.per[l].bio:(cur.id==='home'?t.home.text:(pg.intro||t.home.text));
+ function u(x){return ORIGIN+(cur.art?artHref(cur.art,x):cur.per?personHref(cur.per,x):href(cur.id,x))}
+ meta('meta[name=description]','content',d,['meta',{name:'description'}]);
+ meta('meta[property="og:description"]','content',d,['meta',{property:'og:description'}]);
+ meta('meta[property="og:title"]','content',document.title,['meta',{property:'og:title'}]);
+ meta('meta[property="og:url"]','content',u(l),['meta',{property:'og:url'}]);
+ meta('link[rel=canonical]','href',u(l),['link',{rel:'canonical'}]);
+ ['en','es','pt'].forEach(function(x){meta('link[rel=alternate][hreflang='+x+']','href',u(x),['link',{rel:'alternate',hreflang:x}])});
+ meta('link[rel=alternate][hreflang=x-default]','href',u('en'),['link',{rel:'alternate',hreflang:'x-default'}])}
+if(PM){document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="/"]');if(!a||a.target||e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;e.preventDefault();if(a.getAttribute('href')!==location.pathname)history.pushState(null,'',a.getAttribute('href'));render()});addEventListener('popstate',render)}
+else addEventListener('hashchange',render);
+render();
+</script>
+
+
+</body></html>

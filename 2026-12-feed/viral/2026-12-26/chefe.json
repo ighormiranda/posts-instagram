@@ -1,0 +1,59 @@
+{
+ "id": "chefe",
+ "telas": [
+  {
+   "cima": "Todo mundo fala de IA na empresa. *Mas quanto o chefe usa?*",
+   "baixo": "E você, dono da empresa, *usa quanto por semana?* Arrasta →"
+  },
+  {
+   "cima": "Uma pesquisa ouviu *quase 6 mil* CEOs e diretores financeiros.",
+   "baixo": "Nos Estados Unidos, Reino Unido, *Alemanha e Austrália.*"
+  },
+  {
+   "cima": "A média de uso de IA *foi de 1,5 hora por semana.*",
+   "baixo": "Dá uns *18 minutos* por dia útil."
+  },
+  {
+   "cima": "Cerca de *1 em cada 4* não usava IA nenhuma.",
+   "baixo": "Quem decide o rumo da empresa *quase não pôs a mão.*"
+  }
+ ],
+ "quebra": {
+  "blocos": [
+   "Quem não usa *não sabe o que pedir.*",
+   "Sem usar no dia a dia, fica difícil saber o que a IA faz bem, onde ela erra e quanto tempo dá pra ganhar. A decisão vira palpite, e a equipe fica sem exemplo. *O exemplo começa na cadeira do dono.*"
+  ]
+ },
+ "dev": [
+  {
+   "chapeu": "Salva esse plano",
+   "blocos": [
+    "Sua *primeira semana* usando IA de verdade:",
+    "15 minutos por dia, uma tarefa por dia."
+   ],
+   "itens": [
+    "*Segunda:* peça o resumo dos e-mails do dia.",
+    "*Terça:* peça um rascunho de resposta pro cliente mais difícil.",
+    "*Quarta:* cole uma planilha e peça os 3 números que mais mudaram.",
+    "*Quinta:* peça 10 ideias de post sobre o seu produto.",
+    "*Sexta:* peça uma lista do que delegar na semana que vem."
+   ]
+  },
+  {
+   "chapeu": "O que a pesquisa mostrou",
+   "blocos": [
+    "Mais de dois terços *já usam.* O ponto é quanto.",
+    "Segundo o estudo, publicado pelo NBER em 2026, mais de dois terços dos executivos usam IA numa semana típica. A média, porém, ficou em 1,5 hora por semana. *Usar de vez em quando não muda a rotina de ninguém.*"
+   ]
+  }
+ ],
+ "cta": null,
+ "leitura": {
+  "texto": "Muito dono de empresa paga assinatura de ferramenta e espera que a equipe descubra sozinha o que fazer. Quando o próprio dono não usa, ninguém sabe o que cobrar nem o que é possível. *IA entra na empresa pela rotina de quem manda.*",
+  "frase": "Dono que usa IA *sabe o que pedir pra equipe.*"
+ },
+ "opiniao": "Coloque 15 minutos de IA na sua agenda, todo dia, antes de abrir o WhatsApp. *Em uma semana você entende mais do que em um ano lendo notícia.* Depois disso, delegar fica fácil.",
+ "convite": {
+  "texto": "Se você quer colocar IA na sua rotina de dono, sem complicação, me segue. Aqui eu mostro como fazer isso *com a ajuda dos nossos superagentes,* em linguagem de empresário."
+ }
+}
