@@ -27,7 +27,13 @@ let tpl = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8')
   .split(RAW + 'armor3academy/people/').join('/assets/people/')
   .split(RAW + 'armor3academy/og2.jpg').join(ORIGIN + '/assets/og.jpg')
   .replace('</head>', LAUNCH ? '<style>.draft{display:none}</style>\n</head>' : '</head>')
-  .replace('<html lang="en">', '<html lang="en" data-paths="1"' + (EP ? ' data-form-endpoint="' + EP + '"' : '') + '>');
+  .replace('<html lang="en">', '<html lang="en" data-paths="1"' + (LAUNCH ? ' data-live="1"' : '') + (EP ? ' data-form-endpoint="' + EP + '"' : '') + '>');
+if (LAUNCH) {
+  // Leave out articles on hold (hold:1) and pending author profiles, so they are not even in the page source.
+  tpl = tpl.replace(/\{id:'[^']+',[^\n]*hold:1,[\s\S]*?\n(?=\{id:'|\];)/g, '');
+  tpl = tpl.replace(/\nPEOPLE\.\w+=\{[^\n]*pending:1[^\n]*\};/g, '');
+  if (/hold:1|pending:1/.test(tpl)) throw new Error('held content left in the launch build');
+}
 if (INDEX) tpl = tpl.replace(/<meta name="robots"[^>]*>\n?/, '');
 
 const srv = http.createServer((req, res) => {
