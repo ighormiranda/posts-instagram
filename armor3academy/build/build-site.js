@@ -32,6 +32,7 @@ if (LAUNCH) {
   // Leave out articles on hold (hold:1) and pending author profiles, so they are not even in the page source.
   tpl = tpl.replace(/\{id:'[^']+',[^\n]*hold:1,[\s\S]*?\n(?=\{id:'|\];)/g, '');
   tpl = tpl.replace(/\nPEOPLE\.\w+=\{[^\n]*pending:1[^\n]*\};/g, '');
+  tpl = tpl.replace(/\b(draft|legalDraft):'[^']*'/g, "$1:''");
   if (/hold:1|pending:1/.test(tpl)) throw new Error('held content left in the launch build');
 }
 if (INDEX) tpl = tpl.replace(/<meta name="robots"[^>]*>\n?/, '');
