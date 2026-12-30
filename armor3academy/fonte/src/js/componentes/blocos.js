@@ -1,0 +1,14 @@
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function ul(a){return '<ul>'+a.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'}
+function step(o){return '<section class="step" data-icon="'+(o.i||'')+'"'+(o.b?' data-build="'+o.b+'"':'')+'>'+o.html+'</section>'}
+function story(steps,cap){return '<div class="story"><div class="stage" aria-hidden="true"><div class="stage-in"><div class="ring"></div><div class="em"><div class="e1 disc"></div><div class="e2 sym"><span class="mark"><img src="/assets/brand/simbolo-academy.svg" alt="" width="30" height="48"></span></div><div class="e3 halo"></div></div><div class="ic" style="position:absolute;inset:22% 20% 26%;transition:opacity .45s"></div><div class="cap">'+(cap||'')+'</div></div></div><div class="steps">'+steps.join('')+'</div></div>'}
+function head(k,h,intro){return '<div class="page-head"><p class="kicker">'+esc(k)+'</p><h1>'+esc(h)+'</h1>'+(intro?'<p class="intro">'+esc(intro)+'</p>':'')+'</div>'}
+function select(name,label,opts){return '<label>'+esc(label)+'<select name="'+name+'">'+opts.map(function(o){return '<option>'+esc(o)+'</option>'}).join('')+'</select></label>'}
+function inp(name,label,type,req){return '<label>'+esc(label)+'<input name="'+name+'" type="'+(type||'text')+'"'+(req?' required':'')+'></label>'}
+function form(kind,l){var f=C[l].form,fl=f.langs;var x='';
+ if(kind==='contact') x=inp('name',f.name,'text',1)+inp('contact',f.contact,'text',1)+select('lang',f.lang,fl)+inp('subject',f.subject)+'<label>'+esc(f.msg)+'<textarea name="msg" required></textarea></label>';
+ if(kind==='notify') x=inp('name',f.name,'text',1)+inp('contact',f.contact,'text',1)+'<div class="row">'+select('lang',f.lang,fl)+inp('city',f.city)+'</div>'+select('topic',f.topic,f.topics);
+ if(kind==='partner') x=inp('org',f.org,'text',1)+inp('resp',f.resp,'text',1)+'<div class="row">'+inp('city',f.city,'text',1)+inp('state',f.state,'text',1)+'</div><div class="row">'+select('lang',f.lang,fl)+inp('aud',f.aud,'number')+'</div>'+select('topic',f.topic,f.topics)+inp('contact',f.contact,'text',1);
+ if(kind==='career') x=inp('name',f.name,'text',1)+inp('contact',f.contact,'text',1)+'<div class="row">'+select('lang',f.lang,fl)+inp('area',f.area)+'</div><label>'+esc(f.exp)+'<textarea name="exp"></textarea></label>';
+ return '<form class="f" data-form="'+kind+'" novalidate>'+x+'<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true"><label class="consent"><input type="checkbox" name="consent" required> <span>'+esc(f.consent)+' <a href="'+href('privacy',l)+'">'+esc(C[l].nav.privacy)+'</a></span></label><button class="btn primary" type="submit">'+esc(kind==='notify'?f.notify:f.send)+'</button><p class="ok" role="status">'+esc(f.ok)+'</p></form>'}
+function fixed(l){return '<p class="notice">'+esc(C[l].fixed)+'</p>'}

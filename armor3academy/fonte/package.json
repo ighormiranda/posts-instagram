@@ -1,0 +1,10 @@
+{
+  "name": "armor3academy",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node servidor.js",
+    "build": "node build.js",
+    "lancamento": "node build.js --lancamento"
+  }
+}

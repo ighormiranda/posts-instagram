@@ -1,0 +1,5 @@
+/* hero (home) */
+.hero-title{font-size:clamp(46px,6.4vw,86px);line-height:1;letter-spacing:-.015em}
+.hero-title em{display:block;font-style:italic;color:var(--brass-d);font-weight:600}
+.lead{font-size:clamp(19px,1.9vw,23px);color:var(--ink);max-width:40ch;margin-top:22px}
+.support{max-width:46ch;margin-top:10px}

@@ -1,0 +1,70 @@
+/* ===== Portal com IA (identidade de 30/12/2026): fundo grafite, vidro, ondas ===== */
+:root{--sym:url(/assets/brand/simbolo-academy.svg);--ivory:#0E131B;--green:#0B7A55;--green-2:#064E3B;--fg:#F7F4EE;--ink:#C3CCD6;--muted:#AEB8C4;--acc:#5FD0A2;--brass:#B9975B;--brass-l:#D9BF8C;--brass-d:#C9A96B;--white:#fff;--line:rgba(255,255,255,.12);--glass:rgba(255,255,255,.045);
+  --serif:Manrope,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+html{background:#0E131B}
+body{background:transparent;color:var(--ink);font-size:17.5px}
+#waves{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main,footer,.next{position:relative;z-index:1}
+a{color:var(--acc)}
+h1,h2,h3{color:var(--fg);font-weight:650;letter-spacing:-.018em;line-height:1.12}
+h1{font-size:clamp(34px,5vw,60px)}
+.hero-title{font-size:clamp(38px,5.4vw,70px);line-height:1.04;letter-spacing:-.025em}
+.hero-title em{font-style:normal;color:var(--brass-l);font-weight:600}
+.step h2{font-size:clamp(27px,3vw,40px)}
+.kicker{color:var(--brass)}
+.lead{color:var(--fg)}
+header{background:rgba(14,19,27,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{gap:12px}
+.mark{position:relative;display:block;width:30px;height:48px;flex:none;filter:drop-shadow(0 0 12px rgba(20,168,119,.35))}
+.mark img{width:100%;height:100%;display:block}
+.mark:after{content:"";position:absolute;inset:0;-webkit-mask:var(--sym) center/contain no-repeat;mask:var(--sym) center/contain no-repeat;background:linear-gradient(110deg,transparent 38%,rgba(255,255,255,.85) 50%,transparent 62%) no-repeat;background-size:260% 100%;background-position:120% 0;animation:sheen 9s ease-in-out 1.2s infinite}
+.brand:hover .mark:after{animation:sheen 1.4s ease-in-out}
+@keyframes sheen{0%,72%{background-position:120% 0}92%,100%{background-position:-20% 0}}
+.wmi{height:34px;width:auto;display:block}
+nav.main a{color:var(--fg)}
+nav.main a:hover,nav.main a[aria-current="page"]{background:rgba(255,255,255,.07)}
+.langs{background:var(--glass);border-color:var(--line)}
+.langs a{color:var(--fg)}
+.menu-btn{background:var(--glass);color:var(--fg);border-color:var(--line)}
+.drawer{background:rgba(10,14,20,.97)}
+.drawer a{color:var(--fg)}
+.btn.primary{background:var(--green);color:#fff}
+.btn.brass{background:var(--brass);color:#0E131B}
+.btn.ghost{border-color:rgba(247,244,238,.55);color:var(--fg)}
+.btn:hover{filter:brightness(1.12)}
+.slogan{color:var(--brass-l)}
+.card,.empty,details,.notice,.acard,.pcard,.abox,form.f{background:var(--glass);border-color:var(--line);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.card a,.acard small,.pcard b,.byline b,.abox a,.f label,.empty strong,summary,.next b{color:var(--fg)}
+.acard{color:var(--ink)}
+.acard:hover{box-shadow:0 14px 40px rgba(0,0,0,.45);border-color:rgba(95,208,162,.35)}
+.pcard,.byline{color:var(--ink)}
+.pcard small,.abox small,.tag,.next small,.stage .cap{color:var(--brass)}
+.tag{border-color:rgba(185,151,91,.55)}
+.art .meta,.byline small,.pbase{color:var(--muted)}
+.q,.f input,.f select,.f textarea{background:rgba(255,255,255,.06);color:var(--fg);border-color:rgba(255,255,255,.2)}
+.f select option{background:#0E131B;color:#F7F4EE}
+.chip{background:var(--glass);color:var(--fg);border-color:var(--line)}
+.chip.on{background:var(--green);border-color:var(--green);color:#fff}
+.f .ok{background:rgba(95,208,162,.12);color:var(--fg)}
+.f .consent{color:var(--ink)}
+.exbox{background:rgba(11,122,85,.16);border:1px solid rgba(95,208,162,.28);color:var(--fg)}
+.exbox h3{color:var(--brass-l)}
+.ini{background:var(--green)}
+.video{background:var(--glass);border:1px solid var(--line)}
+.hint{background:rgba(14,19,27,.8);border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.4)}
+footer{background:rgba(8,11,16,.82);border-top:1px solid var(--line);color:var(--ink)}
+footer a{color:var(--fg)}
+.fline{border-top-color:var(--line)}
+.next a{border-top-color:var(--line)}
+.stage .ring{border-color:rgba(185,151,91,.35)}
+.em{position:absolute;inset:0;transition:opacity .5s}
+.em .disc{position:absolute;inset:13%;border-radius:50%;background:radial-gradient(circle at 50% 36%,#1B2633,#0E131B 70%,#0A0E14);border:1.5px solid rgba(185,151,91,.75);box-shadow:0 30px 80px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.08)}
+.em .sym{position:absolute;left:50%;top:50%;width:28%;height:46%;transform:translate(-50%,-50%) scale(.85);transition:opacity .6s,transform .7s}
+.em .sym .mark{width:100%;height:100%;filter:drop-shadow(0 0 26px rgba(20,168,119,.45))}
+.em .halo{position:absolute;inset:18%;border-radius:50%;background:radial-gradient(circle at 50% 30%,rgba(255,255,255,.16),rgba(255,255,255,0) 55%);transition:opacity .6s}
+.stage .ic svg{stroke:#F7F4EE}
+@media (max-width:860px){.stage{background:linear-gradient(#0E131B 82%,rgba(14,19,27,0))}.wmi{height:28px}.mark{width:26px;height:42px}}
+@media (prefers-reduced-motion:reduce){.mark:after{display:none}}
+.art .backl{display:block;width:max-content}
+body.nohint #waves{opacity:.5}
+footer .slogan,.slogan{font-style:normal}
