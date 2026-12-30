@@ -18,12 +18,15 @@ const ORIGIN = 'https://www.armor3academy.org';
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(path.join(OUT, 'assets/fonts'), { recursive: true });
 fs.mkdirSync(path.join(OUT, 'assets/people'), { recursive: true });
-for (const f of fs.readdirSync(path.join(REPO, 'armor3-fonts'))) fs.copyFileSync(path.join(REPO, 'armor3-fonts', f), path.join(OUT, 'assets/fonts', f));
+fs.mkdirSync(path.join(OUT, 'assets/brand'), { recursive: true });
+for (const f of fs.readdirSync(path.join(REPO, 'armor3-brand'))) if (/academy|wordmark-academy/.test(f)) fs.copyFileSync(path.join(REPO, 'armor3-brand', f), path.join(OUT, 'assets/brand', f));
+for (const f of ['manrope.woff2', 'inter.woff2']) fs.copyFileSync(path.join(REPO, 'armor3-fonts', f), path.join(OUT, 'assets/fonts', f));
 for (const f of fs.readdirSync(path.join(ROOT, 'people'))) fs.copyFileSync(path.join(ROOT, 'people', f), path.join(OUT, 'assets/people', f));
 fs.copyFileSync(path.join(ROOT, 'og2.jpg'), path.join(OUT, 'assets/og.jpg'));
 
 let tpl = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8')
   .split(RAW + 'armor3-fonts/').join('/assets/fonts/')
+  .split(RAW + 'armor3-brand/').join('/assets/brand/')
   .split(RAW + 'armor3academy/people/').join('/assets/people/')
   .split(RAW + 'armor3academy/og2.jpg').join(ORIGIN + '/assets/og.jpg')
   .replace('</head>', LAUNCH ? '<style>.draft{display:none}</style>\n</head>' : '</head>')
