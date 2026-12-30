@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script>
-// Depois de VIRA a página troca sozinha de "Perfil Pronto pra Janeiro" para "Perfil que Vende" e segue vendendo. Prévia: ?vende
-// Lista de espera desligada: só aparece com ?espera. Para pausar as vendas, use PAUSA=true
-(function(){var VIRA='2027-01-01T00:00:00-03:00',PAUSA=false,q=location.search,c=document.documentElement;if(PAUSA||/[?&]espera\b/.test(q))c.className='espera';else if(Date.now()>=Date.parse(VIRA)||/[?&]vende\b/.test(q))c.className='vende'})();
+// 30/12/2026 (Marina): em VIRA as vendas fecham sozinhas e entra a lista de espera, ate terminar as entregas de janeiro. Previa: ?espera
+// Para reabrir como "Perfil que Vende": VIRA='2099-01-01T00:00:00-03:00' e className 'vende' por padrao (previa: ?vende). PAUSA=true fecha na hora
+(function(){var VIRA='2027-01-01T00:00:00-03:00',PAUSA=false,q=location.search,c=document.documentElement;if(/[?&]vende\b/.test(q))c.className='vende';else if(PAUSA||Date.now()>=Date.parse(VIRA)||/[?&]espera\b/.test(q))c.className='espera'})();
 </script>
 <title>Perfil do Instagram para empresas, pronto em janeiro | Liga do Marketing</title>
 <meta name="description" content="A Liga do Marketing arruma o perfil do Instagram da sua empresa por R$ 297, sem mensalidade e sem pedir senha. Pronto em até 10 dias após o briefing. Feche até 31/12.">
