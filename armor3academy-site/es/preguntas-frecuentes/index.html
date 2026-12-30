@@ -11,16 +11,16 @@
 <meta property="og:image" content="https://www.armor3academy.org/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Armor 3 Academy logo, a green shield with a brass number 3 over an open book, and the slogan Knowledge protects. Opportunity transforms.">
+<meta property="og:image:alt" content="Armor 3 Academy logo, a green three-layer shield symbol, with the slogan Knowledge protects. Opportunity transforms.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0B3D2E">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 150'%3E%3Cpath d='M60 6 104 22v40c0 22-12 38-28 48H44C28 100 16 84 16 62V22Z' fill='%23F7F5EF' stroke='%230B3D2E' stroke-width='12'/%3E%3Ctext x='61' y='88' text-anchor='middle' font-family='Times%20New%20Roman,Times,serif' font-size='74' fill='%23B08A3C'%3E3%3C/text%3E%3Cpath d='M8 114c20-6 38-4 52 8 14-12 32-14 52-8v14c-20-6-38-4-52 8-14-12-32-14-52-8Z' fill='%230B3D2E'/%3E%3C/svg%3E">
-<link rel="preload" href="/assets/fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin="">
-<link rel="preload" href="/assets/fonts/sourcesans3.woff2" as="font" type="font/woff2" crossorigin="">
+<meta name="theme-color" content="#0E131B">
+<link rel="icon" href="/assets/brand/favicon-academy-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/brand/favicon-academy-180.png">
+<link rel="preload" href="/assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin="">
 <style>
-@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500 700;font-display:optional;src:url(/assets/fonts/cormorant.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
-@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:500 600;font-display:optional;src:url(/assets/fonts/cormorant-italic.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
-@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400 700;font-display:optional;src:url(/assets/fonts/sourcesans3.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Manrope';font-style:normal;font-weight:500 800;font-display:optional;src:url(/assets/fonts/manrope.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 700;font-display:optional;src:url(/assets/fonts/inter.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -223,26 +223,86 @@ footer a:hover{text-decoration:underline}
   .stage .em.dim{opacity:0!important}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.step{opacity:1}}
+/* ===== Portal com IA (identidade de 30/12/2026): fundo grafite, vidro, ondas ===== */
+:root{--sym:url(/assets/brand/simbolo-academy.svg);--ivory:#0E131B;--green:#0B7A55;--green-2:#064E3B;--fg:#F7F4EE;--ink:#C3CCD6;--muted:#AEB8C4;--acc:#5FD0A2;--brass:#B9975B;--brass-l:#D9BF8C;--brass-d:#C9A96B;--white:#fff;--line:rgba(255,255,255,.12);--glass:rgba(255,255,255,.045);
+  --serif:Manrope,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+html{background:#0E131B}
+body{background:transparent;color:var(--ink);font-size:17.5px}
+#waves{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main,footer,.next{position:relative;z-index:1}
+a{color:var(--acc)}
+h1,h2,h3{color:var(--fg);font-weight:650;letter-spacing:-.018em;line-height:1.12}
+h1{font-size:clamp(34px,5vw,60px)}
+.hero-title{font-size:clamp(38px,5.4vw,70px);line-height:1.04;letter-spacing:-.025em}
+.hero-title em{font-style:normal;color:var(--brass-l);font-weight:600}
+.step h2{font-size:clamp(27px,3vw,40px)}
+.kicker{color:var(--brass)}
+.lead{color:var(--fg)}
+header{background:rgba(14,19,27,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{gap:12px}
+.mark{position:relative;display:block;width:30px;height:48px;flex:none;filter:drop-shadow(0 0 12px rgba(20,168,119,.35))}
+.mark img{width:100%;height:100%;display:block}
+.mark:after{content:"";position:absolute;inset:0;-webkit-mask:var(--sym) center/contain no-repeat;mask:var(--sym) center/contain no-repeat;background:linear-gradient(110deg,transparent 38%,rgba(255,255,255,.85) 50%,transparent 62%) no-repeat;background-size:260% 100%;background-position:120% 0;animation:sheen 9s ease-in-out 1.2s infinite}
+.brand:hover .mark:after{animation:sheen 1.4s ease-in-out}
+@keyframes sheen{0%,72%{background-position:120% 0}92%,100%{background-position:-20% 0}}
+.wmi{height:34px;width:auto;display:block}
+nav.main a{color:var(--fg)}
+nav.main a:hover,nav.main a[aria-current="page"]{background:rgba(255,255,255,.07)}
+.langs{background:var(--glass);border-color:var(--line)}
+.langs a{color:var(--fg)}
+.menu-btn{background:var(--glass);color:var(--fg);border-color:var(--line)}
+.drawer{background:rgba(10,14,20,.97)}
+.drawer a{color:var(--fg)}
+.btn.primary{background:var(--green);color:#fff}
+.btn.brass{background:var(--brass);color:#0E131B}
+.btn.ghost{border-color:rgba(247,244,238,.55);color:var(--fg)}
+.btn:hover{filter:brightness(1.12)}
+.slogan{color:var(--brass-l)}
+.card,.empty,details,.notice,.acard,.pcard,.abox,form.f{background:var(--glass);border-color:var(--line);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.card a,.acard small,.pcard b,.byline b,.abox a,.f label,.empty strong,summary,.next b{color:var(--fg)}
+.acard{color:var(--ink)}
+.acard:hover{box-shadow:0 14px 40px rgba(0,0,0,.45);border-color:rgba(95,208,162,.35)}
+.pcard,.byline{color:var(--ink)}
+.pcard small,.abox small,.tag,.next small,.stage .cap{color:var(--brass)}
+.tag{border-color:rgba(185,151,91,.55)}
+.art .meta,.byline small,.pbase{color:var(--muted)}
+.q,.f input,.f select,.f textarea{background:rgba(255,255,255,.06);color:var(--fg);border-color:rgba(255,255,255,.2)}
+.f select option{background:#0E131B;color:#F7F4EE}
+.chip{background:var(--glass);color:var(--fg);border-color:var(--line)}
+.chip.on{background:var(--green);border-color:var(--green);color:#fff}
+.f .ok{background:rgba(95,208,162,.12);color:var(--fg)}
+.f .consent{color:var(--ink)}
+.exbox{background:rgba(11,122,85,.16);border:1px solid rgba(95,208,162,.28);color:var(--fg)}
+.exbox h3{color:var(--brass-l)}
+.ini{background:var(--green)}
+.video{background:var(--glass);border:1px solid var(--line)}
+.hint{background:rgba(14,19,27,.8);border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.4)}
+footer{background:rgba(8,11,16,.82);border-top:1px solid var(--line);color:var(--ink)}
+footer a{color:var(--fg)}
+.fline{border-top-color:var(--line)}
+.next a{border-top-color:var(--line)}
+.stage .ring{border-color:rgba(185,151,91,.35)}
+.em{position:absolute;inset:0;transition:opacity .5s}
+.em .disc{position:absolute;inset:13%;border-radius:50%;background:radial-gradient(circle at 50% 36%,#1B2633,#0E131B 70%,#0A0E14);border:1.5px solid rgba(185,151,91,.75);box-shadow:0 30px 80px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.08)}
+.em .sym{position:absolute;left:50%;top:50%;width:28%;height:46%;transform:translate(-50%,-50%) scale(.85);transition:opacity .6s,transform .7s}
+.em .sym .mark{width:100%;height:100%;filter:drop-shadow(0 0 26px rgba(20,168,119,.45))}
+.em .halo{position:absolute;inset:18%;border-radius:50%;background:radial-gradient(circle at 50% 30%,rgba(255,255,255,.16),rgba(255,255,255,0) 55%);transition:opacity .6s}
+.stage .ic svg{stroke:#F7F4EE}
+@media (max-width:860px){.stage{background:linear-gradient(#0E131B 82%,rgba(14,19,27,0))}.wmi{height:28px}.mark{width:26px;height:42px}}
+@media (prefers-reduced-motion:reduce){.mark:after{display:none}}
+.art .backl{display:block;width:max-content}
+body.nohint #waves{opacity:.5}
+footer .slogan,.slogan{font-style:normal}
 </style>
 <meta property="og:url" content="https://www.armor3academy.org/es/preguntas-frecuentes/"><link rel="canonical" href="https://www.armor3academy.org/es/preguntas-frecuentes/"><link rel="alternate" hreflang="en" href="https://www.armor3academy.org/faq/"><link rel="alternate" hreflang="es" href="https://www.armor3academy.org/es/preguntas-frecuentes/"><link rel="alternate" hreflang="pt" href="https://www.armor3academy.org/pt/perguntas-frequentes/"><link rel="alternate" hreflang="x-default" href="https://www.armor3academy.org/faq/"></head>
 <body class="nohint">
 <a class="skip" href="#app" id="skip">Ir al contenido</a>
-
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <symbol id="emblem" viewBox="0 0 120 150">
-      <path d="M60 6 104 22v40c0 22-12 38-28 48H44C28 100 16 84 16 62V22Z" fill="none" stroke="#0B3D2E" stroke-width="11" stroke-linejoin="round"></path>
-      <text x="61" y="88" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-weight="600" font-size="78" fill="#B08A3C">3</text>
-      <path d="M8 110c20-6 38-4 52 8 14-12 32-14 52-8v9c-20-6-38-4-52 8-14-12-32-14-52-8Z" fill="#B08A3C"></path>
-      <path d="M8 123c20-6 38-4 52 8 14-12 32-14 52-8v8c-20-6-38-4-52 8-14-12-32-14-52-8Z" fill="#0B3D2E"></path>
-    </symbol>
-  </defs>
-</svg>
+<canvas id="waves" aria-hidden="true" width="1280" height="720"></canvas>
 
 <header>
   <a class="brand" href="/es/" data-home="" aria-label="Armor 3 Academy">
-    <svg class="mark" aria-hidden="true"><use href="#emblem"></use></svg>
-    <span class="wm"><b>ARMOR <span>3</span></b><i>ACADEMY</i></span>
+    <span class="mark"><img src="/assets/brand/simbolo-academy.svg" alt="" width="30" height="48"></span>
+    <img class="wmi" src="/assets/brand/wordmark-academy-creme.svg" alt="" width="106" height="34">
   </a>
   <nav class="main" aria-label="Main" id="nav"><a href="/es/sobre-nosotros/">Nosotros</a><a href="/es/programas/">Programas</a><a href="/es/aprende/">Aprende</a><a href="/es/talleres/">Talleres</a><a href="/es/carreras/">Carreras</a><a href="/es/alianzas/">Alianzas</a><a href="/es/contacto/">Contacto</a></nav>
   <a class="cta-top" id="ctaTop" href="/es/aprende/">Empieza a aprender</a>
@@ -251,14 +311,14 @@ footer a:hover{text-decoration:underline}
 </header>
 <div class="drawer" id="drawer"><a href="/es/">Inicio</a><a href="/es/sobre-nosotros/">Nosotros</a><a href="/es/programas/">Programas</a><a href="/es/aprende/">Aprende</a><a href="/es/talleres/">Talleres</a><a href="/es/carreras/">Carreras</a><a href="/es/alianzas/">Alianzas</a><a href="/es/contacto/">Contacto</a><a href="/es/preguntas-frecuentes/">Preguntas frecuentes</a><div class="langs"><a href="/faq/" lang="en" hreflang="en">EN</a><a href="/es/preguntas-frecuentes/" lang="es" hreflang="es" aria-current="true">ES</a><a href="/pt/perguntas-frequentes/" lang="pt" hreflang="pt">PT</a></div></div>
 
-<main id="app" tabindex="-1"><div class="page-head"><p class="kicker">Armor 3 Academy</p><h1>Preguntas frecuentes</h1><p class="intro">Respuestas cortas y honestas.</p></div><div class="story"><div class="stage" aria-hidden="true"><div class="stage-in"><div class="ring"></div><svg viewBox="0 0 120 150" class="em dim" style="opacity: 0.06;"><g class="e1" style="transition:opacity .6s"><path d="M60 6 104 22v40c0 22-12 38-28 48H44C28 100 16 84 16 62V22Z" fill="none" stroke="#0B3D2E" stroke-width="7" stroke-linejoin="round"></path></g><g class="e2" style="transition: opacity 0.6s, transform 0.7s; transform-origin: 60px 120px; opacity: 1;"><path d="M8 110c20-6 38-4 52 8 14-12 32-14 52-8v9c-20-6-38-4-52 8-14-12-32-14-52-8Z" fill="#B08A3C"></path><path d="M8 123c20-6 38-4 52 8 14-12 32-14 52-8v8c-20-6-38-4-52 8-14-12-32-14-52-8Z" fill="#0B3D2E"></path></g><g class="e3" style="transition: opacity 0.6s, transform 0.7s; opacity: 1;"><text x="61" y="88" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-weight="600" font-size="78" fill="#B08A3C">3</text></g></svg><div class="ic" style="position: absolute; inset: 22% 20% 26%; transition: opacity 0.45s; opacity: 0;"></div><div class="cap"></div></div></div><div class="steps"><section class="step" data-icon="question"><details><summary>¿La Academy vende seguros?</summary><p>No. La Academy es educativa. La información sobre seguros, cuando se solicita, se da por separado con un profesional licenciado.</p></details><details><summary>¿Necesito comprar algo para participar?</summary><p>Participar del contenido educativo no exige comprar ningún producto ni servicio. Las condiciones de cada actividad se informan al anunciarla.</p></details><details><summary>¿En qué idiomas hay contenido?</summary><p>Inglés, español y portugués, según la disponibilidad de cada contenido y actividad.</p></details><details><summary>¿El contenido reemplaza a un profesional?</summary><p>No. Es educación general. Una decisión financiera, legal o fiscal individual requiere un profesional habilitado.</p></details><details><summary>¿Cómo llevo un taller a mi comunidad?</summary><p>Completa el formulario de alianzas con tu ciudad, idioma y tema. El equipo responde para alinear formato y fecha.</p></details><details><summary>¿Garantizan empleo, licencia o ingresos?</summary><p>No. La Academy ayuda a entender los caminos y a prepararse. El empleo, la licencia, la certificación y los ingresos dependen de requisitos propios y de terceros.</p></details><p class="notice">Contenido educativo. La Academy no vende seguros.</p></section></div></div><div class="next"><a href="/es/contacto/"><span><small>Continúa en</small><br><b>Contacto</b></span><span aria-hidden="true" style="font:600 40px var(--serif);color:var(--brass)">→</span></a></div></main>
+<main id="app" tabindex="-1"><div class="page-head"><p class="kicker">Armor 3 Academy</p><h1>Preguntas frecuentes</h1><p class="intro">Respuestas cortas y honestas.</p></div><div class="story"><div class="stage" aria-hidden="true"><div class="stage-in"><div class="ring"></div><div class="em dim" style="opacity: 0.06;"><div class="e1 disc"></div><div class="e2 sym" style="opacity: 1;"><span class="mark"><img src="/assets/brand/simbolo-academy.svg" alt="" width="30" height="48"></span></div><div class="e3 halo" style="opacity: 1;"></div></div><div class="ic" style="position: absolute; inset: 22% 20% 26%; transition: opacity 0.45s; opacity: 0;"></div><div class="cap"></div></div></div><div class="steps"><section class="step" data-icon="question"><details><summary>¿La Academy vende seguros?</summary><p>No. La Academy es educativa. La información sobre seguros, cuando se solicita, se da por separado con un profesional licenciado.</p></details><details><summary>¿Necesito comprar algo para participar?</summary><p>Participar del contenido educativo no exige comprar ningún producto ni servicio. Las condiciones de cada actividad se informan al anunciarla.</p></details><details><summary>¿En qué idiomas hay contenido?</summary><p>Inglés, español y portugués, según la disponibilidad de cada contenido y actividad.</p></details><details><summary>¿El contenido reemplaza a un profesional?</summary><p>No. Es educación general. Una decisión financiera, legal o fiscal individual requiere un profesional habilitado.</p></details><details><summary>¿Cómo llevo un taller a mi comunidad?</summary><p>Completa el formulario de alianzas con tu ciudad, idioma y tema. El equipo responde para alinear formato y fecha.</p></details><details><summary>¿Garantizan empleo, licencia o ingresos?</summary><p>No. La Academy ayuda a entender los caminos y a prepararse. El empleo, la licencia, la certificación y los ingresos dependen de requisitos propios y de terceros.</p></details><p class="notice">Contenido educativo. La Academy no vende seguros.</p></section></div></div><div class="next"><a href="/es/contacto/"><span><small>Continúa en</small><br><b>Contacto</b></span><span aria-hidden="true" style="font:600 40px var(--serif);color:var(--brass)">→</span></a></div></main>
 
 <div class="hint" id="hint" aria-hidden="true">
   <svg viewBox="0 0 26 26"><path d="M13 2 22 5.5v7c0 4.5-3.3 8-9 10.5C7.3 20.5 4 17 4 12.5v-7Z" fill="none" stroke="#D2B46E" stroke-width="2"></path><path class="arr" d="M13 8v7m-3-3 3 3 3-3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
   <span id="hintTxt">Desliza</span>
 </div>
 
-<footer id="footer"><div class="fgrid"><div><div class="brand" style="gap:12px;display:flex;align-items:center"><svg class="mark" style="width:46px;height:58px;background:#F7F5EF;border-radius:10px;padding:4px" aria-hidden="true"><use href="#emblem"></use></svg><span class="wm"><b>ARMOR <span>3</span></b><i>ACADEMY</i></span></div><p class="slogan" lang="en">Knowledge protects. Opportunity transforms.</p><p style="margin-top:8px;font-size:16px">Educación financiera y desarrollo profesional para familias inmigrantes y estadounidenses.</p></div><div><h2 class="fh">Explora</h2><ul><li><a href="/es/sobre-nosotros/">Nosotros</a></li><li><a href="/es/programas/">Programas</a></li><li><a href="/es/aprende/">Aprende</a></li><li><a href="/es/talleres/">Talleres</a></li><li><a href="/es/carreras/">Carreras</a></li><li><a href="/es/alianzas/">Alianzas</a></li><li><a href="/es/preguntas-frecuentes/">Preguntas frecuentes</a></li><li><a href="/es/contacto/">Contacto</a></li></ul></div><div><h2 class="fh">Legal</h2><ul><li><a href="/es/privacidad/">Privacidad</a></li><li><a href="/es/terminos/">Términos de uso</a></li><li><a href="/es/aviso-educativo/">Aviso educativo</a></li></ul><h2 class="fh" style="margin-top:22px">Síguenos</h2><ul><li><a href="https://www.instagram.com/armor3academy/" target="_blank" rel="noopener">Instagram @armor3academy</a></li><li><a href="https://www.youtube.com/@Armor3Academy" target="_blank" rel="noopener">YouTube @Armor3Academy</a></li></ul></div></div><p class="fline">Armor 3 Academy es una iniciativa educativa. Contenido educativo. La Academy no vende seguros.</p></footer>
+<footer id="footer"><div class="fgrid"><div><div class="brand" style="gap:12px;display:flex;align-items:center"><span class="mark" style="width:34px;height:54px"><img src="/assets/brand/simbolo-academy.svg" alt="" width="34" height="54"></span><img class="wmi" style="height:40px" src="/assets/brand/wordmark-academy-creme.svg" alt="" width="125" height="40"></div><p class="slogan" lang="en">Knowledge protects. Opportunity transforms.</p><p style="margin-top:8px;font-size:16px">Educación financiera y desarrollo profesional para familias inmigrantes y estadounidenses.</p></div><div><h2 class="fh">Explora</h2><ul><li><a href="/es/sobre-nosotros/">Nosotros</a></li><li><a href="/es/programas/">Programas</a></li><li><a href="/es/aprende/">Aprende</a></li><li><a href="/es/talleres/">Talleres</a></li><li><a href="/es/carreras/">Carreras</a></li><li><a href="/es/alianzas/">Alianzas</a></li><li><a href="/es/preguntas-frecuentes/">Preguntas frecuentes</a></li><li><a href="/es/contacto/">Contacto</a></li></ul></div><div><h2 class="fh">Legal</h2><ul><li><a href="/es/privacidad/">Privacidad</a></li><li><a href="/es/terminos/">Términos de uso</a></li><li><a href="/es/aviso-educativo/">Aviso educativo</a></li></ul><h2 class="fh" style="margin-top:22px">Síguenos</h2><ul><li><a href="https://www.instagram.com/armor3academy/" target="_blank" rel="noopener">Instagram @armor3academy</a></li><li><a href="https://www.youtube.com/@Armor3Academy" target="_blank" rel="noopener">YouTube @Armor3Academy</a></li></ul></div></div><p class="fline">Armor 3 Academy es una iniciativa educativa. Contenido educativo. La Academy no vende seguros.</p></footer>
 
 <script>
 /* ---------- icons for the scroll stage ---------- */
@@ -281,7 +341,7 @@ scale:'<path d="M60 18v84M36 102h48M24 34h72"/><path d="M24 34 12 62h24ZM96 34 8
 play:'<rect x="12" y="24" width="96" height="70" rx="14"/><path d="M50 44v30l26-15Z" fill="currentColor"/>',
 card:'<rect x="12" y="30" width="96" height="62" rx="10"/><path d="M12 48h96M24 76h24"/>'
 };
-function icon(k){return '<svg viewBox="0 0 120 120" fill="none" stroke="#0B3D2E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" style="color:#B08A3C">'+(IC[k]||'')+'</svg>'}
+function icon(k){return '<svg viewBox="0 0 120 120" fill="none" stroke="#F7F4EE" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" style="color:#B9975B">'+(IC[k]||'')+'</svg>'}
 
 /* ---------- routes ---------- */
 var R=[
@@ -740,7 +800,7 @@ function bindBlog(l){var q=document.getElementById('q');if(q){var t=-1;function 
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
 function ul(a){return '<ul>'+a.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'}
 function step(o){return '<section class="step" data-icon="'+(o.i||'')+'"'+(o.b?' data-build="'+o.b+'"':'')+'>'+o.html+'</section>'}
-function story(steps,cap){return '<div class="story"><div class="stage" aria-hidden="true"><div class="stage-in"><div class="ring"></div><svg viewBox="0 0 120 150" class="em"><g class="e1" style="transition:opacity .6s"><path d="M60 6 104 22v40c0 22-12 38-28 48H44C28 100 16 84 16 62V22Z" fill="none" stroke="#0B3D2E" stroke-width="7" stroke-linejoin="round"/></g><g class="e2" style="transition:opacity .6s,transform .7s;transform-origin:60px 120px"><path d="M8 110c20-6 38-4 52 8 14-12 32-14 52-8v9c-20-6-38-4-52 8-14-12-32-14-52-8Z" fill="#B08A3C"/><path d="M8 123c20-6 38-4 52 8 14-12 32-14 52-8v8c-20-6-38-4-52 8-14-12-32-14-52-8Z" fill="#0B3D2E"/></g><g class="e3" style="transition:opacity .6s,transform .7s"><text x="61" y="88" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-weight="600" font-size="78" fill="#B08A3C">3</text></g></svg><div class="ic" style="position:absolute;inset:22% 20% 26%;transition:opacity .45s"></div><div class="cap">'+(cap||'')+'</div></div></div><div class="steps">'+steps.join('')+'</div></div>'}
+function story(steps,cap){return '<div class="story"><div class="stage" aria-hidden="true"><div class="stage-in"><div class="ring"></div><div class="em"><div class="e1 disc"></div><div class="e2 sym"><span class="mark"><img src="/assets/brand/simbolo-academy.svg" alt="" width="30" height="48"></span></div><div class="e3 halo"></div></div><div class="ic" style="position:absolute;inset:22% 20% 26%;transition:opacity .45s"></div><div class="cap">'+(cap||'')+'</div></div></div><div class="steps">'+steps.join('')+'</div></div>'}
 function head(k,h,intro){return '<div class="page-head"><p class="kicker">'+esc(k)+'</p><h1>'+esc(h)+'</h1>'+(intro?'<p class="intro">'+esc(intro)+'</p>':'')+'</div>'}
 function select(name,label,opts){return '<label>'+esc(label)+'<select name="'+name+'">'+opts.map(function(o){return '<option>'+esc(o)+'</option>'}).join('')+'</select></label>'}
 function inp(name,label,type,req){return '<label>'+esc(label)+'<input name="'+name+'" type="'+(type||'text')+'"'+(req?' required':'')+'></label>'}
@@ -798,7 +858,7 @@ function render(){
 }
 function nextLink(l){var i=ORDER.indexOf(cur.id);if(i<0)return '';var n=ORDER[(i+1)%ORDER.length];return '<div class="next"><a href="'+href(n,l)+'"><span><small>'+esc(C[l].next)+'</small><br><b>'+esc(C[l].nav[n])+'</b></span><span aria-hidden="true" style="font:600 40px var(--serif);color:var(--brass)">&rarr;</span></a></div>'}
 function footer(l){var t=C[l];var li=function(ids){return '<ul>'+ids.map(function(id){return '<li><a href="'+href(id,l)+'">'+esc(t.nav[id])+'</a></li>'}).join('')+'</ul>'};
- return '<div class="fgrid"><div><div class="brand" style="gap:12px;display:flex;align-items:center"><svg class="mark" style="width:46px;height:58px;background:#F7F5EF;border-radius:10px;padding:4px" aria-hidden="true"><use href="#emblem"/></svg><span class="wm"><b>ARMOR <span>3</span></b><i>ACADEMY</i></span></div><p class="slogan" lang="en">Knowledge protects. Opportunity transforms.</p><p style="margin-top:8px;font-size:16px">'+esc(t.line)+'</p></div>'
+ return '<div class="fgrid"><div><div class="brand" style="gap:12px;display:flex;align-items:center"><span class="mark" style="width:34px;height:54px"><img src="/assets/brand/simbolo-academy.svg" alt="" width="34" height="54"></span><img class="wmi" style="height:40px" src="/assets/brand/wordmark-academy-creme.svg" alt="" width="125" height="40"></div><p class="slogan" lang="en">Knowledge protects. Opportunity transforms.</p><p style="margin-top:8px;font-size:16px">'+esc(t.line)+'</p></div>'
  +'<div><h2 class="fh">'+esc(t.foot.explore)+'</h2>'+li(['about','programs','learn','workshops','careers','partners','faq','contact'])+'</div>'
  +'<div><h2 class="fh">'+esc(t.foot.legal)+'</h2>'+li(['privacy','terms','disclaimer'])+'<h2 class="fh" style="margin-top:22px">'+esc(t.foot.follow)+'</h2><ul><li><a href="'+IG+'" target="_blank" rel="noopener">Instagram @armor3academy</a></li><li><a href="'+YT+'" target="_blank" rel="noopener">YouTube @Armor3Academy</a></li></ul></div></div>'
  +'<p class="fline">'+esc(t.inst)+'</p>'}
@@ -817,7 +877,7 @@ var lastI=-1;
 function apply(i){if(!steps.length)return;var s=steps[i];steps.forEach(function(x,k){x.classList.toggle('on',k===i)});
  var build=+(s.dataset.build||0),ic=s.dataset.icon;var em=stageEm;if(!em)return;
  var e1=em.querySelector('.e1'),e2=em.querySelector('.e2'),e3=em.querySelector('.e3');
- if(build||!ic){em.classList.remove('dim');var b=build||3;e1.style.opacity=1;e2.style.opacity=b>=2?1:0;e2.style.transform=b>=2?'scaleY(1)':'scaleY(.2)';e3.style.opacity=b>=3?1:0;e3.style.transform=b>=3?'translateY(0)':'translateY(14px)';em.style.opacity=1;stageIc.style.opacity=0}
+ if(build||!ic){em.classList.remove('dim');var b=build||3;e1.style.opacity=1;e2.style.opacity=1;e2.style.transform=b>=2?'translate(-50%,-50%) scale(1)':'translate(-50%,-50%) scale(.86)';e3.style.opacity=b>=3?1:0;e3.style.transform=b>=3?'scale(1)':'scale(.92)';em.style.opacity=1;stageIc.style.opacity=0}
  else{em.style.opacity=.06;em.classList.add('dim');e2.style.opacity=1;e3.style.opacity=1;if(i!==lastI){stageIc.style.opacity=0;setTimeout(function(){stageIc.innerHTML=icon(ic);stageIc.style.opacity=1},180)}}
  lastI=i}
 function onScroll(){document.body.classList.toggle('scrolled',scrollY>60);if(!steps.length)return;var mid=innerHeight*0.55,best=0,bd=1e9;steps.forEach(function(s,k){var r=s.getBoundingClientRect();var d=Math.abs((r.top+r.bottom)/2-mid);if(r.top<mid&&r.bottom>mid)d=0;if(d<bd){bd=d;best=k}});if(best!==lastI)apply(best)}
@@ -842,6 +902,29 @@ function setHead(){if(!PM)return;var l=cur.l,t=C[l],pg=t[cur.id]||{};
 if(PM){document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="/"]');if(!a||a.target||e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;e.preventDefault();if(a.getAttribute('href')!==location.pathname)history.pushState(null,'',a.getAttribute('href'));render()});addEventListener('popstate',render)}
 else addEventListener('hashchange',render);
 render();
+</script>
+<script>var TILT=.32,WAVES=[["#064E3B",.55,.66,.05,170,22,.9,22,0],["#0B7A55",.7,.70,.045,90,18,1.3,17,1.4],["#14A877",.9,.69,.04,0,1,1.7,19,2.2],["#1450A0",.6,.76,.05,60,14,1.1,15,3.1],["#B9975B",.85,.73,.035,0,1,2.0,21,4.0]];
+/* portal waves: layered ribbons that move with scroll (parallax), breathe slowly and follow the mouse a little. Static when the system asks for reduced motion. */
+(function(){var c=document.getElementById('waves');if(!c||!c.getContext)return;var x=c.getContext('2d'),W=0,H=0,dpr=1,mx=0,my=0,tx=0,ty=0,sy=0,last=0,run=true,mob=false;
+var RM=matchMedia('(prefers-reduced-motion: reduce)');
+var L=WAVES;/* [color, alpha, base(0-1 of height), amp, thickness, fibres, parallax, breath period (s), phase] */
+function size(){mob=innerWidth<700;dpr=Math.min(devicePixelRatio||1,mob?1:1.5);W=innerWidth;H=innerHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);draw(performance.now())}
+function ha(h,a){return 'rgba('+parseInt(h.slice(1,3),16)+','+parseInt(h.slice(3,5),16)+','+parseInt(h.slice(5,7),16)+','+a+')'}
+function yAt(l,u,f,ph,base,amp){return base+Math.sin(u*4.6+ph)*amp+Math.sin(u*1.9-ph*0.7+f*0.05)*amp*0.7-(u-0.5)*H*TILT+tx*l[6]*14*Math.sin(u*3)}
+function draw(t){x.clearRect(0,0,W,H);var s=t/1000;x.globalCompositeOperation='lighter';var fade=mob?0.55:1;
+ for(var i=0;i<L.length;i++){var l=L[i],sp=l[6],br=1+0.16*Math.sin(s*2*Math.PI/l[7]+l[8]),ph=l[8]+sy*0.0018*sp+s*0.06;
+  var base=H*l[2]+Math.sin(sy/1000*sp*2+l[8])*H*0.06+ty*sp*14,amp=l[3]*Math.min(H,900)*br,n=l[5],th=l[4];
+  var g=x.createLinearGradient(0,0,W,0);g.addColorStop(0,ha(l[0],0));g.addColorStop(mob?0.2:0.3,ha(l[0],mob?.5:.22));g.addColorStop(mob?0.5:0.58,l[0]);g.addColorStop(0.94,l[0]);g.addColorStop(1,ha(l[0],0));x.strokeStyle=g;x.lineCap='round';
+  if(th){x.globalAlpha=l[1]*0.16*fade;x.lineWidth=th*0.9;x.beginPath();for(var px=-20;px<=W+20;px+=18){var y=yAt(l,px/W,n/2,ph,base,amp);px===-20?x.moveTo(px,y):x.lineTo(px,y)}x.stroke()}
+  for(var f=0;f<n;f++){var k=n>1?f/(n-1):0,off=n>1?(k-0.5)*th:0,a=l[1]*fade*(n>1?(0.25+0.75*Math.sin(Math.PI*k)):1);x.globalAlpha=a;x.lineWidth=n>1?1:1.8;x.beginPath();
+   for(var px=-20;px<=W+20;px+=14){var u=px/W,y=yAt(l,u,f,ph,base,amp)+off*(0.55+0.45*Math.sin(u*3.3+ph));px===-20?x.moveTo(px,y):x.lineTo(px,y)}
+   x.stroke()}}
+ x.globalAlpha=1;x.globalCompositeOperation='source-over'}
+function loop(t){if(!run)return;requestAnimationFrame(loop);if(t-last<33)return;last=t;tx+=(mx-tx)*0.05;ty+=(my-ty)*0.05;draw(t)}
+addEventListener('resize',size);addEventListener('scroll',function(){sy=scrollY;if(RM.matches)draw(0)},{passive:true});
+addEventListener('pointermove',function(e){mx=e.clientX/W-0.5;my=e.clientY/H-0.5},{passive:true});
+document.addEventListener('visibilitychange',function(){run=!document.hidden&&!RM.matches;if(run)requestAnimationFrame(loop)});
+size();run=!RM.matches;if(run)requestAnimationFrame(loop);})();
 </script>
 
 
