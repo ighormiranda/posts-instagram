@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="{{idioma}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{titulo}}</title>
+<meta name="description" content="{{descricao}}">
+{{noindex}}<meta property="og:type" content="website">
+<meta property="og:title" content="{{titulo}}">
+<meta property="og:description" content="{{descricao}}">
+<meta property="og:image" content="{{origem}}/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Armor 3 Academy logo, a green three-layer shield symbol, with the slogan Knowledge protects. Opportunity transforms.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0E131B">
+<link rel="icon" href="/assets/brand/favicon-academy-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/brand/favicon-academy-180.png">
+<link rel="preload" href="/assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+{{FONTES}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://www.armor3academy.org/#org","name":"Armor 3 Academy","url":"https://www.armor3academy.org/","slogan":"Knowledge protects. Opportunity transforms.","description":"A financial education and professional development initiative for immigrant and American families, in English, Spanish and Portuguese. Educational content only. The Academy does not sell insurance.","knowsLanguage":["en","es","pt"]},
+{"@type":"WebSite","url":"https://www.armor3academy.org/","name":"Armor 3 Academy","inLanguage":["en","es","pt"],"publisher":{"@id":"https://www.armor3academy.org/#org"}}]}
+</script>
+<style>
+{{ESTILOS}}
+</style>
+{{enderecos}}</head>
+<body{{classe}}>
+<a class="skip" href="#app" id="skip">{{pular}}</a>
+<canvas id="waves" aria-hidden="true"></canvas>
+
+{{HEADER}}
+
+<main id="app" tabindex="-1">{{pagina}}</main>
+
+<div class="hint" id="hint" aria-hidden="true">
+  <svg viewBox="0 0 26 26"><path d="M13 2 22 5.5v7c0 4.5-3.3 8-9 10.5C7.3 20.5 4 17 4 12.5v-7Z" fill="none" stroke="#D2B46E" stroke-width="2"/><path class="arr" d="M13 8v7m-3-3 3 3 3-3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <span id="hintTxt">{{role}}</span>
+</div>
+
+<footer id="footer">{{rodape}}</footer>
+
+<script>
+{{CODIGO}}
+</script>
+<script>
+{{ONDAS}}
+</script>
+</body>
+</html>

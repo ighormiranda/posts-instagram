@@ -1,0 +1,13 @@
+function artBySlug(l,s){return ART.filter(function(a){return a.slug[l]===s})[0]}
+function artHref(a,l){return href('learn',l)+a.slug[l]+'/'}
+function mins(a,l){var w=[a[l].s].concat(a[l].b.map(function(x){return x[1]})).concat(a[l].x?[a[l].x]:[]).concat(a[l].c||[]).join(' ').split(/\s+/).length;return Math.max(2,Math.round(w/200))}
+function fmtDate(l,u){var d=new Date((u||UPD)+'T12:00:00');return d.toLocaleDateString(l==='en'?'en-US':l==='es'?'es-US':'pt-BR',{day:'numeric',month:'long',year:'numeric'})}
+function blogList(l){var b=BL[l],t=C[l].learn.topics;
+ return '<div class="blog"><label class="sr" for="q">'+esc(b.search)+'</label><input id="q" class="q" type="search" placeholder="'+esc(b.search)+'"><div class="chips" role="group"><button type="button" class="chip on" data-t="-1">'+esc(b.all)+'</button>'+t.map(function(x,k){return '<button type="button" class="chip" data-t="'+k+'">'+esc(x.h)+'</button>'}).join('')+'</div><div class="alist">'+ART.map(function(a){var x=a[l];return '<a class="acard" data-topic="'+a.topic+'" data-text="'+esc((x.t+' '+x.s).toLowerCase())+'" href="'+artHref(a,l)+'"><span class="tag">'+esc(t[a.topic].h)+'</span><h2>'+esc(x.t)+'</h2><p>'+esc(x.s)+'</p><small>'+mins(a,l)+' '+esc(b.min)+' · '+esc(b.read)+' &rarr;</small></a>'}).join('')+'</div><p class="none" hidden>'+esc(b.none)+'</p></div>'}
+function article(l,a){var x=a[l],b=BL[l];
+ var rel=ART.filter(function(o){return o!==a}).map(function(o){return '<li><a href="'+artHref(o,l)+'">'+esc(o[l].t)+'</a></li>'}).join('');
+ return '<article class="art"><a class="backl" href="'+href('learn',l)+'">&larr; '+esc(b.back)+'</a><span class="tag">'+esc(C[l].learn.topics[a.topic].h)+'</span><h1>'+esc(x.t)+'</h1><p class="sum">'+esc(x.s)+'</p><p class="meta"><span class="draft">'+esc(b.draft)+'</span><br>'+esc(b.upd)+' '+fmtDate(l,a.upd)+' · '+mins(a,l)+' '+esc(b.min)+'</p>'+byline(l,a)
+ +x.b.map(function(s){return (s[0]?'<h2>'+esc(s[0])+'</h2>':'')+'<p>'+esc(s[1])+'</p>'}).join('')
+ +(x.x?'<div class="exbox"><h3>'+esc(b.ex)+'</h3><p>'+esc(x.x)+'</p></div>':'')+(x.c?'<h2>'+esc(b.check)+'</h2><ul class="chk">'+x.c.map(function(c){return '<li>'+esc(c)+'</li>'}).join('')+'</ul>':'')
+ +authorBox(l,a)+(x.n?'<p class="notice">'+esc(x.n)+'</p>':'')+fixed(l)+(a.src.length?'<p class="srcs"><b>'+esc(b.src)+':</b> '+a.src.map(function(s){return '<a href="'+s[1]+'" target="_blank" rel="noopener">'+esc(s[0])+'</a>'}).join(' · ')+'</p>':'')
+ +'<div class="btns"><button type="button" class="btn ghost" id="share">'+esc(b.share)+'</button></div><h2>'+esc(b.rel)+'</h2><ul class="rel">'+rel+'</ul></article>'}

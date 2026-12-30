@@ -1,0 +1,3 @@
+function bindBlog(l){var q=document.getElementById('q');if(q){var t=-1;function f(){var v=q.value.trim().toLowerCase(),n=0;document.querySelectorAll('.acard').forEach(function(c){var ok=(t<0||+c.dataset.topic===t)&&(!v||c.dataset.text.indexOf(v)>=0);c.hidden=!ok;if(ok)n++});document.querySelector('.none').hidden=n>0}
+  q.addEventListener('input',f);document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){t=+c.dataset.t;document.querySelectorAll('.chip').forEach(function(o){o.classList.toggle('on',o===c)});f()})})}
+ var sh=document.getElementById('share');if(sh)sh.addEventListener('click',function(){var u=location.href;function done(){sh.textContent=BL[l].copied}try{navigator.clipboard.writeText(u).then(done,done)}catch(e){done()}})}
