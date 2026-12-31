@@ -68,6 +68,7 @@ TABELA_SERVICOS = '''<div class="tab" tabindex="0" role="region" aria-label="Ser
 <tr><th scope="row"><a href="/midia-social/">Presença 365</a></th><td>De 1 a 3 posts por dia no Instagram, criados, revisados e publicados</td><td>R$ 1.200 a R$ 2.400 por mês</td></tr>
 <tr><th scope="row"><a href="/trafego-pago/">Gestão de anúncios</a></th><td>Anúncios no Instagram, no Facebook e no Google, com relatório em reais</td><td>R$ 3.000 por mês, mais o valor do anúncio</td></tr>
 <tr><th scope="row"><a href="/seo-e-geo/">SEO e GEO</a></th><td>A sua empresa preparada para ser achada no Google e citada pelas IAs</td><td>R$ 3.000 cada, ou R$ 5.000 os dois</td></tr>
+<tr><th scope="row">Atendente de WhatsApp com IA</th><td>Responde quem chama, agenda, lembra do horário e faz follow-up</td><td>Valor passado no diagnóstico grátis</td></tr>
 <tr><th scope="row"><a href="/criacao-de-sites/">Criação de sites</a></th><td>Site ou página de venda, com texto, desenho e publicação</td><td>Valor passado no diagnóstico grátis</td></tr>
 <tr><th scope="row"><a href="https://superagentes.ligadomarketing.com/">Mentoria do Ighor</a></th><td>Você aprende a usar IA no marketing da sua empresa e recebe os superagentes da Liga</td><td>Valor passado na conversa com o Ighor</td></tr></tbody></table></div>'''
 
