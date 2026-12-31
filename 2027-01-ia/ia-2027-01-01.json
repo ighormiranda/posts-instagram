@@ -1,0 +1,36 @@
+{
+ "id": "ia-2027-01-01",
+ "semana": "SEMANA DE 28 A 31/12",
+ "titulo": "O que saiu de IA essa semana\n*e o que muda pro seu negócio.*",
+ "foto": "estudio-blazer-azul/retrato-bracos-cruzados.jpg",
+ "itens": [
+  {
+   "empresa": "Anthropic",
+   "titulo": "Anthropic desligou um teste escondido no app do Claude",
+   "texto": "De 15 a 27/12, o app de computador checou dados da máquina de menos de 10% das contas pessoais, sem avisar. A empresa diz que não leu conversas, pediu desculpas e apagou os dados.",
+   "pratica": "Atualize seus apps de IA e veja o que eles coletam.",
+   "fonte": "SiliconANGLE (28/12), The Guardian e Digital Journal (29/12)"
+  },
+  {
+   "empresa": "OpenAI",
+   "titulo": "Codex mostra seu app de iPhone funcionando antes de existir",
+   "texto": "Novo nesta semana, nos planos Plus, Pro e Business do ChatGPT: você descreve o app, testa no navegador ou no próprio iPhone e pede ajuste. Pra publicar na loja ainda precisa de um Mac.",
+   "pratica": "Teste a ideia do app antes de pagar programador.",
+   "fonte": "The Decoder (29/12) e The Next Web"
+  },
+  {
+   "empresa": "Alibaba",
+   "titulo": "Alibaba lançou IA que edita a mesma foto 100 vezes sem estragar",
+   "texto": "Saiu na quarta (30/12), o Qwen-Image-3.5: tira, põe ou troca objeto e mantém o resto igual, e gera fundo transparente. Por enquanto só pela nuvem da Alibaba, não em app.",
+   "pratica": "Variações da foto do produto sem refazer o ensaio.",
+   "fonte": "The Defiant e The Decoder (30/12)"
+  },
+  {
+   "empresa": "Amazon e OpenAI",
+   "titulo": "Amazon passa a rodar agentes da OpenAI na nuvem dela",
+   "texto": "Em teste desde segunda (28/12): quem usa AWS cria agentes com a tecnologia do Codex sem montar servidor. Sem taxa extra no teste; paga só o uso.",
+   "pratica": "Se sua empresa usa AWS, peça pro TI testar.",
+   "fonte": "AWS (blog, 28/12) e The Next Web"
+  }
+ ]
+}

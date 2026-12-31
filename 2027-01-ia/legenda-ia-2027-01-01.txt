@@ -1,0 +1,12 @@
+Nem na semana do Ano Novo a IA parou. E a Anthropic teve que pedir desculpas.
+
+1. Claude: Anthropic desligou um teste escondido no app de computador
+2. Codex (ChatGPT): mostra seu app de iPhone funcionando antes de existir
+3. Alibaba: IA que edita a mesma foto 100 vezes sem estragar (ainda sem app)
+4. Amazon: passa a rodar agentes da OpenAI na nuvem AWS (em teste)
+
+Arrasta pro lado que em cada slide tem o que isso muda no seu negócio.
+
+Toda sexta tem. Segue @o.ighormiranda pra não perder.
+
+Fontes: SiliconANGLE, The Guardian, Digital Journal, The Decoder, The Next Web, The Defiant, AWS (blog).
